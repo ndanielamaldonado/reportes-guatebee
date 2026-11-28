@@ -4,7 +4,7 @@
   "currency": "USD",
   "platform": "Meta Ads"
  },
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "source": "Windsor.ai",
  "months": {
   "2026-08": {
@@ -29,7 +29,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-11-27",
+     "date": "2026-11-28",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -65,7 +65,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-11-27",
+     "date": "2026-11-28",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -101,7 +101,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-11-27",
+     "date": "2026-11-28",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -118,7 +118,7 @@
   "2026-11": {
    "label": "Noviembre 2026",
    "partial": true,
-   "through": "2026-11-27",
+   "through": "2026-11-28",
    "totals": {
     "spend": 0.0,
     "impressions": 0,
@@ -137,7 +137,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-11-27",
+     "date": "2026-11-28",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -145,7 +145,7 @@
     }
    ],
    "insights": {
-    "summary": "Noviembre 2026 (en curso, datos al 27): 0 conversaciones iniciadas con $0.00 de inversión.",
+    "summary": "Noviembre 2026 (en curso, datos al 28): 0 conversaciones iniciadas con $0.00 de inversión.",
     "wins": [],
     "watch": [],
     "next": []
@@ -217,7 +217,8 @@
     "2026-11-24": 0,
     "2026-11-25": 0,
     "2026-11-26": 0,
-    "2026-11-27": 0
+    "2026-11-27": 0,
+    "2026-11-28": 0
    },
    "new_followers": {
     "2026-08-31": 3,
@@ -306,9 +307,10 @@
     "2026-11-24": 0,
     "2026-11-25": 0,
     "2026-11-26": 0,
-    "2026-11-27": 0
+    "2026-11-27": 0,
+    "2026-11-28": 0
    },
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-28"
   },
   "months": {
    "2026-08": {
@@ -333,7 +335,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -372,7 +374,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -411,7 +413,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -431,7 +433,7 @@
    "2026-11": {
     "label": "Noviembre 2026",
     "partial": true,
-    "through": "2026-11-27",
+    "through": "2026-11-28",
     "days": 1,
     "totals": {
      "reach_avg": 0,
@@ -450,7 +452,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -459,7 +461,7 @@
     ],
     "posts": [],
     "insights": {
-     "summary": "Noviembre 2026 (en curso, datos al 27): 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
+     "summary": "Noviembre 2026 (en curso, datos al 28): 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
      "wins": [],
      "watch": [],
      "next": [
@@ -494,7 +496,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -532,7 +534,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -570,7 +572,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -590,7 +592,7 @@
    "2026-11": {
     "label": "Noviembre 2026",
     "partial": true,
-    "through": "2026-11-27",
+    "through": "2026-11-28",
     "days": 1,
     "totals": {
      "followers": null,
@@ -608,7 +610,7 @@
     },
     "daily": [
      {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -619,7 +621,7 @@
     ],
     "posts": [],
     "insights": {
-     "summary": "Noviembre 2026 (en curso, datos al 27): la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
+     "summary": "Noviembre 2026 (en curso, datos al 28): la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
      "wins": [],
      "watch": [],
      "next": []
@@ -627,5 +629,5 @@
    }
   }
  },
- "updated_time": "15:40"
+ "updated_time": "14:37"
 }
