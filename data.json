@@ -4,7 +4,7 @@
   "currency": "USD",
   "platform": "Meta Ads"
  },
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "source": "Windsor.ai",
  "months": {
   "2026-08": {
@@ -29,7 +29,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -65,7 +65,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -101,7 +101,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -117,8 +117,8 @@
   },
   "2026-11": {
    "label": "Noviembre 2026",
-   "partial": true,
-   "through": "2026-11-30",
+   "partial": false,
+   "through": null,
    "totals": {
     "spend": 0.0,
     "impressions": 0,
@@ -137,7 +137,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -145,7 +145,43 @@
     }
    ],
    "insights": {
-    "summary": "Noviembre 2026 (en curso, datos al 30): 0 conversaciones iniciadas con $0.00 de inversión.",
+    "summary": "Noviembre 2026: 0 conversaciones iniciadas con $0.00 de inversión.",
+    "wins": [],
+    "watch": [],
+    "next": []
+   }
+  },
+  "2026-12": {
+   "label": "Diciembre 2026",
+   "partial": true,
+   "through": "2026-12-02",
+   "totals": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "link_clicks": 0,
+    "ctr": 0.0,
+    "cpc": 0.0,
+    "cpm": 0.0,
+    "frequency": 0.0,
+    "leads": 0,
+    "conversations": 0,
+    "engagement": 0
+   },
+   "campaigns": [],
+   "ads": [],
+   "daily": [
+    {
+     "date": "2026-12-02",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    }
+   ],
+   "insights": {
+    "summary": "Diciembre 2026 (en curso, datos al 2): 0 conversaciones iniciadas con $0.00 de inversión.",
     "wins": [],
     "watch": [],
     "next": []
@@ -220,7 +256,8 @@
     "2026-11-27": 0,
     "2026-11-28": 0,
     "2026-11-29": 0,
-    "2026-11-30": 0
+    "2026-11-30": 0,
+    "2026-12-02": 0
    },
    "new_followers": {
     "2026-08-31": 3,
@@ -311,9 +348,10 @@
     "2026-11-26": 0,
     "2026-11-27": 0,
     "2026-11-28": 0,
-    "2026-11-29": 0
+    "2026-11-29": 0,
+    "2026-12-02": 0
    },
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-02"
   },
   "months": {
    "2026-08": {
@@ -331,23 +369,23 @@
      "saves": 0,
      "shares": 0,
      "profile_taps": 0,
-     "new_followers": null,
-     "new_followers_days": 0,
+     "new_followers": 0,
+     "new_followers_days": 1,
      "posts": 0,
      "post_eng_rate": null
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "reach": 0,
       "views": 0,
       "interactions": 0,
-      "new_followers": null
+      "new_followers": 0
      }
     ],
     "posts": [],
     "insights": {
-     "summary": "Agosto 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones.",
+     "summary": "Agosto 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
      "wins": [],
      "watch": [],
      "next": [
@@ -370,23 +408,23 @@
      "saves": 0,
      "shares": 0,
      "profile_taps": 0,
-     "new_followers": null,
-     "new_followers_days": 0,
+     "new_followers": 0,
+     "new_followers_days": 1,
      "posts": 0,
      "post_eng_rate": null
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "reach": 0,
       "views": 0,
       "interactions": 0,
-      "new_followers": null
+      "new_followers": 0
      }
     ],
     "posts": [],
     "insights": {
-     "summary": "Septiembre 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones.",
+     "summary": "Septiembre 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
      "wins": [],
      "watch": [],
      "next": [
@@ -409,23 +447,23 @@
      "saves": 0,
      "shares": 0,
      "profile_taps": 0,
-     "new_followers": null,
-     "new_followers_days": 0,
+     "new_followers": 0,
+     "new_followers_days": 1,
      "posts": 0,
      "post_eng_rate": null
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "reach": 0,
       "views": 0,
       "interactions": 0,
-      "new_followers": null
+      "new_followers": 0
      }
     ],
     "posts": [],
     "insights": {
-     "summary": "Octubre 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones.",
+     "summary": "Octubre 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
      "wins": [],
      "watch": [],
      "next": [
@@ -435,8 +473,8 @@
    },
    "2026-11": {
     "label": "Noviembre 2026",
-    "partial": true,
-    "through": "2026-11-30",
+    "partial": false,
+    "through": null,
     "days": 1,
     "totals": {
      "reach_avg": 0,
@@ -448,23 +486,62 @@
      "saves": 0,
      "shares": 0,
      "profile_taps": 0,
-     "new_followers": null,
-     "new_followers_days": 0,
+     "new_followers": 0,
+     "new_followers_days": 1,
      "posts": 0,
      "post_eng_rate": null
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "reach": 0,
       "views": 0,
       "interactions": 0,
-      "new_followers": null
+      "new_followers": 0
      }
     ],
     "posts": [],
     "insights": {
-     "summary": "Noviembre 2026 (en curso, datos al 30): 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones.",
+     "summary": "Noviembre 2026: 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
+     "wins": [],
+     "watch": [],
+     "next": [
+      "Probar reels: este mes todas las publicaciones fueron imágenes, y los reels suelen alcanzar a más gente nueva."
+     ]
+    }
+   },
+   "2026-12": {
+    "label": "Diciembre 2026",
+    "partial": true,
+    "through": "2026-12-02",
+    "days": 1,
+    "totals": {
+     "reach_avg": 0,
+     "reach_peak": 0,
+     "views": 0,
+     "interactions": 0,
+     "likes": 0,
+     "comments": 0,
+     "saves": 0,
+     "shares": 0,
+     "profile_taps": 0,
+     "new_followers": 0,
+     "new_followers_days": 1,
+     "posts": 0,
+     "post_eng_rate": null
+    },
+    "daily": [
+     {
+      "date": "2026-12-02",
+      "reach": 0,
+      "views": 0,
+      "interactions": 0,
+      "new_followers": 0
+     }
+    ],
+    "posts": [],
+    "insights": {
+     "summary": "Diciembre 2026 (en curso, datos al 2): 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
      "wins": [],
      "watch": [],
      "next": [
@@ -499,7 +576,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -537,7 +614,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -575,7 +652,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -594,8 +671,8 @@
    },
    "2026-11": {
     "label": "Noviembre 2026",
-    "partial": true,
-    "through": "2026-11-30",
+    "partial": false,
+    "through": null,
     "days": 1,
     "totals": {
      "followers": null,
@@ -613,7 +690,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -624,7 +701,45 @@
     ],
     "posts": [],
     "insights": {
-     "summary": "Noviembre 2026 (en curso, datos al 30): la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
+     "summary": "Noviembre 2026: la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
+     "wins": [],
+     "watch": [],
+     "next": []
+    }
+   },
+   "2026-12": {
+    "label": "Diciembre 2026",
+    "partial": true,
+    "through": "2026-12-02",
+    "days": 1,
+    "totals": {
+     "followers": null,
+     "followers_start": null,
+     "new_followers": 0,
+     "unfollows": 0,
+     "reach_avg": 0,
+     "reach_peak": 0,
+     "engagements": 0,
+     "page_views": 0,
+     "posts": 0,
+     "post_clicks": 0,
+     "post_reach_avg": 0,
+     "post_eng_rate": null
+    },
+    "daily": [
+     {
+      "date": "2026-12-02",
+      "followers": 0,
+      "new_followers": 0,
+      "unfollows": 0,
+      "reach": 0,
+      "engagements": 0,
+      "page_views": 0
+     }
+    ],
+    "posts": [],
+    "insights": {
+     "summary": "Diciembre 2026 (en curso, datos al 2): la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
      "wins": [],
      "watch": [],
      "next": []
@@ -632,5 +747,5 @@
    }
   }
  },
- "updated_time": "21:15"
+ "updated_time": "05:21"
 }
