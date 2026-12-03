@@ -4,7 +4,7 @@
   "currency": "USD",
   "platform": "Meta Ads"
  },
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "Windsor.ai",
  "months": {
   "2026-08": {
@@ -29,7 +29,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -65,7 +65,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -101,7 +101,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -137,7 +137,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -154,7 +154,7 @@
   "2026-12": {
    "label": "Diciembre 2026",
    "partial": true,
-   "through": "2026-12-02",
+   "through": "2026-12-03",
    "totals": {
     "spend": 0.0,
     "impressions": 0,
@@ -173,7 +173,7 @@
    "ads": [],
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "spend": 0.0,
      "impressions": 0,
      "clicks": 0,
@@ -181,7 +181,7 @@
     }
    ],
    "insights": {
-    "summary": "Diciembre 2026 (en curso, datos al 2): 0 conversaciones iniciadas con $0.00 de inversión.",
+    "summary": "Diciembre 2026 (en curso, datos al 3): 0 conversaciones iniciadas con $0.00 de inversión.",
     "wins": [],
     "watch": [],
     "next": []
@@ -257,7 +257,8 @@
     "2026-11-28": 0,
     "2026-11-29": 0,
     "2026-11-30": 0,
-    "2026-12-02": 0
+    "2026-12-02": 0,
+    "2026-12-03": 0
    },
    "new_followers": {
     "2026-08-31": 3,
@@ -349,9 +350,10 @@
     "2026-11-27": 0,
     "2026-11-28": 0,
     "2026-11-29": 0,
-    "2026-12-02": 0
+    "2026-12-02": 0,
+    "2026-12-03": 0
    },
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-03"
   },
   "months": {
    "2026-08": {
@@ -376,7 +378,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -415,7 +417,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -454,7 +456,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -493,7 +495,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -513,7 +515,7 @@
    "2026-12": {
     "label": "Diciembre 2026",
     "partial": true,
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "days": 1,
     "totals": {
      "reach_avg": 0,
@@ -532,7 +534,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "reach": 0,
       "views": 0,
       "interactions": 0,
@@ -541,7 +543,7 @@
     ],
     "posts": [],
     "insights": {
-     "summary": "Diciembre 2026 (en curso, datos al 2): 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
+     "summary": "Diciembre 2026 (en curso, datos al 3): 0 publicaciones, alcance promedio de 0 cuentas al día y 0 interacciones; 0 seguidores nuevos.",
      "wins": [],
      "watch": [],
      "next": [
@@ -576,7 +578,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -614,7 +616,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -652,7 +654,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -690,7 +692,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -710,7 +712,7 @@
    "2026-12": {
     "label": "Diciembre 2026",
     "partial": true,
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "days": 1,
     "totals": {
      "followers": null,
@@ -728,7 +730,7 @@
     },
     "daily": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "followers": 0,
       "new_followers": 0,
       "unfollows": 0,
@@ -739,7 +741,7 @@
     ],
     "posts": [],
     "insights": {
-     "summary": "Diciembre 2026 (en curso, datos al 2): la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
+     "summary": "Diciembre 2026 (en curso, datos al 3): la página ganó +0 seguidores netos (0 nuevos, 0 dejaron de seguir), con 0 publicaciones y un alcance promedio de 0 personas al día.",
      "wins": [],
      "watch": [],
      "next": []
@@ -747,5 +749,5 @@
    }
   }
  },
- "updated_time": "05:21"
+ "updated_time": "09:20"
 }
