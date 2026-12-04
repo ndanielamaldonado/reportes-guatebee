@@ -32,28 +32,28 @@
   "2027-11": 34200,
   "2027-12": 30800
  },
- "porcentaje_pauta": {
-  "01": 0.06,
-  "02": 0.06,
-  "03": 0.06,
-  "04": 0.06,
-  "05": 0.06,
-  "06": 0.06,
-  "07": 0.06,
-  "08": 0.1,
-  "09": 0.08,
-  "10": 0.12,
-  "11": 0.12,
-  "12": 0.1
- },
  "criterios": [
-  "Enero a julio: 6% de la meta. De enero a junio de 2026 la pauta fue entre 5% y 6% de las ventas; se sube un poco porque la meta de esos meses crece entre 8% y 34%.",
-  "Julio: en 2026 casi no hubo pauta ($18) y aun así se vendieron Q18,000. Se recomienda volver al 6% para sostener la meta de Q24,000 en lugar de depender solo de lo orgánico.",
-  "Agosto: 10%. Fue el mes más bajo de 2026 (Q8,895) y su meta crece 80%; necesita más empuje que un mes normal.",
-  "Septiembre: 8%. Arranque de temporada: sirve para calentar audiencias antes de octubre, cuando los anuncios cuestan más.",
-  "Octubre y noviembre: 12%, diciembre: 10%. Es la temporada alta. En 2026 octubre y noviembre invirtieron entre 12% y 16% de las ventas, pero el costo por conversación subió a $0.79–$0.85 (contra $0.31–$0.43 en agosto y septiembre). Subir más el porcentaje da cada vez menos conversaciones por dólar; conviene repartir mejor y empezar antes.",
-  "Las ventas de noviembre y diciembre de 2026 son estimadas, y diciembre de 2026 todavía está en curso en la pauta. Montos en dólares con un tipo de cambio de Q7.70 por dólar.",
+  "Enero a julio: entre $170 y $240 al mes, según el tamaño de la meta de cada mes. Es un poco más de lo que se invirtió de enero a junio de 2026, porque la meta de esos meses crece entre 8% y 34%.",
+  "Julio: en 2026 casi no hubo pauta ($18) y aun así se vendieron Q18,000. Se recomienda volver a $185 para sostener la meta de Q24,000 en lugar de depender solo de lo orgánico.",
+  "Agosto: $210. Fue el mes más bajo de 2026 (Q8,895) y su meta crece 80%; necesita más empuje que un mes normal.",
+  "Septiembre: $225. Arranque de temporada: sirve para calentar audiencias antes de octubre, cuando los anuncios cuestan más.",
+  "Octubre, noviembre y diciembre: tope de $400 al mes. En 2026 octubre y noviembre pasaron de $500, pero el costo por conversación subió a $0.79–$0.85 (contra $0.31–$0.43 en agosto y septiembre): gastar más en esos meses rinde menos por dólar. Con $400 se cuida la eficiencia; si a mitad de mes las ventas van abajo de la meta, se puede subir.",
+  "Las ventas de noviembre y diciembre de 2026 son estimadas, y diciembre de 2026 todavía está en curso en la pauta. Montos en quetzales con un tipo de cambio de Q7.70 por dólar.",
   "*Conversaciones esperadas: presupuesto del mes entre el costo por conversación de ese mismo mes en 2026 (o el promedio del año si ese mes tuvo muy poca pauta). Es una referencia: el costo real cambia con los creativos y la competencia."
  ],
- "regla_de_ajuste": "Revisar cada mes: si el costo por conversación pasa de $0.90, cambiar creativos antes de subir presupuesto; si un mes va arriba de su meta a mitad de mes, se puede mover el excedente al mes siguiente."
+ "regla_de_ajuste": "Revisar cada mes: si el costo por conversación pasa de $0.90, cambiar creativos antes de subir presupuesto; si un mes va arriba de su meta a mitad de mes, se puede mover el excedente al mes siguiente.",
+ "presupuesto_2027": {
+  "01": 170,
+  "02": 190,
+  "03": 240,
+  "04": 185,
+  "05": 235,
+  "06": 170,
+  "07": 185,
+  "08": 210,
+  "09": 225,
+  "10": 400,
+  "11": 400,
+  "12": 400
+ }
 }

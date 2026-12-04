@@ -323,17 +323,17 @@ function renderPlan(){
   Object.values(V).forEach(v=>VQ+=v);
   const cpc=C?S/C:null, mk=Object.keys(M).sort();
   let TB=0,TM=0,TC=0;
-  const rows=mk.map(k=>{const mm=k.slice(5),k26='2026-'+mm,meta=M[k],v=V[k26],pctp=P.porcentaje_pauta[mm];
-    const b=Math.round(meta*pctp/fx/5)*5;TB+=b;TM+=meta;
+  const rows=mk.map(k=>{const mm=k.slice(5),k26='2026-'+mm,meta=M[k],v=V[k26];
+    const b=P.presupuesto_2027[mm]||0;TB+=b;TM+=meta;
     const t=DATA.months[k26]?DATA.months[k26].totals:null,sp=t?t.spend:0,part=DATA.months[k26]&&DATA.months[k26].partial;
     const mc=t&&!part&&t.conversations>=50?t.spend/t.conversations:cpc;const conv=mc?b/mc:null;TC+=conv||0;
     const g=v?(meta/v-1):null;
-    return `<tr><td>${MESES_L[+mm-1]}</td><td>${v?qtz(v)+(E.has(k26)?'<span class="est">*</span>':''):'—'}</td><td>${usd(sp)}${part?' <span class="est">(en curso)</span>':''}</td><td>${v&&sp?(sp*fx/v*100).toFixed(1)+'%':'—'}</td><td>${qtz(meta)}</td><td><span class="delta ${g>=0?'up':'down'}">${g==null?'—':(g>=0?'+':'')+(g*100).toFixed(0)+'%'}</span></td><td>${(pctp*100).toFixed(0)}%</td><td class="rec">${usd(b,0)}</td><td>${qtz(b*fx)}</td><td>${conv?num(conv):'—'}</td></tr>`}).join('');
-  $('#tplan').innerHTML=`<thead><tr><th>Mes</th><th>Ventas 2026</th><th>Pauta 2026</th><th>Pauta / ventas 2026</th><th>Meta 2027</th><th>Crecimiento</th><th>% de la meta</th><th>Presupuesto 2027</th><th>En quetzales</th><th>Conversaciones esperadas*</th></tr></thead><tbody>${rows}
-    <tr class="tot"><td>Total</td><td>${qtz(VQ)}</td><td>${usd(S)}</td><td>${(S*fx/VQ*100).toFixed(1)}%</td><td>${qtz(TM)}</td><td><span class="delta up">+${((TM/VQ-1)*100).toFixed(0)}%</span></td><td>${(TB*fx/TM*100).toFixed(1)}%</td><td class="rec">${usd(TB,0)}</td><td>${qtz(TB*fx)}</td><td>${num(TC)}</td></tr></tbody>`;
+    return `<tr><td>${MESES_L[+mm-1]}</td><td>${v?qtz(v)+(E.has(k26)?'<span class="est">*</span>':''):'—'}</td><td>${usd(sp)}${part?' <span class="est">(en curso)</span>':''}</td><td>${qtz(meta)}</td><td><span class="delta ${g>=0?'up':'down'}">${g==null?'—':(g>=0?'+':'')+(g*100).toFixed(0)+'%'}</span></td><td class="rec">${usd(b,0)}</td><td>${qtz(b*fx)}</td><td>${conv?num(conv):'—'}</td></tr>`}).join('');
+  $('#tplan').innerHTML=`<thead><tr><th>Mes</th><th>Ventas 2026</th><th>Pauta 2026</th><th>Meta 2027</th><th>Crecimiento</th><th>Presupuesto 2027</th><th>En quetzales</th><th>Conversaciones esperadas*</th></tr></thead><tbody>${rows}
+    <tr class="tot"><td>Total</td><td>${qtz(VQ)}</td><td>${usd(S)}</td><td>${qtz(TM)}</td><td><span class="delta up">+${((TM/VQ-1)*100).toFixed(0)}%</span></td><td class="rec">${usd(TB,0)}</td><td>${qtz(TB*fx)}</td><td>${num(TC)}</td></tr></tbody>`;
   $('#ptag').textContent=`Tipo de cambio Q${fx.toFixed(2)} por dólar`;
-  $('#psummary').textContent=`En 2026 se invirtieron ${usd(S)} en pauta (${qtz(S*fx)}, el ${(S*fx/VQ*100).toFixed(1)}% de las ventas) y se generaron ${num(C)} conversaciones a ${usd(cpc)} cada una. Para llegar a la meta de ${qtz(TM)} en 2027 (${((TM/VQ-1)*100).toFixed(0)}% más que 2026), recomendamos invertir ${usd(TB,0)} en el año: ${usd(TB/12,0)} al mes en promedio, con más peso de agosto a diciembre.`;
-  $('#pkpis').innerHTML=[['Presupuesto 2027',usd(TB,0),`${((TB/S-1)*100).toFixed(0)}% más que 2026`,true],['Meta de ventas 2027',qtz(TM),`+${((TM/VQ-1)*100).toFixed(0)}% vs 2026`,true],['Pauta sobre la meta',(TB*fx/TM*100).toFixed(1)+'%',`2026: ${(S*fx/VQ*100).toFixed(1)}% de las ventas`],['Conversaciones esperadas',num(TC),`con el costo por conversación de cada mes en 2026`]]
+  $('#psummary').textContent=`En 2026 se invirtieron ${usd(S)} en pauta (${qtz(S*fx)}) y se generaron ${num(C)} conversaciones a ${usd(cpc)} cada una. Para llegar a la meta de ${qtz(TM)} en 2027 (${((TM/VQ-1)*100).toFixed(0)}% más que 2026), recomendamos invertir ${usd(TB,0)} en el año: ${usd(TB/12,0)} al mes en promedio, con más peso de agosto a diciembre y un tope de $400 en temporada alta.`;
+  $('#pkpis').innerHTML=[['Presupuesto 2027',usd(TB,0),`${((TB/S-1)*100).toFixed(0)}% más que 2026`,true],['Meta de ventas 2027',qtz(TM),`+${((TM/VQ-1)*100).toFixed(0)}% vs 2026`,true],['Promedio mensual',usd(TB/12,0),`2026: ${usd(S/12,0)} al mes`],['Conversaciones esperadas',num(TC),`con el costo por conversación de cada mes en 2026`]]
     .map(([l,v,d,h])=>`<div class="kpi${h?' hero':''}"><span class="lbl">${l}</span><span class="val">${v}</span><span class="delta flat">${d}</span></div>`).join('');
   $('#pcrit').innerHTML=(P.criterios||[]).map(x=>`<li>${x}</li>`).join('');
   $('#prule').textContent=P.regla_de_ajuste||'';
