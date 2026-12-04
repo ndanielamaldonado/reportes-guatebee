@@ -4,8 +4,8 @@
   "currency": "USD",
   "platform": "Meta Ads"
  },
- "updated": "2026-10-29",
- "source": "Windsor.ai",
+ "updated": "2026-12-03",
+ "source": "la API de Meta",
  "months": {
   "2026-08": {
    "label": "Agosto 2026",
@@ -728,21 +728,21 @@
   },
   "2026-10": {
    "label": "Octubre 2026",
-   "partial": true,
-   "through": "2026-10-29",
+   "partial": false,
+   "through": null,
    "totals": {
-    "spend": 562.8,
-    "impressions": 244508,
-    "reach": 73788,
-    "clicks": 7318,
-    "link_clicks": 2546,
-    "ctr": 0.0299,
-    "cpc": 0.0769,
-    "cpm": 2.3018,
-    "frequency": 3.3137,
-    "leads": 8,
-    "conversations": 710,
-    "engagement": 25510
+    "spend": 617.64,
+    "impressions": 266022,
+    "reach": 78092,
+    "clicks": 7913,
+    "link_clicks": 2764,
+    "ctr": 0.0297,
+    "cpc": 0.0781,
+    "cpm": 2.3218,
+    "frequency": 3.4065,
+    "leads": 9,
+    "conversations": 779,
+    "engagement": 27256
    },
    "campaigns": [
     {
@@ -768,144 +768,144 @@
      "engagement": 19
     },
     {
-     "name": "Amplio G | WA",
+     "name": "Para El Consumidor",
      "objective": "OUTCOME_SALES",
-     "spend": 231.23,
-     "impressions": 62995,
-     "reach": 24810,
-     "clicks": 2590,
-     "ctr": 0.0411,
-     "conversations": 173,
-     "engagement": 23098
+     "spend": 251.26,
+     "impressions": 67557,
+     "reach": 26333,
+     "clicks": 2771,
+     "ctr": 0.041,
+     "conversations": 184,
+     "engagement": 24627
     },
     {
      "name": "Campaña Recuerditos Nueva",
      "objective": "OUTCOME_ENGAGEMENT",
-     "spend": 329.53,
-     "impressions": 179955,
-     "reach": 53766,
-     "clicks": 4671,
-     "ctr": 0.026,
-     "conversations": 526,
-     "engagement": 2388
+     "spend": 364.34,
+     "impressions": 196907,
+     "reach": 56781,
+     "clicks": 5085,
+     "ctr": 0.0258,
+     "conversations": 584,
+     "engagement": 2605
     }
    ],
    "ads": [
     {
-     "name": "Septiembre 2026 2 - Copia",
-     "campaign": "Campaña Recuerditos Nueva",
-     "spend": 166.8,
-     "impressions": 87008,
-     "clicks": 2308,
-     "ctr": 0.0265,
-     "conversations": 275,
-     "format": "imagen",
-     "permalink": "https://www.instagram.com/p/DeH5hcwg5ZA/",
-     "thumbnail": "https://scontent-fra3-2.xx.fbcdn.net/v/t45.1600-4/766033246_4448425385415165_3928779101874176444_n.jpg?_nc_cat=111&ccb=1-7&_nc_ohc=7uLd7-l4DEwQ7kNvwGorZf0&_nc_oc=AdodCB57ukKadyL0EPeHj2B7Usgx9eKhUko515u_u7mz8t4Tpjfub9V1VEZrZRmjMRU&_nc_zt=1&_nc_ht=scontent-fra3-2.xx&edm=AJfPMC4EAAAA&_nc_gid=SaWBu4QIgOwKEFwU1bo1tw&_nc_tpa=Q5bMBQKb0kUZzgsNVg4NeUY8FEtQJ03fCwZAQ4Hp3y2jAGfrT5bnGnA-D2xRhsAkOKTUryfRUoK63jJgIQ&stp=dst-emg0_fr_q75_tt6&ur=f0a831&_nc_sid=64c8fc&oh=00_AQQYWU9CbDYk4D_qbxlBGdXGGj6L0xaXTgLBLVzC9XtNxQ&oe=6AE93B88"
-    },
-    {
      "name": "Septiembre 2026 2",
      "campaign": "Campaña Recuerditos Nueva",
-     "spend": 162.73,
-     "impressions": 92947,
-     "clicks": 2363,
-     "ctr": 0.0254,
-     "conversations": 251,
+     "spend": 185.21,
+     "impressions": 104174,
+     "clicks": 2614,
+     "ctr": 0.0251,
+     "conversations": 291,
      "format": "imagen",
-     "permalink": "https://www.instagram.com/p/DeH6z8jgfOg/",
-     "thumbnail": "https://scontent-fra5-1.xx.fbcdn.net/v/t45.1600-4/782616408_4475261012731602_3261967354194480485_n.jpg?_nc_cat=108&ccb=1-7&_nc_ohc=nvPqWR0rL-kQ7kNvwEzEzql&_nc_oc=Adordixgl6aIkDw_iMQGdFpn0asX6FUffl0HumWdQ84lUXIy4oFVeUKf_n99detMw_w&_nc_zt=1&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=OZwt8QnJPxRtH26DkzqG9Q&_nc_tpa=Q5bMBQKtisLaadehwfWiE53xXSe_kupUcNGtBuB50PKsd75AhS8QI70JRlxbgvt3D3f3IWiidSiB6uQgQQ&stp=dst-emg0_fr_q75_tt6&ur=f0a831&_nc_sid=64c8fc&oh=00_AQQhbFUzqp2bRFtg4ljC5Y6iWRIyDuCbUlwkj9saw2VzUA&oe=6AE9048F"
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Septiembre 2026 2 - Copia",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 179.13,
+     "impressions": 92733,
+     "clicks": 2471,
+     "ctr": 0.0266,
+     "conversations": 293,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "Video 1",
-     "campaign": "Amplio G | WA",
-     "spend": 132.3,
-     "impressions": 36008,
-     "clicks": 1615,
-     "ctr": 0.0449,
-     "conversations": 118,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/Dd4m6zigq08/",
-     "thumbnail": "https://scontent-fra5-1.xx.fbcdn.net/v/t15.5256-10/829189914_1515191000444823_5698235903098808803_n.jpg?_nc_cat=110&ccb=1-7&_nc_ohc=UMlsk-wwYxoQ7kNvwEBBvSR&_nc_oc=AdosWsM_EmLkIFarN5e_LlZPZZtydsHL6KCWuMO9vlv1TK-zk2aKKeVnhpS2YUKqFh8&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQJHXCRofTozKkCPcQoDneAmc2beGHo7eZhw0PQHZJfMPZXHpI0xI3o_D16ebrWHO3R72Uw14Z1axA&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQSuYXc6BXhat3aRvNaAKeYwz6CFyThA1BJtzAHPkrAO2w&oe=6AE91CA9"
+     "campaign": "Para El Consumidor",
+     "spend": 143.1,
+     "impressions": 38332,
+     "clicks": 1713,
+     "ctr": 0.0447,
+     "conversations": 126,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "Video 1 segundo hook",
-     "campaign": "Amplio G | WA",
-     "spend": 43.35,
-     "impressions": 13085,
-     "clicks": 534,
+     "campaign": "Para El Consumidor",
+     "spend": 44.02,
+     "impressions": 13224,
+     "clicks": 539,
      "ctr": 0.0408,
      "conversations": 36,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/DeAOanWAqK8/",
-     "thumbnail": "https://scontent-fra3-2.xx.fbcdn.net/v/t15.5256-10/828873210_868416269598525_3407431877175530066_n.jpg?_nc_cat=107&ccb=1-7&_nc_ohc=geoDt-jXhr4Q7kNvwG1FZCA&_nc_oc=AdqG9L2PQLwNIHN13NFrcApDHcGWUzuUbJXcmadrAymJcyP4SddhkV2aFcPF4umdwqI&_nc_zt=23&_nc_ht=scontent-fra3-2.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQL33SQ2eisiD2CDz8kDfQStmx4PeZpvfJT5Eb-bWV_ki7fo_zEoVYYPuoBNmfMNFVwYEjX1L1XtDQ&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQTsHXy3fJ27u0zlxtTIRQh0p29ShD1y-i6NtyaOoSDEqw&oe=6AE92844"
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "Dulce De la Casa 3",
-     "campaign": "Amplio G | WA",
-     "spend": 20.31,
-     "impressions": 4948,
-     "clicks": 168,
-     "ctr": 0.034,
-     "conversations": 10,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/Dejw4dMAFW3/",
-     "thumbnail": "https://scontent-fra5-1.xx.fbcdn.net/v/t15.5256-10/828507240_4507175846236545_3830722527266484841_n.jpg?_nc_cat=108&ccb=1-7&_nc_ohc=PlipSreDFJ0Q7kNvwEBpj-r&_nc_oc=AdqluCV3ZVdXOw83ACkCVxYytQvncNvV7qBCDEcNHb3NOYzjPEdbWXKkQfV7CNq-CHg&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQIe5YYa52MqaMCvIHLIKJX_pkgOKtbnRyTx33kck9qm_c4bHoz7MxbOI4JiC4l93bbWy7RpTqCGjA&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQSLKYbNj_MUE1Wae2oA0Gl4fGrnL6B-s6aHx5XHCbGq4A&oe=6AE915AA"
+     "campaign": "Para El Consumidor",
+     "spend": 24.32,
+     "impressions": 5930,
+     "clicks": 207,
+     "ctr": 0.0349,
+     "conversations": 12,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "Miel Picante 2",
-     "campaign": "Amplio G | WA",
-     "spend": 12.04,
-     "impressions": 3376,
-     "clicks": 92,
-     "ctr": 0.0272,
+     "campaign": "Para El Consumidor",
+     "spend": 12.85,
+     "impressions": 3527,
+     "clicks": 93,
+     "ctr": 0.0264,
      "conversations": 3,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/Dej2St0AHlq/",
-     "thumbnail": "https://scontent-fra3-1.xx.fbcdn.net/v/t15.5256-10/849952550_4562433757346933_6410376157904400149_n.jpg?_nc_cat=103&ccb=1-7&_nc_ohc=Kw1GQxRKLzkQ7kNvwH39plS&_nc_oc=Adqy-xXwN9yf4X0ZmEIf-Aay0Wcav689YhWQzv1Y98CLjZoDv87wcoa6YbIx5Xr46kw&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQIL1vBr7ZBTkrrB6uZKDD66JI5uB0mYKThN_EJYYYgRL_CfQ7hkAsx-GAcV0LV1c85sNUePscdUJw&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQTjMo1VqpaWDuRywIZTv3J-uoNncTdZ7N42Qquwk12UsQ&oe=6AE9124A"
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "MIel Picante 3",
-     "campaign": "Amplio G | WA",
-     "spend": 9.31,
-     "impressions": 2474,
-     "clicks": 56,
-     "ctr": 0.0226,
+     "campaign": "Para El Consumidor",
+     "spend": 10.78,
+     "impressions": 2807,
+     "clicks": 63,
+     "ctr": 0.0224,
      "conversations": 4,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/Dej3Ca8gdPu/",
-     "thumbnail": "https://scontent-fra3-2.xx.fbcdn.net/v/t15.5256-10/849774142_1383625810203386_5436721919891671450_n.jpg?_nc_cat=111&ccb=1-7&_nc_ohc=M-bRR1SxwWEQ7kNvwERlNjp&_nc_oc=Adot6ysJ8fk3pBx-vfwE1WSW8yRWoVVq2grGSULKI86p5-FcH9u8L-x4kpDfCWtKHNs&_nc_zt=23&_nc_ht=scontent-fra3-2.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQKvdLJZLpFqgBkzjPlmuDJifT9sRPGeBvQY5a4kfrejpIrw25m0FojQLMnRV5OhL6wj8BdcRdkO5Q&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQTnHLISy-i6grx-WgSm0R5tGzhBvYh8BuzNchQzMFSl4A&oe=6AE910D4"
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "Dulce De la Casa 1",
-     "campaign": "Amplio G | WA",
-     "spend": 6.4,
-     "impressions": 1114,
-     "clicks": 47,
-     "ctr": 0.0422,
-     "conversations": 0,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/Dejul0qgWQF/",
-     "thumbnail": "https://scontent-fra3-1.xx.fbcdn.net/v/t15.5256-10/852243880_1422034326795953_3201626757339037664_n.jpg?_nc_cat=101&ccb=1-7&_nc_ohc=pjv1bmNB6C8Q7kNvwHt53Wx&_nc_oc=AdrBfjmMAB4YN4ukhiXo2yTzvngxFaajuj8ag3h5wDFMjndvZxCPQc8zX-UGU0oxgaU&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQK79XVA3cOrqA2jFntzCy4ZaKzhT0KPOgZBtBmIIoNbVWDtDD4T_yspwOs2y5n1vq5W2SXKYB0OLA&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQQzdYGovXIaGgI2itN6miEzKG3cBxISTMdbWP76uQt7sQ&oe=6AE90DFD"
+     "campaign": "Para El Consumidor",
+     "spend": 8.02,
+     "impressions": 1530,
+     "clicks": 72,
+     "ctr": 0.0471,
+     "conversations": 1,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
-     "name": "Combo Dulce De La Casa 2",
-     "campaign": "Amplio G | WA",
-     "spend": 4.36,
-     "impressions": 1176,
-     "clicks": 52,
-     "ctr": 0.0442,
+     "name": "Combo",
+     "campaign": "Para El Consumidor",
+     "spend": 4.79,
+     "impressions": 1333,
+     "clicks": 57,
+     "ctr": 0.0428,
      "conversations": 2,
-     "format": "video",
-     "permalink": "https://www.instagram.com/p/Dejvt2zAu8V/",
-     "thumbnail": "https://scontent-fra3-2.xx.fbcdn.net/v/t15.5256-10/852645266_976997188140951_6482093556533304746_n.jpg?_nc_cat=104&ccb=1-7&_nc_ohc=whKQIPyqgJkQ7kNvwGApVam&_nc_oc=Adprr6xaL4Pxv07sO4TXCberIFxHh4mZaWaDH21clp3ofPPmMQ2y3_slxykvVKz6e9I&_nc_zt=23&_nc_ht=scontent-fra3-2.xx&edm=AEuWsiQEAAAA&_nc_gid=aWkwy2TAjOGF2w_dxLFqUw&_nc_tpa=Q5bMBQI7v3FXucvFwnUjWlQImsAX-A7hwzJFsiyykdwxecXX_d2X4qX6HyAEmsbJr3CWQiXsBS2-UhGmpw&stp=c0.5000x0.5000f_dst-emg0_p1024x1024_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQSregsYkfI8T_prigs4gdV9o3aAt6w9Q5V1DVjOYGBWLA&oe=6AE91AD6"
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
     },
     {
      "name": "Otros 3 anuncios",
      "campaign": "Varias campañas",
-     "spend": 5.2,
-     "impressions": 2372,
-     "clicks": 83,
-     "ctr": 0.03499156829679595,
+     "spend": 5.42,
+     "impressions": 2432,
+     "clicks": 84,
+     "ctr": 0.03453947368421053,
      "conversations": 11,
      "format": null,
      "permalink": null,
@@ -1104,34 +1104,579 @@
     },
     {
      "date": "2026-10-28",
-     "spend": 22.14,
-     "impressions": 7093,
-     "clicks": 206,
+     "spend": 22.16,
+     "impressions": 7109,
+     "clicks": 207,
      "conversations": 19
     },
     {
      "date": "2026-10-29",
-     "spend": 1.71,
-     "impressions": 646,
-     "clicks": 25,
-     "conversations": 2
+     "spend": 18.53,
+     "impressions": 7367,
+     "clicks": 200,
+     "conversations": 18
+    },
+    {
+     "date": "2026-10-30",
+     "spend": 16.96,
+     "impressions": 6481,
+     "clicks": 187,
+     "conversations": 30
+    },
+    {
+     "date": "2026-10-31",
+     "spend": 21.04,
+     "impressions": 8296,
+     "clicks": 232,
+     "conversations": 23
     }
    ],
    "insights": {
-    "summary": "Octubre 2026 (en curso, datos al 29): 710 conversaciones iniciadas con $562.80 de inversión, a $0.79 por conversación (peor que septiembre: $0.31).",
+    "summary": "Octubre 2026: 779 conversaciones iniciadas con $617.64 de inversión, a $0.79 por conversación (peor que septiembre: $0.31).",
     "wins": [
-     "“Septiembre 2026 2” es la campaña más eficiente: $0.17 por conversación (8 conversaciones).",
-     "El mejor anuncio es “Septiembre 2026 2 - Copia”: 275 conversaciones a $0.61 cada una."
+     "“Septiembre 2026 2” es la campaña más eficiente: $0.17 por conversación (8 conversaciones)."
     ],
     "watch": [
-     "El costo por conversación subió 158%: de $0.31 a $0.79.",
-     "“Amplio G | WA” gastó $231.23 y generó 173 conversaciones ($1.34 cada una, 1.7 veces el promedio).",
+     "El costo por conversación subió 159%: de $0.31 a $0.79.",
+     "“Para El Consumidor” gastó $251.26 y generó 184 conversaciones ($1.37 cada una, 1.7 veces el promedio).",
      "El CTR bajó de 3.6% a 3.0%."
     ],
     "next": [
-     "Mover presupuesto de “Amplio G | WA” a “Septiembre 2026 2”, o pausar sus anuncios de bajo rendimiento.",
-     "Renovar creativos para bajar la frecuencia y recuperar el CTR.",
-     "Hacer nuevas piezas con el estilo de “Septiembre 2026 2 - Copia”."
+     "Mover presupuesto de “Para El Consumidor” a “Septiembre 2026 2”, o pausar sus anuncios de bajo rendimiento.",
+     "Renovar creativos para bajar la frecuencia y recuperar el CTR."
+    ]
+   }
+  },
+  "2026-11": {
+   "label": "Noviembre 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 502.22,
+    "impressions": 217396,
+    "reach": 72846,
+    "clicks": 5940,
+    "link_clicks": 2296,
+    "ctr": 0.0273,
+    "cpc": 0.0845,
+    "cpm": 2.3102,
+    "frequency": 2.9843,
+    "leads": 15,
+    "conversations": 592,
+    "engagement": 12870
+   },
+   "campaigns": [
+    {
+     "name": "Para El Consumidor",
+     "objective": "OUTCOME_SALES",
+     "spend": 122.7,
+     "impressions": 31046,
+     "reach": 16405,
+     "clicks": 1049,
+     "ctr": 0.0338,
+     "conversations": 74,
+     "engagement": 10385
+    },
+    {
+     "name": "Campaña Recuerditos Nueva",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 379.52,
+     "impressions": 186350,
+     "reach": 58837,
+     "clicks": 4891,
+     "ctr": 0.0262,
+     "conversations": 518,
+     "engagement": 2485
+    }
+   ],
+   "ads": [
+    {
+     "name": "Septiembre 2026 2",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 252.01,
+     "impressions": 129399,
+     "clicks": 3281,
+     "ctr": 0.0254,
+     "conversations": 369,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Septiembre 2026 2 - Copia",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 127.51,
+     "impressions": 56951,
+     "clicks": 1610,
+     "ctr": 0.0283,
+     "conversations": 149,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Video 1",
+     "campaign": "Para El Consumidor",
+     "spend": 54.52,
+     "impressions": 12883,
+     "clicks": 492,
+     "ctr": 0.0382,
+     "conversations": 27,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Dulce De la Casa 3",
+     "campaign": "Para El Consumidor",
+     "spend": 23.26,
+     "impressions": 6650,
+     "clicks": 214,
+     "ctr": 0.0322,
+     "conversations": 18,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "MIel Picante 3",
+     "campaign": "Para El Consumidor",
+     "spend": 15.7,
+     "impressions": 4298,
+     "clicks": 91,
+     "ctr": 0.0212,
+     "conversations": 7,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Dulce De la Casa 1",
+     "campaign": "Para El Consumidor",
+     "spend": 15.14,
+     "impressions": 3717,
+     "clicks": 147,
+     "ctr": 0.0395,
+     "conversations": 14,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Miel Picante 1",
+     "campaign": "Para El Consumidor",
+     "spend": 5.31,
+     "impressions": 1106,
+     "clicks": 27,
+     "ctr": 0.0244,
+     "conversations": 2,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Video 1 segundo hook",
+     "campaign": "Para El Consumidor",
+     "spend": 3.08,
+     "impressions": 1012,
+     "clicks": 36,
+     "ctr": 0.0356,
+     "conversations": 4,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Miel Picante 2",
+     "campaign": "Para El Consumidor",
+     "spend": 3.06,
+     "impressions": 661,
+     "clicks": 17,
+     "ctr": 0.0257,
+     "conversations": 1,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Combo",
+     "campaign": "Para El Consumidor",
+     "spend": 2.63,
+     "impressions": 719,
+     "clicks": 25,
+     "ctr": 0.0348,
+     "conversations": 1,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-11-01",
+     "spend": 27.8,
+     "impressions": 16709,
+     "clicks": 351,
+     "conversations": 29
+    },
+    {
+     "date": "2026-11-02",
+     "spend": 26.92,
+     "impressions": 12020,
+     "clicks": 287,
+     "conversations": 18
+    },
+    {
+     "date": "2026-11-03",
+     "spend": 24.13,
+     "impressions": 10096,
+     "clicks": 259,
+     "conversations": 29
+    },
+    {
+     "date": "2026-11-04",
+     "spend": 22.46,
+     "impressions": 8014,
+     "clicks": 209,
+     "conversations": 21
+    },
+    {
+     "date": "2026-11-05",
+     "spend": 21.57,
+     "impressions": 8678,
+     "clicks": 265,
+     "conversations": 22
+    },
+    {
+     "date": "2026-11-06",
+     "spend": 15.25,
+     "impressions": 6207,
+     "clicks": 180,
+     "conversations": 16
+    },
+    {
+     "date": "2026-11-07",
+     "spend": 15.67,
+     "impressions": 7376,
+     "clicks": 186,
+     "conversations": 21
+    },
+    {
+     "date": "2026-11-08",
+     "spend": 22.58,
+     "impressions": 9905,
+     "clicks": 327,
+     "conversations": 27
+    },
+    {
+     "date": "2026-11-09",
+     "spend": 26.32,
+     "impressions": 11502,
+     "clicks": 311,
+     "conversations": 30
+    },
+    {
+     "date": "2026-11-10",
+     "spend": 25.97,
+     "impressions": 10171,
+     "clicks": 317,
+     "conversations": 39
+    },
+    {
+     "date": "2026-11-11",
+     "spend": 22.7,
+     "impressions": 8166,
+     "clicks": 225,
+     "conversations": 23
+    },
+    {
+     "date": "2026-11-12",
+     "spend": 18.17,
+     "impressions": 7099,
+     "clicks": 212,
+     "conversations": 24
+    },
+    {
+     "date": "2026-11-13",
+     "spend": 18.32,
+     "impressions": 8877,
+     "clicks": 205,
+     "conversations": 18
+    },
+    {
+     "date": "2026-11-14",
+     "spend": 19.8,
+     "impressions": 9138,
+     "clicks": 206,
+     "conversations": 32
+    },
+    {
+     "date": "2026-11-15",
+     "spend": 25.71,
+     "impressions": 9877,
+     "clicks": 258,
+     "conversations": 22
+    },
+    {
+     "date": "2026-11-16",
+     "spend": 19.67,
+     "impressions": 8267,
+     "clicks": 200,
+     "conversations": 16
+    },
+    {
+     "date": "2026-11-17",
+     "spend": 14.96,
+     "impressions": 6377,
+     "clicks": 179,
+     "conversations": 16
+    },
+    {
+     "date": "2026-11-18",
+     "spend": 13.5,
+     "impressions": 4960,
+     "clicks": 157,
+     "conversations": 14
+    },
+    {
+     "date": "2026-11-19",
+     "spend": 10.55,
+     "impressions": 5107,
+     "clicks": 114,
+     "conversations": 17
+    },
+    {
+     "date": "2026-11-20",
+     "spend": 12.94,
+     "impressions": 6389,
+     "clicks": 209,
+     "conversations": 22
+    },
+    {
+     "date": "2026-11-21",
+     "spend": 11.66,
+     "impressions": 5772,
+     "clicks": 169,
+     "conversations": 12
+    },
+    {
+     "date": "2026-11-22",
+     "spend": 15.04,
+     "impressions": 8342,
+     "clicks": 226,
+     "conversations": 25
+    },
+    {
+     "date": "2026-11-23",
+     "spend": 17.0,
+     "impressions": 6635,
+     "clicks": 205,
+     "conversations": 20
+    },
+    {
+     "date": "2026-11-24",
+     "spend": 16.9,
+     "impressions": 6749,
+     "clicks": 238,
+     "conversations": 26
+    },
+    {
+     "date": "2026-11-25",
+     "spend": 12.18,
+     "impressions": 5049,
+     "clicks": 175,
+     "conversations": 20
+    },
+    {
+     "date": "2026-11-26",
+     "spend": 12.61,
+     "impressions": 5096,
+     "clicks": 134,
+     "conversations": 15
+    },
+    {
+     "date": "2026-11-27",
+     "spend": 11.84,
+     "impressions": 4818,
+     "clicks": 136,
+     "conversations": 16
+    },
+    {
+     "date": "2026-11-28",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-11-29",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-11-30",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    }
+   ],
+   "insights": {
+    "summary": "Noviembre 2026: 592 conversaciones iniciadas con $502.22 de inversión, a $0.85 por conversación (peor que octubre: $0.79).",
+    "wins": [
+     "“Campaña Recuerditos Nueva” es la campaña más eficiente: $0.73 por conversación (518 conversaciones)."
+    ],
+    "watch": [
+     "“Para El Consumidor” gastó $122.70 y generó 74 conversaciones ($1.66 cada una, 2.0 veces el promedio).",
+     "La frecuencia está en 3.0: la audiencia ve los mismos anuncios varias veces."
+    ],
+    "next": [
+     "Mover presupuesto de “Para El Consumidor” a “Campaña Recuerditos Nueva”, o pausar sus anuncios de bajo rendimiento.",
+     "Renovar creativos para bajar la frecuencia y recuperar el CTR."
+    ]
+   }
+  },
+  "2026-12": {
+   "label": "Diciembre 2026",
+   "partial": true,
+   "through": "2026-12-03",
+   "totals": {
+    "spend": 78.56,
+    "impressions": 41974,
+    "reach": 24304,
+    "clicks": 1734,
+    "link_clicks": 383,
+    "ctr": 0.0413,
+    "cpc": 0.0453,
+    "cpm": 1.8716,
+    "frequency": 1.727,
+    "leads": 1,
+    "conversations": 164,
+    "engagement": 8158
+   },
+   "campaigns": [
+    {
+     "name": "Para El Consumidor",
+     "objective": "OUTCOME_SALES",
+     "spend": 24.98,
+     "impressions": 12830,
+     "reach": 9295,
+     "clicks": 978,
+     "ctr": 0.0762,
+     "conversations": 98,
+     "engagement": 5003
+    },
+    {
+     "name": "Campaña Recuerditos Nueva",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 53.58,
+     "impressions": 29144,
+     "reach": 15427,
+     "clicks": 756,
+     "ctr": 0.0259,
+     "conversations": 66,
+     "engagement": 3155
+    }
+   ],
+   "ads": [
+    {
+     "name": "Septiembre 2026 2",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 28.55,
+     "impressions": 14100,
+     "clicks": 397,
+     "ctr": 0.0282,
+     "conversations": 32,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Combo Opa",
+     "campaign": "Para El Consumidor",
+     "spend": 24.98,
+     "impressions": 12830,
+     "clicks": 978,
+     "ctr": 0.0762,
+     "conversations": 98,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Boda | Recuerditos dic 2026",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 16.67,
+     "impressions": 9525,
+     "clicks": 228,
+     "ctr": 0.0239,
+     "conversations": 24,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Baby shower | Recuerditos dic 2026",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 4.94,
+     "impressions": 3125,
+     "clicks": 82,
+     "ctr": 0.0262,
+     "conversations": 4,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    },
+    {
+     "name": "Bautizo | Recuerditos dic 2026",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 3.42,
+     "impressions": 2394,
+     "clicks": 49,
+     "ctr": 0.0205,
+     "conversations": 6,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": null
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-01",
+     "spend": 14.0,
+     "impressions": 7882,
+     "clicks": 246,
+     "conversations": 21
+    },
+    {
+     "date": "2026-12-02",
+     "spend": 33.28,
+     "impressions": 16085,
+     "clicks": 703,
+     "conversations": 73
+    },
+    {
+     "date": "2026-12-03",
+     "spend": 31.28,
+     "impressions": 18007,
+     "clicks": 785,
+     "conversations": 70
+    }
+   ],
+   "insights": {
+    "summary": "Diciembre 2026 (en curso, datos al 3): 164 conversaciones iniciadas con $78.56 de inversión, a $0.48 por conversación (mejor que noviembre: $0.85).",
+    "wins": [
+     "El costo por conversación bajó 44%: de $0.85 a $0.48.",
+     "“Para El Consumidor” es la campaña más eficiente: $0.25 por conversación (98 conversaciones).",
+     "El CTR subió de 2.7% a 4.1%."
+    ],
+    "watch": [
+     "“Campaña Recuerditos Nueva” gastó $53.58 y generó 66 conversaciones ($0.81 cada una, 1.7 veces el promedio)."
+    ],
+    "next": [
+     "Mover presupuesto de “Campaña Recuerditos Nueva” a “Para El Consumidor”, o pausar sus anuncios de bajo rendimiento."
     ]
    }
   }
@@ -3312,5 +3857,5 @@
    }
   }
  },
- "updated_time": "07:43"
+ "updated_time": "22:48"
 }
