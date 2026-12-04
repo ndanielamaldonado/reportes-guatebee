@@ -146,10 +146,11 @@ def build_month(y, m, until):
     ids = [r["ad_id"] for r in rows if r.get("ad_id")]
     for i in range(0, len(ids), 50):
         try:
-            body = graph("", ids=",".join(ids[i:i + 50]),
-                         fields="creative{object_type,thumbnail_url,instagram_permalink_url,video_id}")
-            for k, v in body.items():
-                creatives[k] = v.get("creative") or {}
+            rows_c = graph_all(f"act_{ACCOUNT_ID}/ads", limit=50,
+                               filtering=json.dumps([{"field": "id", "operator": "IN", "value": ids[i:i + 50]}]),
+                               fields="id,creative{object_type,thumbnail_url,instagram_permalink_url,video_id}")
+            for v in rows_c:
+                creatives[v["id"]] = v.get("creative") or {}
         except MetaError as e:
             print(f"Creativos {y}-{m:02d}: {e}", file=sys.stderr)
     ads = []
@@ -654,6 +655,13 @@ def main():
     except MetaError as e:
         # No se toca data.json: el reporte sigue mostrando los últimos datos buenos.
         sys.exit(f"El token de Meta no funciona, no se actualizó nada: {e}")
+    global IG_ACCOUNT
+    try:  # usa la cuenta de Instagram vinculada a la página, si Meta la informa
+        linked = graph(FB_PAGE, token=page_token(), fields="instagram_business_account").get("instagram_business_account")
+        if linked and linked.get("id"):
+            IG_ACCOUNT = linked["id"]
+    except MetaError as e:
+        print(f"Instagram vinculado a la página: {e}", file=sys.stderr)
 
     now_dt = dt.datetime.now(TZ)
     now = now_dt.date()
