@@ -16,12 +16,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Descargar datos de Windsor.ai
+      - name: Descargar datos de la API de Meta
         env:
-          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
-        run: |
-          if [ -f scriptsupdate.py ]; then mkdir -p scripts && cp scriptsupdate.py scripts/update.py; fi
-          python scripts/update.py
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+        run: python scripts/update.py
       - name: Guardar cambios
         run: |
           git config user.name "reportes-bot"
