@@ -7,6 +7,1871 @@
  "updated": "2026-12-03",
  "source": "la API de Meta",
  "months": {
+  "2026-01": {
+   "label": "Enero 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 123.14,
+    "impressions": 98705,
+    "reach": 66812,
+    "clicks": 2671,
+    "link_clicks": 1064,
+    "ctr": 0.0271,
+    "cpc": 0.0461,
+    "cpm": 1.2476,
+    "frequency": 1.4774,
+    "leads": 2,
+    "conversations": 197,
+    "engagement": 1245
+   },
+   "campaigns": [
+    {
+     "name": "Recuerdos diciembre 2025",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 29.58,
+     "impressions": 28303,
+     "reach": 19854,
+     "clicks": 730,
+     "ctr": 0.0258,
+     "conversations": 46,
+     "engagement": 429
+    },
+    {
+     "name": "Enero 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 93.56,
+     "impressions": 70402,
+     "reach": 50009,
+     "clicks": 1941,
+     "ctr": 0.0276,
+     "conversations": 151,
+     "engagement": 816
+    }
+   ],
+   "ads": [
+    {
+     "name": "Enero 2026",
+     "campaign": "Enero 2026",
+     "spend": 93.56,
+     "impressions": 70402,
+     "clicks": 1941,
+     "ctr": 0.0276,
+     "conversations": 151,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DTuM5wggELN/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/617835524_4245471185710587_5369807470687005850_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=kzstOq5EI4sQ7kNvwFjiPW6&_nc_oc=AdpWQ76XJz4WOJC3anq-_n9Kga5AFUpIdhouKj5YuIMQeTdg8C0jCrji7O4m77jyPfE&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=mTgnK7PD3gtmD6YemyoYSw&_nc_tpa=Q5bMBQIu003XZQMCsUyjsuJZCaXkLWtEYAPts7mccRgxooBAnr-FeyCxIN0HK9ukvqDO5HGAVnvwWQm69w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWNGHXSp8WUuE9JBfqXRSCoxI9m9cktBVeXVOO-lZqVGw&oe=6B18293A"
+    },
+    {
+     "name": "Recuerdos diciembre 2025",
+     "campaign": "Recuerdos diciembre 2025",
+     "spend": 29.58,
+     "impressions": 28303,
+     "clicks": 730,
+     "ctr": 0.0258,
+     "conversations": 46,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DSVSMGDABlB/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/598760542_4216053001985739_8973853368642336731_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=pE3MJftK4qUQ7kNvwG92I3n&_nc_oc=AdrBG4BcqUPf2Jp2Wv2HxuKH-qaso1RWzRKWeVLRkwOD0bzxHoPpAi-8KVxnAfG4S5Y&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=mTgnK7PD3gtmD6YemyoYSw&_nc_tpa=Q5bMBQIIlkrk--MmpWkqSD2OtqYE__hc9P6UzK1J0mLYBn1Ne_bQ9Bi83Sy7zSbDqDGcCV_f6bOE1nsXRQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUeCvTWc510Y5LIAmgHIAOlNxoGw_IXCYkTi3dqlVmYIg&oe=6B1816B3"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-01-01",
+     "spend": 8.71,
+     "impressions": 10712,
+     "clicks": 254,
+     "conversations": 11
+    },
+    {
+     "date": "2026-01-02",
+     "spend": 10.21,
+     "impressions": 6783,
+     "clicks": 219,
+     "conversations": 18
+    },
+    {
+     "date": "2026-01-03",
+     "spend": 10.04,
+     "impressions": 10274,
+     "clicks": 245,
+     "conversations": 14
+    },
+    {
+     "date": "2026-01-04",
+     "spend": 0.62,
+     "impressions": 534,
+     "clicks": 12,
+     "conversations": 1
+    },
+    {
+     "date": "2026-01-05",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-01-06",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-01-07",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 2
+    },
+    {
+     "date": "2026-01-08",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-01-17",
+     "spend": 0.08,
+     "impressions": 165,
+     "clicks": 7,
+     "conversations": 1
+    },
+    {
+     "date": "2026-01-19",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-01-20",
+     "spend": 46.43,
+     "impressions": 34891,
+     "clicks": 348,
+     "conversations": 5
+    },
+    {
+     "date": "2026-01-21",
+     "spend": 3.83,
+     "impressions": 2280,
+     "clicks": 86,
+     "conversations": 8
+    },
+    {
+     "date": "2026-01-22",
+     "spend": 4.24,
+     "impressions": 2174,
+     "clicks": 128,
+     "conversations": 9
+    },
+    {
+     "date": "2026-01-23",
+     "spend": 4.61,
+     "impressions": 3214,
+     "clicks": 174,
+     "conversations": 21
+    },
+    {
+     "date": "2026-01-24",
+     "spend": 4.25,
+     "impressions": 3275,
+     "clicks": 137,
+     "conversations": 19
+    },
+    {
+     "date": "2026-01-25",
+     "spend": 4.7,
+     "impressions": 4222,
+     "clicks": 193,
+     "conversations": 19
+    },
+    {
+     "date": "2026-01-26",
+     "spend": 5.32,
+     "impressions": 4625,
+     "clicks": 223,
+     "conversations": 17
+    },
+    {
+     "date": "2026-01-27",
+     "spend": 4.22,
+     "impressions": 4052,
+     "clicks": 162,
+     "conversations": 16
+    },
+    {
+     "date": "2026-01-28",
+     "spend": 3.84,
+     "impressions": 3048,
+     "clicks": 144,
+     "conversations": 14
+    },
+    {
+     "date": "2026-01-29",
+     "spend": 4.08,
+     "impressions": 3280,
+     "clicks": 109,
+     "conversations": 6
+    },
+    {
+     "date": "2026-01-30",
+     "spend": 3.99,
+     "impressions": 2374,
+     "clicks": 116,
+     "conversations": 9
+    },
+    {
+     "date": "2026-01-31",
+     "spend": 3.97,
+     "impressions": 2802,
+     "clicks": 114,
+     "conversations": 7
+    }
+   ],
+   "insights": {
+    "summary": "Enero 2026: 197 conversaciones iniciadas con $123.14 de inversión, a $0.63 por conversación.",
+    "wins": [
+     "“Enero 2026” es la campaña más eficiente: $0.62 por conversación (151 conversaciones).",
+     "El mejor anuncio es “Enero 2026”: 151 conversaciones a $0.62 cada una."
+    ],
+    "watch": [],
+    "next": [
+     "Escalar el presupuesto de “Enero 2026” mientras mantenga el costo por conversación.",
+     "Hacer nuevas piezas con el estilo de “Enero 2026”."
+    ]
+   }
+  },
+  "2026-02": {
+   "label": "Febrero 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 153.96,
+    "impressions": 84868,
+    "reach": 20739,
+    "clicks": 3379,
+    "link_clicks": 1175,
+    "ctr": 0.0398,
+    "cpc": 0.0456,
+    "cpm": 1.8141,
+    "frequency": 4.0922,
+    "leads": 2,
+    "conversations": 273,
+    "engagement": 1373
+   },
+   "campaigns": [
+    {
+     "name": "Enero 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 6.35,
+     "impressions": 5730,
+     "reach": 4099,
+     "clicks": 192,
+     "ctr": 0.0335,
+     "conversations": 13,
+     "engagement": 87
+    },
+    {
+     "name": "Recuerdos febrero 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 97.62,
+     "impressions": 48550,
+     "reach": 13198,
+     "clicks": 2127,
+     "ctr": 0.0438,
+     "conversations": 210,
+     "engagement": 1003
+    },
+    {
+     "name": "Pauta propóleo 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 49.99,
+     "impressions": 30588,
+     "reach": 7639,
+     "clicks": 1060,
+     "ctr": 0.0347,
+     "conversations": 50,
+     "engagement": 283
+    }
+   ],
+   "ads": [
+    {
+     "name": "Recuerdos Febrero 2026",
+     "campaign": "Recuerdos febrero 2026",
+     "spend": 97.62,
+     "impressions": 48550,
+     "clicks": 2127,
+     "ctr": 0.0438,
+     "conversations": 210,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DUTqWkJgH8n/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/624751720_4262357604021945_4774666645642989544_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=aValVEHNXvkQ7kNvwESneo2&_nc_oc=Adp9j27uOnD90QOOpq4eyi7HojE1aqUC0nFei0ZXxvjyfGCFJ_ZCIIF2EnOwR_UgbAs&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=42YMQArHNCv-zm30zHI_oQ&_nc_tpa=Q5bMBQIytk6dPa12C-IxBwMtnnKO7DwJ3DhKrKq5pTC0vONnwrL5VV5jgf2znauv8fYIovKUUVMvVR9Q9A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXH_zknIE7UFscjkgokEo-JUwPkPHL0YaRfx6yK-424nw&oe=6B181BDB"
+    },
+    {
+     "name": "Pauta propóleo 2026",
+     "campaign": "Pauta propóleo 2026",
+     "spend": 49.99,
+     "impressions": 30588,
+     "clicks": 1060,
+     "ctr": 0.0347,
+     "conversations": 50,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DUTsm-7AOCa/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/624649347_4262367954020910_1209030867335721578_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=gwfAZA11VjoQ7kNvwFfiVs4&_nc_oc=AdpMQaJlWMXCylGX-IIp0oTLpARKzv9YPTDwwoXshV5Z80TY5jdH2-Kdct-YJVZDvhk&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=42YMQArHNCv-zm30zHI_oQ&_nc_tpa=Q5bMBQKXCBJ_4MHUAOSsXJ7tCbP0mo5xrZavCoAPSxLLO9Vs3pOgKTexdSVH6Fl-7aFU8unyut9OW8p4cg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX8qPX5mdMCtFxLUrOrfxbZk6tm78M4jsuusnKK7P8q0g&oe=6B18340E"
+    },
+    {
+     "name": "Enero 2026",
+     "campaign": "Enero 2026",
+     "spend": 6.35,
+     "impressions": 5730,
+     "clicks": 192,
+     "ctr": 0.0335,
+     "conversations": 13,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DTuM5wggELN/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/617835524_4245471185710587_5369807470687005850_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=kzstOq5EI4sQ7kNvwFjiPW6&_nc_oc=AdpWQ76XJz4WOJC3anq-_n9Kga5AFUpIdhouKj5YuIMQeTdg8C0jCrji7O4m77jyPfE&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=42YMQArHNCv-zm30zHI_oQ&_nc_tpa=Q5bMBQLVnu945cADJAx6M0wdZbwQjx1TqEqQA8_fIkr92GJzrc4SLPoHAhzGyMkOJfQ7_7LVOI25_t-YIQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVJO12vP7ryQLNE3npl8sJHe-kH65ED5ZAtX3HyyFNlKA&oe=6B18293A"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-02-01",
+     "spend": 4.24,
+     "impressions": 4011,
+     "clicks": 137,
+     "conversations": 9
+    },
+    {
+     "date": "2026-02-02",
+     "spend": 2.11,
+     "impressions": 1719,
+     "clicks": 55,
+     "conversations": 3
+    },
+    {
+     "date": "2026-02-03",
+     "spend": 2.74,
+     "impressions": 2292,
+     "clicks": 140,
+     "conversations": 8
+    },
+    {
+     "date": "2026-02-04",
+     "spend": 6.1,
+     "impressions": 3030,
+     "clicks": 217,
+     "conversations": 11
+    },
+    {
+     "date": "2026-02-05",
+     "spend": 5.21,
+     "impressions": 4900,
+     "clicks": 185,
+     "conversations": 10
+    },
+    {
+     "date": "2026-02-06",
+     "spend": 6.25,
+     "impressions": 3146,
+     "clicks": 176,
+     "conversations": 19
+    },
+    {
+     "date": "2026-02-07",
+     "spend": 6.12,
+     "impressions": 2596,
+     "clicks": 144,
+     "conversations": 9
+    },
+    {
+     "date": "2026-02-08",
+     "spend": 5.3,
+     "impressions": 2811,
+     "clicks": 118,
+     "conversations": 6
+    },
+    {
+     "date": "2026-02-09",
+     "spend": 6.66,
+     "impressions": 2887,
+     "clicks": 112,
+     "conversations": 8
+    },
+    {
+     "date": "2026-02-10",
+     "spend": 6.87,
+     "impressions": 2386,
+     "clicks": 128,
+     "conversations": 10
+    },
+    {
+     "date": "2026-02-11",
+     "spend": 6.37,
+     "impressions": 2321,
+     "clicks": 145,
+     "conversations": 9
+    },
+    {
+     "date": "2026-02-12",
+     "spend": 5.98,
+     "impressions": 5452,
+     "clicks": 96,
+     "conversations": 7
+    },
+    {
+     "date": "2026-02-13",
+     "spend": 5.96,
+     "impressions": 9298,
+     "clicks": 96,
+     "conversations": 8
+    },
+    {
+     "date": "2026-02-14",
+     "spend": 5.94,
+     "impressions": 3796,
+     "clicks": 101,
+     "conversations": 9
+    },
+    {
+     "date": "2026-02-15",
+     "spend": 5.9,
+     "impressions": 3227,
+     "clicks": 103,
+     "conversations": 10
+    },
+    {
+     "date": "2026-02-16",
+     "spend": 7.62,
+     "impressions": 3177,
+     "clicks": 128,
+     "conversations": 17
+    },
+    {
+     "date": "2026-02-17",
+     "spend": 7.31,
+     "impressions": 2672,
+     "clicks": 142,
+     "conversations": 17
+    },
+    {
+     "date": "2026-02-18",
+     "spend": 6.33,
+     "impressions": 2534,
+     "clicks": 105,
+     "conversations": 10
+    },
+    {
+     "date": "2026-02-19",
+     "spend": 5.96,
+     "impressions": 2598,
+     "clicks": 95,
+     "conversations": 7
+    },
+    {
+     "date": "2026-02-20",
+     "spend": 5.39,
+     "impressions": 2695,
+     "clicks": 124,
+     "conversations": 13
+    },
+    {
+     "date": "2026-02-21",
+     "spend": 5.9,
+     "impressions": 2933,
+     "clicks": 144,
+     "conversations": 10
+    },
+    {
+     "date": "2026-02-22",
+     "spend": 5.46,
+     "impressions": 2669,
+     "clicks": 120,
+     "conversations": 6
+    },
+    {
+     "date": "2026-02-23",
+     "spend": 5.53,
+     "impressions": 2293,
+     "clicks": 89,
+     "conversations": 7
+    },
+    {
+     "date": "2026-02-24",
+     "spend": 5.5,
+     "impressions": 2520,
+     "clicks": 117,
+     "conversations": 8
+    },
+    {
+     "date": "2026-02-25",
+     "spend": 4.51,
+     "impressions": 1923,
+     "clicks": 100,
+     "conversations": 13
+    },
+    {
+     "date": "2026-02-26",
+     "spend": 4.48,
+     "impressions": 1754,
+     "clicks": 91,
+     "conversations": 10
+    },
+    {
+     "date": "2026-02-27",
+     "spend": 4.41,
+     "impressions": 1519,
+     "clicks": 79,
+     "conversations": 7
+    },
+    {
+     "date": "2026-02-28",
+     "spend": 3.81,
+     "impressions": 1709,
+     "clicks": 92,
+     "conversations": 12
+    }
+   ],
+   "insights": {
+    "summary": "Febrero 2026: 273 conversaciones iniciadas con $153.96 de inversión, a $0.56 por conversación (mejor que enero: $0.63).",
+    "wins": [
+     "El costo por conversación bajó 10%: de $0.63 a $0.56.",
+     "“Recuerdos febrero 2026” es la campaña más eficiente: $0.46 por conversación (210 conversaciones).",
+     "El mejor anuncio es “Recuerdos Febrero 2026”: 210 conversaciones a $0.46 cada una."
+    ],
+    "watch": [
+     "“Pauta propóleo 2026” gastó $49.99 y generó 50 conversaciones ($1.00 cada una, 1.8 veces el promedio).",
+     "La frecuencia está en 4.1: la audiencia ve los mismos anuncios varias veces."
+    ],
+    "next": [
+     "Mover presupuesto de “Pauta propóleo 2026” a “Recuerdos febrero 2026”, o pausar sus anuncios de bajo rendimiento.",
+     "Renovar creativos para bajar la frecuencia y recuperar el CTR.",
+     "Hacer nuevas piezas con el estilo de “Recuerdos Febrero 2026”."
+    ]
+   }
+  },
+  "2026-03": {
+   "label": "Marzo 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 178.65,
+    "impressions": 118566,
+    "reach": 59207,
+    "clicks": 4366,
+    "link_clicks": 2145,
+    "ctr": 0.0368,
+    "cpc": 0.0409,
+    "cpm": 1.5068,
+    "frequency": 2.0026,
+    "leads": 2,
+    "conversations": 234,
+    "engagement": 5087
+   },
+   "campaigns": [
+    {
+     "name": "Recuerdos febrero 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 2.27,
+     "impressions": 1174,
+     "reach": 942,
+     "clicks": 50,
+     "ctr": 0.0426,
+     "conversations": 6,
+     "engagement": 21
+    },
+    {
+     "name": "recuerdos marzo 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 86.17,
+     "impressions": 52763,
+     "reach": 19641,
+     "clicks": 2025,
+     "ctr": 0.0384,
+     "conversations": 192,
+     "engagement": 3465
+    },
+    {
+     "name": "Polen marzo 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 59.9,
+     "impressions": 24992,
+     "reach": 8697,
+     "clicks": 967,
+     "ctr": 0.0387,
+     "conversations": 34,
+     "engagement": 352
+    },
+    {
+     "name": "Nueva campaña de Interacción Verano",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 30.31,
+     "impressions": 39637,
+     "reach": 32074,
+     "clicks": 1324,
+     "ctr": 0.0334,
+     "conversations": 2,
+     "engagement": 1249
+    }
+   ],
+   "ads": [
+    {
+     "name": "recuerdos marzo 2026",
+     "campaign": "recuerdos marzo 2026",
+     "spend": 86.17,
+     "impressions": 52763,
+     "clicks": 2025,
+     "ctr": 0.0384,
+     "conversations": 192,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DWA3yIcgIcY/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/652485285_4304856823105356_8118220679826618551_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=9Uw4SbY_P28Q7kNvwEa-q8Q&_nc_oc=Adp0H2uK3xtON37S8Z8qUcsi8MR8dI82YcDm7fVZNtSQAxmZ0jiN7hLGMwdDtJkPVEo&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=gdOduk4YRtdDfipzSQTAvw&_nc_tpa=Q5bMBQK0cal7sPJLfg5mF8p9H5miZnFLbGugpRlOTSmBq8DQOhRLQWvcfpsD87lKT92R8HwceWOKPevxNw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWtjYBTBkrxioZljy_LkSR-MaIdJ13Zyh3R-5jWwHw22w&oe=6B181FDC"
+    },
+    {
+     "name": "polen marzo 2026",
+     "campaign": "Polen marzo 2026",
+     "spend": 59.9,
+     "impressions": 24992,
+     "clicks": 967,
+     "ctr": 0.0387,
+     "conversations": 34,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DWA5FYnAE31/",
+     "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t45.1600-4/652216177_4304861169771588_6405618342372535470_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=meBcpGtOUDcQ7kNvwHGPF8r&_nc_oc=Ado-Rl_5wTF5P7RXxO-pp7MpXoA48Cm-npIr38b5Hba6CPW78g4u1sWzZcTIDrEb9GY&_nc_zt=1&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=gdOduk4YRtdDfipzSQTAvw&_nc_tpa=Q5bMBQLaCF09KBJ3sR_JSEe-8NF1H_3yvvV_bd_xOgaK03NhvnQfiZrEIJ7pBHcmp27Tg9gbUlPOUcDolg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUwmPc9j3IOZ5-pekI2LTqPGdmP5WvVL_F4sHtXj4a4Ug&oe=6B181C97"
+    },
+    {
+     "name": "Nuevo anuncio de Interacción verano",
+     "campaign": "Nueva campaña de Interacción Verano",
+     "spend": 30.31,
+     "impressions": 39637,
+     "clicks": 1324,
+     "ctr": 0.0334,
+     "conversations": 2,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DWU1FdBAPPZ/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/655781831_4312796942311344_5756575962632929099_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=B0SN4d8XxpMQ7kNvwFLzN7j&_nc_oc=AdqCJrIgv3vVUhADtntbVBXTfHraCAYk6yzTDvlmWc7HdYXLs1sc4zLYyFXPCXQtVfQ&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=gdOduk4YRtdDfipzSQTAvw&_nc_tpa=Q5bMBQLDvraId3esnw72_ovQFpPlcIPPVPf0DO10B_ugu7_9yTnijwH5OyhbMySq9zUeiyCeNu-y7Z9B8g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXcZA4F6g8ACbSz9n5x_9kOFf0HRuk5UT9q8ilSKS-qsA&oe=6B181741"
+    },
+    {
+     "name": "Recuerdos Febrero 2026",
+     "campaign": "Recuerdos febrero 2026",
+     "spend": 2.27,
+     "impressions": 1174,
+     "clicks": 50,
+     "ctr": 0.0426,
+     "conversations": 6,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DUTqWkJgH8n/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/624751720_4262357604021945_4774666645642989544_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=aValVEHNXvkQ7kNvwESneo2&_nc_oc=Adp9j27uOnD90QOOpq4eyi7HojE1aqUC0nFei0ZXxvjyfGCFJ_ZCIIF2EnOwR_UgbAs&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=gdOduk4YRtdDfipzSQTAvw&_nc_tpa=Q5bMBQJlKVHvMANawVjFCt_kH8xS3W8qF2K5Xw0rlwhVAPZB8RnjBNV2iQ9kOaMLqq8N6XY2hy3IAx7GEw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWxxwTgRV4Cw9FEW__HQHn5Rt1EXtuQmVG3_gHCKsouCw&oe=6B181BDB"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-03-01",
+     "spend": 2.27,
+     "impressions": 1174,
+     "clicks": 50,
+     "conversations": 5
+    },
+    {
+     "date": "2026-03-02",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-03-03",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-03-05",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-03-06",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-03-18",
+     "spend": 11.57,
+     "impressions": 6383,
+     "clicks": 381,
+     "conversations": 26
+    },
+    {
+     "date": "2026-03-19",
+     "spend": 10.54,
+     "impressions": 5880,
+     "clicks": 289,
+     "conversations": 27
+    },
+    {
+     "date": "2026-03-20",
+     "spend": 9.9,
+     "impressions": 5961,
+     "clicks": 244,
+     "conversations": 15
+    },
+    {
+     "date": "2026-03-21",
+     "spend": 9.91,
+     "impressions": 4794,
+     "clicks": 201,
+     "conversations": 23
+    },
+    {
+     "date": "2026-03-22",
+     "spend": 9.58,
+     "impressions": 8690,
+     "clicks": 172,
+     "conversations": 16
+    },
+    {
+     "date": "2026-03-23",
+     "spend": 13.59,
+     "impressions": 6947,
+     "clicks": 256,
+     "conversations": 16
+    },
+    {
+     "date": "2026-03-24",
+     "spend": 11.98,
+     "impressions": 5353,
+     "clicks": 208,
+     "conversations": 16
+    },
+    {
+     "date": "2026-03-25",
+     "spend": 13.2,
+     "impressions": 8327,
+     "clicks": 211,
+     "conversations": 13
+    },
+    {
+     "date": "2026-03-26",
+     "spend": 14.49,
+     "impressions": 12593,
+     "clicks": 438,
+     "conversations": 16
+    },
+    {
+     "date": "2026-03-27",
+     "spend": 14.6,
+     "impressions": 11036,
+     "clicks": 378,
+     "conversations": 14
+    },
+    {
+     "date": "2026-03-28",
+     "spend": 15.33,
+     "impressions": 11172,
+     "clicks": 491,
+     "conversations": 10
+    },
+    {
+     "date": "2026-03-29",
+     "spend": 12.14,
+     "impressions": 8391,
+     "clicks": 323,
+     "conversations": 9
+    },
+    {
+     "date": "2026-03-30",
+     "spend": 16.55,
+     "impressions": 10423,
+     "clicks": 387,
+     "conversations": 11
+    },
+    {
+     "date": "2026-03-31",
+     "spend": 13.0,
+     "impressions": 11442,
+     "clicks": 337,
+     "conversations": 16
+    }
+   ],
+   "insights": {
+    "summary": "Marzo 2026: 234 conversaciones iniciadas con $178.65 de inversión, a $0.76 por conversación (peor que febrero: $0.56).",
+    "wins": [
+     "“Recuerdos febrero 2026” es la campaña más eficiente: $0.38 por conversación (6 conversaciones).",
+     "El mejor anuncio es “Recuerdos Febrero 2026”: 6 conversaciones a $0.38 cada una."
+    ],
+    "watch": [
+     "El costo por conversación subió 35%: de $0.56 a $0.76.",
+     "“Polen marzo 2026” gastó $59.90 y generó 34 conversaciones ($1.76 cada una, 2.3 veces el promedio)."
+    ],
+    "next": [
+     "Mover presupuesto de “Polen marzo 2026” a “Recuerdos febrero 2026”, o pausar sus anuncios de bajo rendimiento.",
+     "Hacer nuevas piezas con el estilo de “Recuerdos Febrero 2026”."
+    ]
+   }
+  },
+  "2026-04": {
+   "label": "Abril 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 143.16,
+    "impressions": 125664,
+    "reach": 72368,
+    "clicks": 3755,
+    "link_clicks": 2410,
+    "ctr": 0.0299,
+    "cpc": 0.0381,
+    "cpm": 1.1392,
+    "frequency": 1.7365,
+    "leads": 2,
+    "conversations": 205,
+    "engagement": 7892
+   },
+   "campaigns": [
+    {
+     "name": "recuerdos marzo 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 13.78,
+     "impressions": 11223,
+     "reach": 6282,
+     "clicks": 279,
+     "ctr": 0.0249,
+     "conversations": 25,
+     "engagement": 778
+    },
+    {
+     "name": "Nueva campaña de Interacción Verano",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 29.41,
+     "impressions": 67472,
+     "reach": 55003,
+     "clicks": 1695,
+     "ctr": 0.0251,
+     "conversations": 5,
+     "engagement": 1605
+    },
+    {
+     "name": "Recuerdos Abril 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 99.97,
+     "impressions": 46969,
+     "reach": 14710,
+     "clicks": 1781,
+     "ctr": 0.0379,
+     "conversations": 175,
+     "engagement": 5509
+    }
+   ],
+   "ads": [
+    {
+     "name": "Recuerdos abril 2026 - Copia",
+     "campaign": "Recuerdos Abril 2026",
+     "spend": 99.97,
+     "impressions": 46969,
+     "clicks": 1781,
+     "ctr": 0.0379,
+     "conversations": 175,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DXIKoNVANAT/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/892924334_2520908465085490_798097576066580966_n.avif?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QxPy03KXZqQQ7kNvwHXn3d3&_nc_oc=Adr0bvFXB4LMFVTp9m4YPO3xFhzOyXoIMPTadtCVfornJRIbA3BXFflhf38GgtBLRVc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=heq0xpwiLcq2vhTCL4W9Aw&_nc_tpa=Q5bMBQKT5BnzqF4HtFFUhdQzbzTRVjK6YWXcAZ-CIBoFEqwVRi0wRqa2jdT5AycPtfH-K21l8zjpb6LILg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=28e8fc&_nc_sid=58080a&oh=00_AQXjfdcjqK8BuQlfr30-H_AWLbtYzVY4EfdxCxE0R5uSBQ&oe=6B182DEA"
+    },
+    {
+     "name": "Nuevo anuncio de Interacción verano",
+     "campaign": "Nueva campaña de Interacción Verano",
+     "spend": 29.41,
+     "impressions": 67472,
+     "clicks": 1695,
+     "ctr": 0.0251,
+     "conversations": 5,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DWU1FdBAPPZ/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/655781831_4312796942311344_5756575962632929099_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=B0SN4d8XxpMQ7kNvwFLzN7j&_nc_oc=AdqCJrIgv3vVUhADtntbVBXTfHraCAYk6yzTDvlmWc7HdYXLs1sc4zLYyFXPCXQtVfQ&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=heq0xpwiLcq2vhTCL4W9Aw&_nc_tpa=Q5bMBQK1YoiauICKJRNX0WOhq1tjP4ivsdzx4hzup0oYHJC4VhJOD-8WhRAPG2OUTdOBcM16oxqiUk6vjw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWBPHU3lJuhZe-nF370czRPALYTFg5fQPHEKjwvOOybjw&oe=6B181741"
+    },
+    {
+     "name": "recuerdos marzo 2026",
+     "campaign": "recuerdos marzo 2026",
+     "spend": 13.78,
+     "impressions": 11223,
+     "clicks": 279,
+     "ctr": 0.0249,
+     "conversations": 25,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DWA3yIcgIcY/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/652485285_4304856823105356_8118220679826618551_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=9Uw4SbY_P28Q7kNvwEa-q8Q&_nc_oc=Adp0H2uK3xtON37S8Z8qUcsi8MR8dI82YcDm7fVZNtSQAxmZ0jiN7hLGMwdDtJkPVEo&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=heq0xpwiLcq2vhTCL4W9Aw&_nc_tpa=Q5bMBQKjfiqg8XGijUWqlrKAYmvOYYqAl2NlFCK9hgtNYN63kmV-HPS3dUPpXatiwamdJHMVVownvm1r7w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVkskg6Vz8_-n0R3qPVt6Hx1X0zrZkHYFqPLJFUmDfahQ&oe=6B181FDC"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-04-01",
+     "spend": 9.63,
+     "impressions": 14685,
+     "clicks": 327,
+     "conversations": 9
+    },
+    {
+     "date": "2026-04-02",
+     "spend": 10.54,
+     "impressions": 14535,
+     "clicks": 423,
+     "conversations": 11
+    },
+    {
+     "date": "2026-04-03",
+     "spend": 9.11,
+     "impressions": 14639,
+     "clicks": 433,
+     "conversations": 5
+    },
+    {
+     "date": "2026-04-04",
+     "spend": 7.97,
+     "impressions": 19015,
+     "clicks": 421,
+     "conversations": 1
+    },
+    {
+     "date": "2026-04-05",
+     "spend": 5.94,
+     "impressions": 15821,
+     "clicks": 370,
+     "conversations": 3
+    },
+    {
+     "date": "2026-04-06",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-04-07",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-04-08",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-04-09",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-04-10",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-04-11",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-04-14",
+     "spend": 2.93,
+     "impressions": 1593,
+     "clicks": 101,
+     "conversations": 9
+    },
+    {
+     "date": "2026-04-15",
+     "spend": 6.54,
+     "impressions": 2974,
+     "clicks": 127,
+     "conversations": 10
+    },
+    {
+     "date": "2026-04-16",
+     "spend": 6.14,
+     "impressions": 2532,
+     "clicks": 108,
+     "conversations": 13
+    },
+    {
+     "date": "2026-04-17",
+     "spend": 6.09,
+     "impressions": 2427,
+     "clicks": 92,
+     "conversations": 7
+    },
+    {
+     "date": "2026-04-18",
+     "spend": 6.41,
+     "impressions": 2564,
+     "clicks": 115,
+     "conversations": 10
+    },
+    {
+     "date": "2026-04-19",
+     "spend": 6.19,
+     "impressions": 3307,
+     "clicks": 133,
+     "conversations": 8
+    },
+    {
+     "date": "2026-04-20",
+     "spend": 7.69,
+     "impressions": 2986,
+     "clicks": 122,
+     "conversations": 16
+    },
+    {
+     "date": "2026-04-21",
+     "spend": 6.56,
+     "impressions": 2544,
+     "clicks": 110,
+     "conversations": 10
+    },
+    {
+     "date": "2026-04-22",
+     "spend": 6.13,
+     "impressions": 2638,
+     "clicks": 112,
+     "conversations": 16
+    },
+    {
+     "date": "2026-04-23",
+     "spend": 5.69,
+     "impressions": 2469,
+     "clicks": 104,
+     "conversations": 13
+    },
+    {
+     "date": "2026-04-24",
+     "spend": 5.55,
+     "impressions": 3202,
+     "clicks": 92,
+     "conversations": 12
+    },
+    {
+     "date": "2026-04-25",
+     "spend": 6.29,
+     "impressions": 3357,
+     "clicks": 106,
+     "conversations": 7
+    },
+    {
+     "date": "2026-04-26",
+     "spend": 6.39,
+     "impressions": 4079,
+     "clicks": 105,
+     "conversations": 8
+    },
+    {
+     "date": "2026-04-27",
+     "spend": 6.57,
+     "impressions": 2589,
+     "clicks": 100,
+     "conversations": 10
+    },
+    {
+     "date": "2026-04-28",
+     "spend": 5.35,
+     "impressions": 3053,
+     "clicks": 110,
+     "conversations": 5
+    },
+    {
+     "date": "2026-04-29",
+     "spend": 5.13,
+     "impressions": 2363,
+     "clicks": 76,
+     "conversations": 13
+    },
+    {
+     "date": "2026-04-30",
+     "spend": 4.32,
+     "impressions": 2292,
+     "clicks": 68,
+     "conversations": 8
+    }
+   ],
+   "insights": {
+    "summary": "Abril 2026: 205 conversaciones iniciadas con $143.16 de inversión, a $0.70 por conversación (mejor que marzo: $0.76).",
+    "wins": [
+     "El costo por conversación bajó 9%: de $0.76 a $0.70.",
+     "“recuerdos marzo 2026” es la campaña más eficiente: $0.55 por conversación (25 conversaciones).",
+     "El mejor anuncio es “recuerdos marzo 2026”: 25 conversaciones a $0.55 cada una."
+    ],
+    "watch": [
+     "“Nueva campaña de Interacción Verano” gastó $29.41 y generó 5 conversaciones ($5.88 cada una, 8.4 veces el promedio).",
+     "El CTR bajó de 3.7% a 3.0%."
+    ],
+    "next": [
+     "Mover presupuesto de “Nueva campaña de Interacción Verano” a “recuerdos marzo 2026”, o pausar sus anuncios de bajo rendimiento.",
+     "Renovar creativos para bajar la frecuencia y recuperar el CTR.",
+     "Hacer nuevas piezas con el estilo de “recuerdos marzo 2026”."
+    ]
+   }
+  },
+  "2026-05": {
+   "label": "Mayo 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 184.47,
+    "impressions": 80617,
+    "reach": 34715,
+    "clicks": 4164,
+    "link_clicks": 1895,
+    "ctr": 0.0517,
+    "cpc": 0.0443,
+    "cpm": 2.2882,
+    "frequency": 2.3223,
+    "leads": 9,
+    "conversations": 285,
+    "engagement": 16312
+   },
+   "campaigns": [
+    {
+     "name": "Mayo 2026 Recuerdos",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 28.77,
+     "impressions": 12585,
+     "reach": 5161,
+     "clicks": 466,
+     "ctr": 0.037,
+     "conversations": 49,
+     "engagement": 1266
+    },
+    {
+     "name": "aniversario 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 99.86,
+     "impressions": 32770,
+     "reach": 10417,
+     "clicks": 2351,
+     "ctr": 0.0717,
+     "conversations": 179,
+     "engagement": 8857
+    },
+    {
+     "name": "Aniversario 2 2026",
+     "objective": "LINK_CLICKS",
+     "spend": 25.03,
+     "impressions": 25256,
+     "reach": 18177,
+     "clicks": 968,
+     "ctr": 0.0383,
+     "conversations": 3,
+     "engagement": 5940
+    },
+    {
+     "name": "aniversario 3",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 30.81,
+     "impressions": 10006,
+     "reach": 4076,
+     "clicks": 379,
+     "ctr": 0.0379,
+     "conversations": 54,
+     "engagement": 249
+    }
+   ],
+   "ads": [
+    {
+     "name": "aniversario 2026",
+     "campaign": "aniversario 2026",
+     "spend": 99.86,
+     "impressions": 32770,
+     "clicks": 2351,
+     "ctr": 0.0717,
+     "conversations": 179,
+     "format": "imagen",
+     "permalink": null,
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/699430446_952562371107997_5523300846275029072_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ZLWNNEjHuKwQ7kNvwEOtPtq&_nc_oc=AdqJwZxEQeqCv6ABxGjmduN3nEaDpacoaASeycA6zwAg1uElBzZdofLHnCYaXT-liTk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=j77OPOmtqd48FmB76cralg&_nc_tpa=Q5bMBQLw90xgFdMErp-IzRbxAvTl8tZjOtZIDC3AWAFk9uB8KZqBJN2Dyc2did8TUlmkaB_USXzuONbe8A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=28e8fc&_nc_sid=58080a&oh=00_AQXSGyKgH-XRz3ahcTtzun93Z3l6C5yhzPbUUMhfE-3uGA&oe=6B183083"
+    },
+    {
+     "name": "aniversario 3",
+     "campaign": "aniversario 3",
+     "spend": 30.81,
+     "impressions": 10006,
+     "clicks": 379,
+     "ctr": 0.0379,
+     "conversations": 54,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DYicGvqAJLj/",
+     "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t45.1600-4/704147299_4367436473514057_3668424031298510206_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=PEVQUStwG-YQ7kNvwHcFGWy&_nc_oc=AdrwN67KJy03NMUWiyZvgzP_yaCF3wQuddXa3zmk2ByNrRRXMCVUW784SuTpAuQPvao&_nc_zt=1&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=j77OPOmtqd48FmB76cralg&_nc_tpa=Q5bMBQKMHJTNVJymcvglGkn7NR-rNEGa_ax2jYW_SSmNxa81Obq66cwBpOZXsFuOsOwQI8jSjqM4yqWyZw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVExzwJvfvIXvJZGB-tUCUf9ZJsE1dQMKMStaVJehRw4A&oe=6B182CED"
+    },
+    {
+     "name": "Mayo 2026",
+     "campaign": "Mayo 2026 Recuerdos",
+     "spend": 28.77,
+     "impressions": 12585,
+     "clicks": 466,
+     "ctr": 0.037,
+     "conversations": 49,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DY0VpdKANA1/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/671865733_4332228423701529_3767063026660531182_n.png?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Y0GFqgkkxOwQ7kNvwEiiTT4&_nc_oc=Adrkq7KMHMCvK_IhrWqz_FHER4QVtqRCefHsGt5yoSpERBzsPaX2-GNUPzuK3y_6wrE&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=j77OPOmtqd48FmB76cralg&_nc_tpa=Q5bMBQJTpduFuRUH41UXWf0OagTAqDvDLNTVLhmVhmT3qt_Z17mHVE3glHNEcQ_p084Bv11rZIxjKTz5vQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQWgJwaefQSz62UUDI1YblHiPtl0Pjo121NUGK2pW2kHqA&oe=6B182E06"
+    },
+    {
+     "name": "Aniversario 2 2026",
+     "campaign": "Aniversario 2 2026",
+     "spend": 25.03,
+     "impressions": 25256,
+     "clicks": 968,
+     "ctr": 0.0383,
+     "conversations": 3,
+     "format": "video",
+     "permalink": null,
+     "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t45.1600-4/704147299_4367436473514057_3668424031298510206_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=PEVQUStwG-YQ7kNvwHcFGWy&_nc_oc=AdrwN67KJy03NMUWiyZvgzP_yaCF3wQuddXa3zmk2ByNrRRXMCVUW784SuTpAuQPvao&_nc_zt=1&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=j77OPOmtqd48FmB76cralg&_nc_tpa=Q5bMBQIoXlGMTX1oiCq8viUwQQRKnjLS_GM2pcpUdWhhNyCWzVem3FPJQne3pwzM8IdzUp66-a7-anSTAQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQXqWyTiPEY3OJdDw8bOGY2ASsXPeQX4ZzA02HbWxax1EA&oe=6B182CED"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-05-01",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-05-03",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-05-04",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-05-06",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-05-15",
+     "spend": 11.67,
+     "impressions": 4883,
+     "clicks": 284,
+     "conversations": 26
+    },
+    {
+     "date": "2026-05-16",
+     "spend": 11.22,
+     "impressions": 4761,
+     "clicks": 228,
+     "conversations": 19
+    },
+    {
+     "date": "2026-05-17",
+     "spend": 10.68,
+     "impressions": 4805,
+     "clicks": 197,
+     "conversations": 19
+    },
+    {
+     "date": "2026-05-18",
+     "spend": 14.81,
+     "impressions": 5142,
+     "clicks": 248,
+     "conversations": 18
+    },
+    {
+     "date": "2026-05-19",
+     "spend": 15.02,
+     "impressions": 6978,
+     "clicks": 283,
+     "conversations": 23
+    },
+    {
+     "date": "2026-05-20",
+     "spend": 16.56,
+     "impressions": 8125,
+     "clicks": 420,
+     "conversations": 30
+    },
+    {
+     "date": "2026-05-21",
+     "spend": 14.01,
+     "impressions": 7416,
+     "clicks": 383,
+     "conversations": 22
+    },
+    {
+     "date": "2026-05-22",
+     "spend": 13.86,
+     "impressions": 7973,
+     "clicks": 406,
+     "conversations": 24
+    },
+    {
+     "date": "2026-05-23",
+     "spend": 14.18,
+     "impressions": 8385,
+     "clicks": 416,
+     "conversations": 16
+    },
+    {
+     "date": "2026-05-24",
+     "spend": 12.73,
+     "impressions": 6929,
+     "clicks": 347,
+     "conversations": 14
+    },
+    {
+     "date": "2026-05-25",
+     "spend": 14.77,
+     "impressions": 5877,
+     "clicks": 381,
+     "conversations": 23
+    },
+    {
+     "date": "2026-05-26",
+     "spend": 7.63,
+     "impressions": 1814,
+     "clicks": 98,
+     "conversations": 10
+    },
+    {
+     "date": "2026-05-27",
+     "spend": 6.76,
+     "impressions": 1935,
+     "clicks": 122,
+     "conversations": 6
+    },
+    {
+     "date": "2026-05-28",
+     "spend": 5.44,
+     "impressions": 1578,
+     "clicks": 87,
+     "conversations": 13
+    },
+    {
+     "date": "2026-05-29",
+     "spend": 5.54,
+     "impressions": 1477,
+     "clicks": 92,
+     "conversations": 9
+    },
+    {
+     "date": "2026-05-30",
+     "spend": 5.2,
+     "impressions": 1379,
+     "clicks": 93,
+     "conversations": 7
+    },
+    {
+     "date": "2026-05-31",
+     "spend": 4.39,
+     "impressions": 1160,
+     "clicks": 79,
+     "conversations": 6
+    }
+   ],
+   "insights": {
+    "summary": "Mayo 2026: 285 conversaciones iniciadas con $184.47 de inversión, a $0.65 por conversación (mejor que abril: $0.70).",
+    "wins": [
+     "El costo por conversación bajó 7%: de $0.70 a $0.65.",
+     "“aniversario 2026” es la campaña más eficiente: $0.56 por conversación (179 conversaciones).",
+     "El mejor anuncio es “aniversario 3”: 54 conversaciones a $0.57 cada una."
+    ],
+    "watch": [
+     "“Aniversario 2 2026” gastó $25.03 y generó 3 conversaciones ($8.34 cada una, 12.9 veces el promedio)."
+    ],
+    "next": [
+     "Mover presupuesto de “Aniversario 2 2026” a “aniversario 2026”, o pausar sus anuncios de bajo rendimiento.",
+     "Hacer nuevas piezas con el estilo de “aniversario 3”."
+    ]
+   }
+  },
+  "2026-06": {
+   "label": "Junio 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 129.95,
+    "impressions": 90226,
+    "reach": 36676,
+    "clicks": 3281,
+    "link_clicks": 832,
+    "ctr": 0.0364,
+    "cpc": 0.0396,
+    "cpm": 1.4403,
+    "frequency": 2.4601,
+    "leads": 4,
+    "conversations": 231,
+    "engagement": 7384
+   },
+   "campaigns": [
+    {
+     "name": "QUINIELA",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 29.95,
+     "impressions": 27470,
+     "reach": 16454,
+     "clicks": 1025,
+     "ctr": 0.0373,
+     "conversations": null,
+     "engagement": 4561
+    },
+    {
+     "name": "recuerdos Junio 2026 - Copia",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 100.0,
+     "impressions": 62756,
+     "reach": 20027,
+     "clicks": 2256,
+     "ctr": 0.0359,
+     "conversations": 230,
+     "engagement": 2823
+    }
+   ],
+   "ads": [
+    {
+     "name": "recuerdos junio 2026",
+     "campaign": "recuerdos Junio 2026 - Copia",
+     "spend": 100.0,
+     "impressions": 62756,
+     "clicks": 2256,
+     "ctr": 0.0359,
+     "conversations": 230,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DZqDQumgEHU/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t45.1600-4/652485285_4304856823105356_8118220679826618551_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=9Uw4SbY_P28Q7kNvwEa-q8Q&_nc_oc=Adp0H2uK3xtON37S8Z8qUcsi8MR8dI82YcDm7fVZNtSQAxmZ0jiN7hLGMwdDtJkPVEo&_nc_zt=1&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=3pAbbWMXQh-gWDBvaw7x4w&_nc_tpa=Q5bMBQK_e-iQSpzuYn6MgYuC3huHd1XtX1C0nU7SBRhLb12oAawAS31sG7-5p0YoQon3St0CFZ4EUTWJsQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQUMrXrnZOkUT83KNWlU8Lcuc99hwxpkfDJJvZhdYTiWww&oe=6B181FDC"
+    },
+    {
+     "name": "QUINIELA",
+     "campaign": "QUINIELA",
+     "spend": 29.95,
+     "impressions": 27470,
+     "clicks": 1025,
+     "ctr": 0.0373,
+     "conversations": null,
+     "format": "video",
+     "permalink": "https://www.instagram.com/p/DZYaHBagM1s/",
+     "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/719827801_1033370436312622_6687234016816735893_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=A66jCk3FAFEQ7kNvwHuMctZ&_nc_oc=Adps2weZQ6tuGWT6q8SB0oktYH72C23x48czvvsv2OO293HD1t5R4LFelBrS7dF89as&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=3pAbbWMXQh-gWDBvaw7x4w&_nc_tpa=Q5bMBQJdqtZVhJ2JyyFP6vgpZRmwtcokrEIkL3j9OnqnEmT8Ojz-xfQMcIWWyCx6M2cHQoTG4Mi2OQxlEw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQXAibpe0jSWvifvjPJQloXwn2JICW1odVZX_CfedlwcKA&oe=6B182165"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-06-01",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-02",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-06-04",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-09",
+     "spend": 1.23,
+     "impressions": 1521,
+     "clicks": 29,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-10",
+     "spend": 2.6,
+     "impressions": 2879,
+     "clicks": 95,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-11",
+     "spend": 2.61,
+     "impressions": 2265,
+     "clicks": 78,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-12",
+     "spend": 2.77,
+     "impressions": 3056,
+     "clicks": 56,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-13",
+     "spend": 2.65,
+     "impressions": 2506,
+     "clicks": 71,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-14",
+     "spend": 3.29,
+     "impressions": 3036,
+     "clicks": 119,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-15",
+     "spend": 4.35,
+     "impressions": 3179,
+     "clicks": 158,
+     "conversations": 0
+    },
+    {
+     "date": "2026-06-16",
+     "spend": 5.25,
+     "impressions": 3383,
+     "clicks": 194,
+     "conversations": 14
+    },
+    {
+     "date": "2026-06-17",
+     "spend": 9.81,
+     "impressions": 5133,
+     "clicks": 258,
+     "conversations": 18
+    },
+    {
+     "date": "2026-06-18",
+     "spend": 9.17,
+     "impressions": 7331,
+     "clicks": 231,
+     "conversations": 11
+    },
+    {
+     "date": "2026-06-19",
+     "spend": 11.28,
+     "impressions": 7431,
+     "clicks": 283,
+     "conversations": 21
+    },
+    {
+     "date": "2026-06-20",
+     "spend": 9.67,
+     "impressions": 7738,
+     "clicks": 251,
+     "conversations": 11
+    },
+    {
+     "date": "2026-06-21",
+     "spend": 6.02,
+     "impressions": 4413,
+     "clicks": 151,
+     "conversations": 13
+    },
+    {
+     "date": "2026-06-22",
+     "spend": 8.67,
+     "impressions": 4487,
+     "clicks": 168,
+     "conversations": 21
+    },
+    {
+     "date": "2026-06-23",
+     "spend": 8.93,
+     "impressions": 5972,
+     "clicks": 220,
+     "conversations": 26
+    },
+    {
+     "date": "2026-06-24",
+     "spend": 6.76,
+     "impressions": 5550,
+     "clicks": 124,
+     "conversations": 10
+    },
+    {
+     "date": "2026-06-25",
+     "spend": 6.83,
+     "impressions": 4402,
+     "clicks": 178,
+     "conversations": 25
+    },
+    {
+     "date": "2026-06-26",
+     "spend": 7.22,
+     "impressions": 3894,
+     "clicks": 174,
+     "conversations": 15
+    },
+    {
+     "date": "2026-06-27",
+     "spend": 6.78,
+     "impressions": 4238,
+     "clicks": 139,
+     "conversations": 14
+    },
+    {
+     "date": "2026-06-28",
+     "spend": 7.31,
+     "impressions": 4384,
+     "clicks": 173,
+     "conversations": 21
+    },
+    {
+     "date": "2026-06-29",
+     "spend": 6.74,
+     "impressions": 3427,
+     "clicks": 130,
+     "conversations": 10
+    },
+    {
+     "date": "2026-06-30",
+     "spend": 0.01,
+     "impressions": 1,
+     "clicks": 1,
+     "conversations": 0
+    }
+   ],
+   "insights": {
+    "summary": "Junio 2026: 231 conversaciones iniciadas con $129.95 de inversión, a $0.56 por conversación (mejor que mayo: $0.65).",
+    "wins": [
+     "El costo por conversación bajó 13%: de $0.65 a $0.56.",
+     "“recuerdos Junio 2026 - Copia” es la campaña más eficiente: $0.43 por conversación (230 conversaciones).",
+     "El mejor anuncio es “recuerdos junio 2026”: 230 conversaciones a $0.43 cada una."
+    ],
+    "watch": [
+     "“QUINIELA” gastó $29.95 y generó 0 conversaciones.",
+     "El CTR bajó de 5.2% a 3.6%."
+    ],
+    "next": [
+     "Mover presupuesto de “QUINIELA” a “recuerdos Junio 2026 - Copia”, o pausar sus anuncios de bajo rendimiento.",
+     "Renovar creativos para bajar la frecuencia y recuperar el CTR.",
+     "Hacer nuevas piezas con el estilo de “recuerdos junio 2026”."
+    ]
+   }
+  },
+  "2026-07": {
+   "label": "Julio 2026",
+   "partial": false,
+   "through": null,
+   "totals": {
+    "spend": 18.27,
+    "impressions": 23805,
+    "reach": 16456,
+    "clicks": 461,
+    "link_clicks": 46,
+    "ctr": 0.0194,
+    "cpc": 0.0396,
+    "cpm": 0.7675,
+    "frequency": 1.4466,
+    "leads": 1,
+    "conversations": 17,
+    "engagement": 400
+   },
+   "campaigns": [
+    {
+     "name": "Nueva campaña de Interacción Cuartos de final",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 14.96,
+     "impressions": 22171,
+     "reach": 15422,
+     "clicks": 345,
+     "ctr": 0.0156,
+     "conversations": 2,
+     "engagement": 344
+    },
+    {
+     "name": "Agosto 2026",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 3.31,
+     "impressions": 1634,
+     "reach": 1086,
+     "clicks": 116,
+     "ctr": 0.071,
+     "conversations": 14,
+     "engagement": 56
+    }
+   ],
+   "ads": [
+    {
+     "name": "Nueva campaña de Interacción Cuartos de final",
+     "campaign": "Nueva campaña de Interacción Cuartos de final",
+     "spend": 14.96,
+     "impressions": 22171,
+     "clicks": 345,
+     "ctr": 0.0156,
+     "conversations": 2,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DajcmMpA4v1/",
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/743081795_1031808662873203_6525582655062817569_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=W0HZxpI49McQ7kNvwGZAYkP&_nc_oc=AdoQ8jIll9XMr8ngeRFN1EOW-dee8FSj1OWp8FmVMUEmkhPIJmMLiMElm6R4G8Wr6V8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=UbaBohz0lliPOebceAJCFw&_nc_tpa=Q5bMBQJyANoBAXVPWfOZiW7TVy0YV7tZ5Xk9YY44egzsxIQiAOknZ7E81sGQSOGUDOltXna2fTtCj61G4w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=8c4ec0&_nc_sid=58080a&oh=00_AQXhODVhYJHEKZyhBOGgSjRaCOzMqUNqQxr3fP_UkjBpVA&oe=6B1806A9"
+    },
+    {
+     "name": "Agosto 2026",
+     "campaign": "Agosto 2026",
+     "spend": 3.31,
+     "impressions": 1634,
+     "clicks": 116,
+     "ctr": 0.071,
+     "conversations": 14,
+     "format": "video",
+     "permalink": "https://www.instagram.com/p/DcUYUsYgukU/",
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/892924334_2520908465085490_798097576066580966_n.avif?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QxPy03KXZqQQ7kNvwHXn3d3&_nc_oc=Adr0bvFXB4LMFVTp9m4YPO3xFhzOyXoIMPTadtCVfornJRIbA3BXFflhf38GgtBLRVc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=UbaBohz0lliPOebceAJCFw&_nc_tpa=Q5bMBQLmd2eq6cwA4aOy8PeJCjdnlhXzWk82dZx6qDAlmJN7dVJzmew4HBnDDZrkP2pdEILIh9eNpDkbbw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVfumXCBbae-sjA4jfJSEpMy5ZzH59TahL6SHvh68Lnmg&oe=6B182DEA"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-07-01",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-02",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-03",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-07-04",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-05",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-08",
+     "spend": 0.0,
+     "impressions": 2,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-09",
+     "spend": 1.86,
+     "impressions": 3342,
+     "clicks": 71,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-10",
+     "spend": 1.96,
+     "impressions": 2676,
+     "clicks": 31,
+     "conversations": 1
+    },
+    {
+     "date": "2026-07-11",
+     "spend": 2.09,
+     "impressions": 2929,
+     "clicks": 45,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-12",
+     "spend": 2.07,
+     "impressions": 3142,
+     "clicks": 34,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-13",
+     "spend": 2.18,
+     "impressions": 2696,
+     "clicks": 55,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-14",
+     "spend": 2.01,
+     "impressions": 2652,
+     "clicks": 53,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-15",
+     "spend": 1.98,
+     "impressions": 3183,
+     "clicks": 42,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-16",
+     "spend": 0.81,
+     "impressions": 1549,
+     "clicks": 14,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-21",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 1
+    },
+    {
+     "date": "2026-07-22",
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversations": 0
+    },
+    {
+     "date": "2026-07-31",
+     "spend": 3.31,
+     "impressions": 1634,
+     "clicks": 116,
+     "conversations": 14
+    }
+   ],
+   "insights": {
+    "summary": "Julio 2026: 17 conversaciones iniciadas con $18.27 de inversión, a $1.07 por conversación (peor que junio: $0.56).",
+    "wins": [
+     "“Agosto 2026” es la campaña más eficiente: $0.24 por conversación (14 conversaciones).",
+     "El mejor anuncio es “Agosto 2026”: 14 conversaciones a $0.24 cada una."
+    ],
+    "watch": [
+     "El costo por conversación subió 91%: de $0.56 a $1.07.",
+     "“Nueva campaña de Interacción Cuartos de final” gastó $14.96 y generó 2 conversaciones ($7.48 cada una, 7.0 veces el promedio).",
+     "El CTR bajó de 3.6% a 1.9%."
+    ],
+    "next": [
+     "Mover presupuesto de “Nueva campaña de Interacción Cuartos de final” a “Agosto 2026”, o pausar sus anuncios de bajo rendimiento.",
+     "Renovar creativos para bajar la frecuencia y recuperar el CTR.",
+     "Hacer nuevas piezas con el estilo de “Agosto 2026”."
+    ]
+   }
+  },
   "2026-08": {
    "label": "Agosto 2026",
    "partial": false,
@@ -1200,7 +3065,7 @@
      "conversations": 369,
      "format": "imagen",
      "permalink": "https://www.instagram.com/p/DeH6z8jgfOg/",
-     "thumbnail": "https://external-ord5-2.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-ord5-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL7M-Fy3bU0zjjvbtr6tvFz7YFZoVxpW8WH3RcZgGb-xx2wEmeVNuXgChWRlu2Rr_igf79zqewSmA&_nc_enc=UwT2fIbYSGipKCmWyRxuZWx_FFJT--C5_VKfMu8UEJlfiIBfPiTEdlerZPnZR5YMWulgBjqV57D2vAg9FvUCA0rhVXDpCbDSkGnW0g3SMfAAdpE&oh=06_Q3_FAUEpXlQeNZfWF3A5vSNUZK8_ZiihA2ofzc51NwHry-po&oe=6B1432F0"
+     "thumbnail": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=YRkb_6XScrx8g24Ql56g6w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLswXO-w1hmrT3I-QFBx0RTIkTQjUYiHw9cQzKr-HRN6N5tnnupdv1hgiPIxyHwVT_6yCo1FR_jHA&_nc_enc=Uy051v7pWgp2817NO2NH-6zBuUC24im6w9S4Cj2S3IU9qzpciMHWRAHaiHlRYWfV1KEoUZp7e1GZXCTOMCJmN_ynx2WqOp-ViPD-KbEKLfwGGyQ&oh=06_Q3_FAfs3AQ2qShXvVA-Et6J5JJsCbrMCWtNqFzFWBwX9KkTH&oe=6B1432F0"
     },
     {
      "name": "Septiembre 2026 2 - Copia",
@@ -1212,7 +3077,7 @@
      "conversations": 149,
      "format": "imagen",
      "permalink": "https://www.instagram.com/p/DeH5hcwg5ZA/",
-     "thumbnail": "https://external-ord5-2.xx.fbcdn.net/emg1/v/t13/4921664175358220365?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKKbaUeUzmFJg_x4MS4N5bZsiQSGMSDiFvPO5q68KZsE3nkmOBINILC4V-jIw_gLdfc5r_p36TJWONUq3Lx2mpjPj1xjCepGPP9oouuW7VQUubCzyzgLJYF3Hj4BpG8PJ-L8PXEVFaSRUM6kEmLUdrW&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-ord5-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJdClsmMmXkU9g9wT67ClYUn2g0VER6mr0Qu-C-4COd5FdPj9WB2woonIzXkqpjzc36FaSNeTPaFA&_nc_enc=UxNztVHuyPf-a81xhmZmn6dkqxz8qsI_H3TAFEiFElGJhwvGgVaeYF9fq7JO_84XFUoSWmkXwXpKJFZKaCPrtnXjO2v5om2T1aVZr8YYrWQ6ST4&oh=06_Q3_FAdLZN6XkCF4NNSS6u_RZENR0tXV0ZCWoE7i3OGmIewAY&oe=6B14383B"
+     "thumbnail": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/4921664175358220365?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKKbaUeUzmFJg_x4MS4N5bZsiQSGMSDiFvPO5q68KZsE3nkmOBINILC4V-jIw_gLdfc5r_p36TJWONUq3Lx2mpjPj1xjCepGPP9oouuW7VQUubCzyzgLJYF3Hj4BpG8PJ-L8PXEVFaSRUM6kEmLUdrW&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=YRkb_6XScrx8g24Ql56g6w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLlBx1yE9lZ4HAM1UKaXdYMAvK8nbBVOKxZ5OJUZZvXSptLmyQPkzAGGntrlr4UhOCwOcHnVFMHvA&_nc_enc=UwhEgNi3Ah5YoALI0kVEcpJOiGgfRls2xze_HFW8Oz8VkXDP7OA7oQebYGH3qo-J2C3z5TO6wCaNjYValTBX7m_znciWmADLUzFRZ-1dV_fCgxk&oh=06_Q3_FAW-vmo07b0UnNQsfS3uLEKcyx4faCEhQJoNoMks7i4Bp&oe=6B14383B"
     },
     {
      "name": "Video 1",
@@ -1224,7 +3089,7 @@
      "conversations": 27,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dd4m6zigq08/",
-     "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/829189914_1515191000444823_5698235903098808803_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ZIOayacrw0YQ7kNvwFPwjCJ&_nc_oc=Adp9FIwromc1Em7nVOz5XakweRfuadiconjKSg9YkGxI8Y0YDx3QJrhrhloyQ87X2_s&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQJQJYH9JK_KtZYnj5UfeE2Y0kPA7m60kexNPEwPOGdGvqRZW6-XNFqC1h-oqNhyqdJ_ThE4CUxbUg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU7KkYbwtcS0VXyg2CFgiIckiX9MxIyEpehGjT6j4ofAg&oe=6B182229"
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/829189914_1515191000444823_5698235903098808803_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ZIOayacrw0YQ7kNvwHevkXC&_nc_oc=AdqT_-WGKvBxplWZJtXMWux43cV5xOZBYwAUOOvxsv1L3UocGKVGJ2jwbQGjIcwNulA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQLODGj6VS7qmeu21XmlTiVlqhOfoQfS6d7XDFWZNmW7hipJ7CK9kIHD3J6giAoLKsU6v2pD-v3EIw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVnW66V4u0VHgC74w5MIPbVOFrR4JeqdAf-rW5vWoY5HQ&oe=6B182229"
     },
     {
      "name": "Dulce De la Casa 3",
@@ -1236,7 +3101,7 @@
      "conversations": 18,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dejw4dMAFW3/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/828507240_4507175846236545_3830722527266484841_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=DPUWvR9KO8wQ7kNvwF91OYu&_nc_oc=AdrkSkKWNzau1Uq6iOSoKGQuxGOEW_UlIp2S30MHUdlD_kPIKTsnGDpiXHH2_EbIo0s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQLKTpIdHYXext5BxVpQe_HG2OT6ac7beOhcO2-hkEqZoLop_TDSjoBrOUVC73kHdDNy0DpKWmC5hg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXIinUBs_2mWef_nZxpTST39HTY-0pzF8SfPGkD_cTZlQ&oe=6B181B2A"
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/828507240_4507175846236545_3830722527266484841_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=DPUWvR9KO8wQ7kNvwGkVClU&_nc_oc=AdoF0jGeAAzX9eq6ZFGryxa3FTtW-KVNTDPLPdrPSp_YHmB5zgtQmUwUuePb6PzedIY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQKB5MSAtsxVlDbrq2yn9_5wYxy4zqPU_3NdPEFAr3AQ4ricJ3Gtm7huRl90F1fTnNBe8gwLlfSpQg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUZKEBIMcke5sOjIxq_HfQye0bW7Bdewi18-ZRMs3kWag&oe=6B181B2A"
     },
     {
      "name": "MIel Picante 3",
@@ -1248,7 +3113,7 @@
      "conversations": 7,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dej3Ca8gdPu/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/849774142_1383625810203386_5436721919891671450_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bQdDPzcc-mkQ7kNvwHTUxEG&_nc_oc=AdqGQqRT8tgwlTqjLtgNlaehRg8Dyc0IOfzdZumnaTw6wJ9RCNQt8tANrGIrF0hziL4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQItaxQaggeGCd5MEsYCyaWYahKikaiL-91DjX2SpTE--jKYEXW-KIIJpQ4YHPTkaLg_Ov-Im5UK3g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWdXtfOZa0sKnDUakkyTVxWCQzgc2CW9EWwvOOkg4xW5Q&oe=6B181654"
+     "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/849774142_1383625810203386_5436721919891671450_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bQdDPzcc-mkQ7kNvwFIVgst&_nc_oc=AdoliZNnxiI6fIKSGVYMA0L0prHrkPJll7in4UfFO01tK79_SsEcaeQI0WfpvQ_U7jU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQK0xJgbn_Q712m9794Kanje_wYUUE7JDW2fMcV-1XB_VF_1xYqlE4464zRmJBk3lXRNrf3YDRMULA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUzS9cLAeD14N6Bj0Jix6uFVSHPBTe6CYy2pE-FkyrmlA&oe=6B181654"
     },
     {
      "name": "Dulce De la Casa 1",
@@ -1260,7 +3125,7 @@
      "conversations": 14,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dejul0qgWQF/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/852243880_1422034326795953_3201626757339037664_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bcB7W4c5AGgQ7kNvwHX_JsG&_nc_oc=AdqWmBI8S7sOjpLz4-Tl6t-tPdOBjGA3WmoJ70VRnOHfhguEsG_YSgw7vwTR4CPbm0g&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQL1nRRIlpC0Wi_-qpn_-Fxa9HlGgFGVbDROlczDMTCYe1g1r3MHugqIFOA4UjzNW-RxKphEt9xM0w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWrkl1_n1YjZWmEcXFy4XasteMP0k4bRXdwd1Ss1ITc2Q&oe=6B18137D"
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/852243880_1422034326795953_3201626757339037664_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bcB7W4c5AGgQ7kNvwGvRMrr&_nc_oc=AdpPpVN82spsx4LQLWBYfNMRF9P2O5-4phhzzNcattnoKkVAZNUoHQr6Ga1-rzxrn7A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQLBQ79qAvGEi-a_qXc0rLkI3ZYmSb1tiXtG4xs6jue5lMJ-IAlm9YSEBmnjgqtGMagLrCfN_mgA2g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWrshgpn10LdFX-lvWH9ZPJUl2VrY3NhlX7wHk118wM3g&oe=6B18137D"
     },
     {
      "name": "Miel Picante 1",
@@ -1272,7 +3137,7 @@
      "conversations": 2,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dejz6NtAE4B/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/851112090_1994626508248923_2877848978470910730_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0bxFDa5TWo4Q7kNvwFsFBwx&_nc_oc=AdqMbuoFP8jx4wB4tDLIM2EW8XblulJocTY9SJsnefe9jJHUayQ-HW2GE4TSvTf49z8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQLDe0VknnB5GkslmYlfLYzYMpNM0SEwNciSx_dx1qGbTb1RfJ4yhbZyWDiGmaqEtvxEuF3Rz6NT2A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWCxkttF06qwLdSR4BbCjj8wwoux3G0wVEIbTihGMt3hQ&oe=6B181C7E"
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/851112090_1994626508248923_2877848978470910730_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0bxFDa5TWo4Q7kNvwG0oYta&_nc_oc=AdqduajWa3wt1rIslFqv2aYlv3zgcpXFXjgE3J-nHKHbSxScaaaC7hBxbwwZag4wPSc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQIdWO2dsXt4S77B_mYaV-FVATw9QE_iNu_Y3SbHi6OwpSyvmUoLrW71TdlrSNCHxghpm_nZ5ZSlww&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUCOb69Lhn1h4CWuE687E2pWJNVOUPuXSCj4qRZgPO9MQ&oe=6B181C7E"
     },
     {
      "name": "Video 1 segundo hook",
@@ -1284,7 +3149,7 @@
      "conversations": 4,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DeAOanWAqK8/",
-     "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/828873210_868416269598525_3407431877175530066_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=k1s0_gjo208Q7kNvwEYQYDh&_nc_oc=AdoZdzp7O2mdah_SK_yEiy_RocVoLVdFKHZ8epv34dHgyLyaeRCU7ekOEknfOmm3Ur4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQJx5sMdElsKE5QjlJenJVXFTAwRB1EqPpbdrNa2ZKMknl2C_f8lP-7EtKclrFpgGGPPYR9J0pabAA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWi0ypM9nZt1_kl62-bsgixSViKvsMHbe9ZlYiPb0_x2Q&oe=6B182DC4"
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/828873210_868416269598525_3407431877175530066_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=k1s0_gjo208Q7kNvwEmolxX&_nc_oc=Adq1PpZGHqKvpH6j7p0d_zXedZ8GnFOQ4aPAG2_lZ12XR3dYT_SdCShd8GxLGQg3NZE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQIQyGFyeTEWS8XqFadY_adIOi0YUGZZ0FODvTYzCr97t3CfZ7wWPVwCVVS3qSptR05MqhA10ddccA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXFjRX7fe7M9YrQ9jbDww9eyQsJSt_wtKo9sLNjDT5krQ&oe=6B182DC4"
     },
     {
      "name": "Miel Picante 2",
@@ -1296,7 +3161,7 @@
      "conversations": 1,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dej2St0AHlq/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/849952550_4562433757346933_6410376157904400149_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=t6Ca1QWA-oYQ7kNvwGv8FXQ&_nc_oc=AdoF_UUW0rNkejGV89ep7gxUDSKxCqqy9MA-5Konr4xG-JrpxwIXO2D_ar7iF71dTO0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQL7VxJkkc2X2eIV28APC_626OEsEFLS2TyqWBtM1QS2LIdl99a6Wg3rE2wrzxM1h8duXab7_ORGsA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUG_t2tc4LsUaq92yii6DOsAli3oVaJIsSyTV4qwc0PnA&oe=6B1817CA"
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/849952550_4562433757346933_6410376157904400149_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=t6Ca1QWA-oYQ7kNvwGjGGFr&_nc_oc=AdqC5MqqvfF3HSHBB2_LUi3p6lcZ6u4wyjQxMKvOsxEpoHFHQ0SzGdqSx__R0_4aBy0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQIqwTboBzYcRy2TseoeEWml2QiXY4dIJuDPUGRkYrosztPAW4L2-7NbQjWpxRYlmXoHiFf_aAIIOQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWhrRdmb69CIn1X0n4-twzA8vH9n-i4y691ezZBeb6YLg&oe=6B1817CA"
     },
     {
      "name": "Combo",
@@ -1308,7 +3173,7 @@
      "conversations": 1,
      "format": "video",
      "permalink": "https://www.instagram.com/p/Dejvt2zAu8V/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/852645266_976997188140951_6482093556533304746_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=CLfzK8PDcEAQ7kNvwF4vPX1&_nc_oc=AdpOPMlkJKvDt1r9-nfzz0pTuDn3As3JyUJpZd6rjJteEzwiEqZuavD9sLzSAwMHq6o&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=wJzHSJOU2FNQS4zNjLjTnA&_nc_tpa=Q5bMBQL2xygXZ0uLYE51zt1KtCn2c0u_12eQJlHDmUlNUmg-ym5Lf9P2GxG9G5JtRWOKb3tci5ncZwea3w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUyavKFJ54DGorCxZP8P7FASS5omup6lc5kiaFNFJ1aog&oe=6B182056"
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/852645266_976997188140951_6482093556533304746_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=CLfzK8PDcEAQ7kNvwG1aO-U&_nc_oc=AdrwOfhqc4b2UgV4z7TDTW1vA9RqE3LRPab58xn8xFDpv4j78MW03I4hUNvzcc_73TQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=YRkb_6XScrx8g24Ql56g6w&_nc_tpa=Q5bMBQKa276KSg9zNSXwAa_v-FbZBdgaApaePoWz8t4GJA1_-z-qgmanlQwk4nWzQC-3KJsWmH5oF89x7w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWz2n1jyK2EG1zZTphvvQ4Go9B4c2OOPOTzfc5JMk6tZQ&oe=6B182056"
     }
    ],
    "daily": [
@@ -1545,41 +3410,41 @@
    "partial": true,
    "through": "2026-12-03",
    "totals": {
-    "spend": 78.6,
-    "impressions": 42011,
-    "reach": 24421,
-    "clicks": 1736,
+    "spend": 78.68,
+    "impressions": 42071,
+    "reach": 24467,
+    "clicks": 1737,
     "link_clicks": 383,
     "ctr": 0.0413,
     "cpc": 0.0453,
-    "cpm": 1.8709,
-    "frequency": 1.7203,
+    "cpm": 1.8702,
+    "frequency": 1.7195,
     "leads": 1,
     "conversations": 164,
-    "engagement": 8158
+    "engagement": 8189
    },
    "campaigns": [
     {
      "name": "Para El Consumidor",
      "objective": "OUTCOME_SALES",
-     "spend": 24.98,
-     "impressions": 12836,
-     "reach": 9295,
+     "spend": 24.99,
+     "impressions": 12849,
+     "reach": 9309,
      "clicks": 978,
-     "ctr": 0.0762,
+     "ctr": 0.0761,
      "conversations": 98,
-     "engagement": 5003
+     "engagement": 5014
     },
     {
      "name": "Campaña Recuerditos Nueva",
      "objective": "OUTCOME_ENGAGEMENT",
-     "spend": 53.62,
-     "impressions": 29175,
-     "reach": 15427,
-     "clicks": 758,
+     "spend": 53.69,
+     "impressions": 29222,
+     "reach": 15472,
+     "clicks": 759,
      "ctr": 0.026,
      "conversations": 66,
-     "engagement": 3155
+     "engagement": 3175
     }
    ],
    "ads": [
@@ -1587,61 +3452,61 @@
      "name": "Septiembre 2026 2",
      "campaign": "Campaña Recuerditos Nueva",
      "spend": 28.56,
-     "impressions": 14103,
+     "impressions": 14106,
      "clicks": 397,
-     "ctr": 0.0282,
+     "ctr": 0.0281,
      "conversations": 32,
      "format": "imagen",
      "permalink": "https://www.instagram.com/p/DeH6z8jgfOg/",
-     "thumbnail": "https://external-ord5-2.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-ord5-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=8rOts383zv3tQyS-z4QdqA&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIDoqIzdcdP0Jk7Moii7IzAiq1x1r8TgfrQI1htu-XUdUMcPEwrS1oDc8PCppTD_B8Z2zHMRpQW4g&_nc_enc=U7mMMafpkqPU5rXDlBpk8XlATYqT1zaai2GJXi5Jj2EdKvs4EHyk2UbCb_EaW7yFDtHzC4SvTUTVGjGm6q2MyQ3Q269tr4dxuk3Tou_12m0rmo0&oh=06_Q3_FAc3WPsFk16by70AAOL1WPbT41K8bfUbSnZpeo3MbzYlA&oe=6B1432F0"
+     "thumbnail": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=XC3KK71750NHB3UlkztThQ&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKxtIZjiNc0EZYpkfrJItdad-5eEABbvVo63FZAD9d9P1EYn2zmWrsfsogVek0v5DWjOa635bztvA&_nc_enc=U1wkT3uf_5xBgiZxe8eBHdycWClfURN8h-CUI_ALhWj6UiFRcdXOdnf8WNAuXk4HU5SSfvtkEeFeGKlao8zRWTbEYqgrj_LoE3vlH9vZ_mSxHYY&oh=06_Q3_FAcjDSBJcumluo7E-nVempLQSWKQVqCs8yJK8b5Fn0AUT&oe=6B1432F0"
     },
     {
      "name": "Combo Opa",
      "campaign": "Para El Consumidor",
-     "spend": 24.98,
-     "impressions": 12836,
+     "spend": 24.99,
+     "impressions": 12849,
      "clicks": 978,
-     "ctr": 0.0762,
+     "ctr": 0.0761,
      "conversations": 98,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdZuCCAdK7/",
-     "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/939949668_1247756164568388_160005261820655914_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T_T9_k9uxSgQ7kNvwHWoSep&_nc_oc=AdoafeeCE5PxenjYZURnc6WYAAgfUx4le3BRUK7yP0kfsF5WWeimDb47YpVqvgED_BI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=8rOts383zv3tQyS-z4QdqA&_nc_tpa=Q5bMBQJv1dZLtH_ZWLsqokXGD0XoF5ig1dOyhKE7fbmqKeDLhkVINdF67WWL_Eh1REQq06fceQotfL1Ktg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVQ_-zCiY_tJEhDESnv6YF-pvdMcQP4ElTQyMpaevlc5Q&oe=6B181565"
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/939949668_1247756164568388_160005261820655914_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T_T9_k9uxSgQ7kNvwEqc0iy&_nc_oc=AdoemrlRW5Fl4yIq4SO3vZ2Rsi193E-jW_fW3DkC_HTaBfbLu0RI6M4er3gznFpOILg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=XC3KK71750NHB3UlkztThQ&_nc_tpa=Q5bMBQJ8StO1k7h6vCTN74Ohaz2MP2V4EfgNbDHIA0UI7hXgBXVdO0mPlrv38Zw29YzpbKDD29eQ2yxQaA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUA1Q3xp3tCRNHU1YjzN65enDR3vL4QnlPssIyHl98ygA&oe=6B181565"
     },
     {
      "name": "Boda | Recuerditos dic 2026",
      "campaign": "Campaña Recuerditos Nueva",
-     "spend": 16.69,
-     "impressions": 9546,
-     "clicks": 229,
+     "spend": 16.76,
+     "impressions": 9582,
+     "clicks": 230,
      "ctr": 0.024,
      "conversations": 24,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdPg46AILe/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/790879890_2077122333167746_6859682140345575250_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=PQVnFOVIMscQ7kNvwHcvCfk&_nc_oc=AdpTbOUNCkMMZ5K0ZGHS9YZWhXzPFhC3PGI8CMPMEn2Ksx6AM2A87gZGjFg0-2qI8zA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8rOts383zv3tQyS-z4QdqA&_nc_tpa=Q5bMBQJXaFzFnd-oW4Mu2IGwCM7nsmau79GBEQkr-O-tfTJPKA_eU3Poq3pYMmMSsPPI58ArdvPfaYEi5w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXeTEpe-CmmL5Jy2mWGu__ThSJrS7fa3HShOcHc9LpzdQ&oe=6B1834AB"
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/790879890_2077122333167746_6859682140345575250_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=PQVnFOVIMscQ7kNvwFe6DM9&_nc_oc=AdpbckhW2MxYLcrrQx6ZngoDfsup6WqbcfbWCPefp9FAy6Z4buDj80L4ofNBB5N6TW4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=XC3KK71750NHB3UlkztThQ&_nc_tpa=Q5bMBQLCRCNlHxlGtcjlhIH750DVudKDB5H4lBV6LV7c04ZbqtoTR9rz0o6N9JVCQ2xwYEAC9rNlcDo9OA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVIQzboqpO0mmAJOcNkASXEWqRUJXldr-TAAtifcDNN5w&oe=6B1834AB"
     },
     {
      "name": "Baby shower | Recuerditos dic 2026",
      "campaign": "Campaña Recuerditos Nueva",
      "spend": 4.95,
-     "impressions": 3126,
+     "impressions": 3133,
      "clicks": 82,
      "ctr": 0.0262,
      "conversations": 4,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdPgkeAYkd/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/904421279_981578078054779_5002865654470832285_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QpZLMPHsIIwQ7kNvwHKYxAk&_nc_oc=AdpRAeuRUq871yB8IcaW8mCJOfhHjGpL0eRh1XP5akRMS-Idnr0HuimW6pefJjkNp2E&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8rOts383zv3tQyS-z4QdqA&_nc_tpa=Q5bMBQIm9AoW7FbsYldcDJD04bFXNDWoHIMYySaColSaE7mHiB0cOEt8B39KdD1ai63y9UYQtwbUbPCQQA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQUKfrvZ7mtJTBlOtBnqrivi6zxCj6mPPeegg_SjFu0l9g&oe=6B182816"
+     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/904421279_981578078054779_5002865654470832285_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QpZLMPHsIIwQ7kNvwEY2J1Q&_nc_oc=Adr9ZQt6qyzpR-OtXmjv6_EokPyreThavRF9Ar18lgBRuszexYz-woRRzRXN56hDC3U&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=XC3KK71750NHB3UlkztThQ&_nc_tpa=Q5bMBQJq6q-GeJ-6Hu44O0N4D0wbo8o4guzbt4Y7BCEXEm-c5gnl9NzgJf_j8w8rHRuGeozEvIr0Oe1raQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQVpj9jC-rnUaBVL4vwoF469_2Q-bKTkKynpFaFfqhxZjg&oe=6B182816"
     },
     {
      "name": "Bautizo | Recuerditos dic 2026",
      "campaign": "Campaña Recuerditos Nueva",
      "spend": 3.42,
-     "impressions": 2400,
+     "impressions": 2401,
      "clicks": 50,
      "ctr": 0.0208,
      "conversations": 6,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdPhNiAbHN/",
-     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/895148118_1159345110161410_5917386821460044550_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ccjvJKZwN3oQ7kNvwGSADxe&_nc_oc=AdpY6m8qB2ubKJqhN_23irPlMlPMoXMeq7AmwwqlEphW3S630q_OYIA0eUPHlINzo_Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8rOts383zv3tQyS-z4QdqA&_nc_tpa=Q5bMBQJ3Gu4xC5dnvXMGlvzOLHl1aC_fpQxubO4tuV9kVGf32bp0RT5mRCjvA_G73jB643UnP9TK_mjZiQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQWhbIuaO4BX5VPmj0swQ9RtKC6E0F4mbnoDK7Q8ubZQkg&oe=6B181067"
+     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895148118_1159345110161410_5917386821460044550_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ccjvJKZwN3oQ7kNvwGVHbq-&_nc_oc=AdoQ55jRjE8np2Aftc6rHDYyiI9TsKkE0SGpgLQ3vPRSj-1lKpTVKlmJPnGFZbue8CA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=XC3KK71750NHB3UlkztThQ&_nc_tpa=Q5bMBQJ347-LQVVivWHt6tKe8R7ZlH9HO5RUO3UcJYl_jhgM0oXqG7--mbM8cO6YPriiJonDSmMWh1eWhA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQUNAeESWdZd8Hl8lbs8Oqev8dQuPpaWIfib7ehN0-g0Kw&oe=6B181067"
     }
    ],
    "daily": [
@@ -1661,21 +3526,21 @@
     },
     {
      "date": "2026-12-03",
-     "spend": 31.32,
-     "impressions": 18044,
-     "clicks": 787,
+     "spend": 31.4,
+     "impressions": 18104,
+     "clicks": 788,
      "conversations": 70
     }
    ],
    "insights": {
-    "summary": "Diciembre 2026 (en curso, datos al 3): 164 conversaciones iniciadas con $78.60 de inversión, a $0.48 por conversación (mejor que noviembre: $0.85).",
+    "summary": "Diciembre 2026 (en curso, datos al 3): 164 conversaciones iniciadas con $78.68 de inversión, a $0.48 por conversación (mejor que noviembre: $0.85).",
     "wins": [
-     "El costo por conversación bajó 44%: de $0.85 a $0.48.",
-     "“Para El Consumidor” es la campaña más eficiente: $0.25 por conversación (98 conversaciones).",
-     "El mejor anuncio es “Combo Opa”: 98 conversaciones a $0.25 cada una."
+     "El costo por conversación bajó 43%: de $0.85 a $0.48.",
+     "“Para El Consumidor” es la campaña más eficiente: $0.26 por conversación (98 conversaciones).",
+     "El mejor anuncio es “Combo Opa”: 98 conversaciones a $0.26 cada una."
     ],
     "watch": [
-     "“Campaña Recuerditos Nueva” gastó $53.62 y generó 66 conversaciones ($0.81 cada una, 1.7 veces el promedio)."
+     "“Campaña Recuerditos Nueva” gastó $53.69 y generó 66 conversaciones ($0.81 cada una, 1.7 veces el promedio)."
     ],
     "next": [
      "Mover presupuesto de “Campaña Recuerditos Nueva” a “Para El Consumidor”, o pausar sus anuncios de bajo rendimiento.",
@@ -1684,2181 +3549,5 @@
    }
   }
  },
- "organic": {
-  "instagram": {
-   "username": "guatebee",
-   "followers": 9714,
-   "media_count": 948,
-   "follower_history": {
-    "2026-09-29": 9529,
-    "2026-09-30": 9529,
-    "2026-10-01": 9537,
-    "2026-10-02": 9542,
-    "2026-10-03": 9555,
-    "2026-10-04": 9559,
-    "2026-10-05": 9565,
-    "2026-10-06": 9571,
-    "2026-10-07": 9585,
-    "2026-10-08": 9599,
-    "2026-10-09": 9602,
-    "2026-10-10": 9606,
-    "2026-10-11": 9614,
-    "2026-10-12": 9621,
-    "2026-10-13": 9628,
-    "2026-10-14": 9630,
-    "2026-10-15": 9633,
-    "2026-10-16": 9639,
-    "2026-10-17": 9647,
-    "2026-10-18": 9648,
-    "2026-10-19": 9654,
-    "2026-10-20": 9666,
-    "2026-10-21": 9673,
-    "2026-10-22": 9678,
-    "2026-10-23": 9683,
-    "2026-10-24": 9685,
-    "2026-10-25": 9694,
-    "2026-10-26": 9699,
-    "2026-10-27": 9704,
-    "2026-10-28": 9710,
-    "2026-10-29": 9714
-   },
-   "new_followers": {
-    "2026-08-31": 3,
-    "2026-09-01": 6,
-    "2026-09-02": 6,
-    "2026-09-03": 2,
-    "2026-09-04": 4,
-    "2026-09-05": 2,
-    "2026-09-06": 4,
-    "2026-09-07": 0,
-    "2026-09-08": 2,
-    "2026-09-09": 3,
-    "2026-09-10": 6,
-    "2026-09-11": 8,
-    "2026-09-12": 2,
-    "2026-09-13": 5,
-    "2026-09-14": 7,
-    "2026-09-15": 0,
-    "2026-09-16": 2,
-    "2026-09-17": 5,
-    "2026-09-18": 3,
-    "2026-09-19": 3,
-    "2026-09-20": 1,
-    "2026-09-21": 5,
-    "2026-09-22": 3,
-    "2026-09-23": 4,
-    "2026-09-24": 3,
-    "2026-09-25": 4,
-    "2026-09-26": 5,
-    "2026-09-27": 4,
-    "2026-09-28": 2,
-    "2026-09-29": 4,
-    "2026-09-30": 7,
-    "2026-10-01": 10,
-    "2026-10-02": 11,
-    "2026-10-03": 4,
-    "2026-10-04": 9,
-    "2026-10-05": 6,
-    "2026-10-06": 15,
-    "2026-10-07": 16,
-    "2026-10-08": 4,
-    "2026-10-09": 8,
-    "2026-10-10": 7,
-    "2026-10-11": 6,
-    "2026-10-12": 10,
-    "2026-10-13": 3,
-    "2026-10-14": 7,
-    "2026-10-15": 5,
-    "2026-10-16": 8,
-    "2026-10-17": 2,
-    "2026-10-18": 7,
-    "2026-10-19": 12,
-    "2026-10-20": 9,
-    "2026-10-21": 4,
-    "2026-10-22": 6,
-    "2026-10-23": 3,
-    "2026-10-24": 8,
-    "2026-10-25": 7,
-    "2026-10-26": 5,
-    "2026-10-27": 7,
-    "2026-10-28": 0
-   },
-   "as_of": "2026-10-29"
-  },
-  "months": {
-   "2026-08": {
-    "label": "Agosto 2026",
-    "partial": false,
-    "through": null,
-    "days": 31,
-    "totals": {
-     "reach_avg": 319,
-     "reach_peak": 555,
-     "views": 17446,
-     "interactions": 115,
-     "likes": 57,
-     "comments": 3,
-     "saves": 22,
-     "shares": 16,
-     "profile_taps": 1,
-     "new_followers": 3,
-     "new_followers_days": 1,
-     "posts": 6,
-     "post_eng_rate": 0.02848297213622291
-    },
-    "daily": [
-     {
-      "date": "2026-08-01",
-      "reach": 250,
-      "views": 443,
-      "interactions": 4,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-02",
-      "reach": 186,
-      "views": 267,
-      "interactions": 5,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-03",
-      "reach": 349,
-      "views": 731,
-      "interactions": 9,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-04",
-      "reach": 235,
-      "views": 492,
-      "interactions": 21,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-05",
-      "reach": 298,
-      "views": 611,
-      "interactions": 2,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-06",
-      "reach": 185,
-      "views": 332,
-      "interactions": 5,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-07",
-      "reach": 178,
-      "views": 369,
-      "interactions": 5,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-08",
-      "reach": 147,
-      "views": 268,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-09",
-      "reach": 129,
-      "views": 290,
-      "interactions": 4,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-10",
-      "reach": 112,
-      "views": 215,
-      "interactions": 3,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-11",
-      "reach": 163,
-      "views": 242,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-12",
-      "reach": 194,
-      "views": 263,
-      "interactions": 0,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-13",
-      "reach": 337,
-      "views": 634,
-      "interactions": 6,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-14",
-      "reach": 334,
-      "views": 442,
-      "interactions": 0,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-15",
-      "reach": 506,
-      "views": 1019,
-      "interactions": 3,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-16",
-      "reach": 516,
-      "views": 728,
-      "interactions": 5,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-17",
-      "reach": 499,
-      "views": 723,
-      "interactions": 0,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-18",
-      "reach": 445,
-      "views": 701,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-19",
-      "reach": 555,
-      "views": 901,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-20",
-      "reach": 316,
-      "views": 518,
-      "interactions": 2,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-21",
-      "reach": 277,
-      "views": 477,
-      "interactions": 0,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-22",
-      "reach": 230,
-      "views": 387,
-      "interactions": 2,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-23",
-      "reach": 296,
-      "views": 513,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-24",
-      "reach": 336,
-      "views": 832,
-      "interactions": 5,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-25",
-      "reach": 279,
-      "views": 478,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-26",
-      "reach": 235,
-      "views": 466,
-      "interactions": 3,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-27",
-      "reach": 481,
-      "views": 1058,
-      "interactions": 14,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-28",
-      "reach": 389,
-      "views": 658,
-      "interactions": 3,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-29",
-      "reach": 481,
-      "views": 798,
-      "interactions": 1,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-30",
-      "reach": 543,
-      "views": 861,
-      "interactions": 2,
-      "new_followers": null
-     },
-     {
-      "date": "2026-08-31",
-      "reach": 409,
-      "views": 729,
-      "interactions": 5,
-      "new_followers": 3
-     }
-    ],
-    "posts": [
-     {
-      "date": "2026-08-15",
-      "type": "imagen",
-      "caption": "¡De la colmena directo a tu mesa! 🌾🧀🥖",
-      "permalink": "https://www.instagram.com/p/DcEgqQ_jXWS/",
-      "image": "https://scontent-fra3-1.cdninstagram.com/v/t39.30808-6/774468982_1061682903219112_6882373904947293354_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3lv_p1QykF0Q7kNvwESpal3&_nc_oc=Adod6_eKgTEJk0-mOrPwHF0KkfzrQ7R4CA7okCoKAc-MZQW_y6z4wIPRdRE4LHNXZ3E&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kovc49mhfAJB7JNtcMD2uw&oh=00_AQSNKQPkAS-s6iHdppGjDt55frXjqMcD7hEAAdDBL0tbgg&oe=6AE91F13",
-      "reach": 747,
-      "views": 1439,
-      "engagement": 9,
-      "likes": 5,
-      "comments": 0,
-      "saves": 4,
-      "shares": 0,
-      "eng_rate": 0.012048192771084338
-     },
-     {
-      "date": "2026-08-27",
-      "type": "imagen",
-      "caption": "Sorprende a tus invitados con nuestros encantadores frasquitos de miel pura Guatebee, el recuerdo ideal para…",
-      "permalink": "https://www.instagram.com/p/Dcjdp6DjTSY/",
-      "image": "https://scontent-fra3-1.cdninstagram.com/v/t39.30808-6/787406128_1073807915339944_3567141795467232461_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=J9fFTcCs0moQ7kNvwHtILxP&_nc_oc=Adq_LBYQ1XIqLFvIHcJCnHtN0hhCLtKHYs9sGrYZGycwyMi6B0gqdDaKEST9RBYGiE8&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kovc49mhfAJB7JNtcMD2uw&oh=00_AQTCr-lvZKMl2TLrlPfgLIL4ztztDsue1z0yq1T8HIYR8w&oe=6AE92AB9",
-      "reach": 721,
-      "views": 1229,
-      "engagement": 40,
-      "likes": 18,
-      "comments": 9,
-      "saves": 15,
-      "shares": 9,
-      "eng_rate": 0.05547850208044383
-     },
-     {
-      "date": "2026-08-01",
-      "type": "imagen",
-      "caption": "¡Regala dulzura y naturaleza en cada detalle! 🍯💐",
-      "permalink": "https://www.instagram.com/p/DbgKMWnDpaD/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/763193358_1050710937649642_3023657168027947888_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=C7I3OxczrkwQ7kNvwF2lJbL&_nc_oc=AdqO1cCoBUb6bFoICi9shpOhahYBXe3t-2IGqPelMJsBki1elOnUBHNkfrWV3DMpPc0&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kovc49mhfAJB7JNtcMD2uw&oh=00_AQQolvT6pILYSbI1kfTeSd5CWBUqLF0zkcex5cKoEs_eQg&oe=6AE918AD",
-      "reach": 508,
-      "views": 756,
-      "engagement": 16,
-      "likes": 4,
-      "comments": 1,
-      "saves": 7,
-      "shares": 4,
-      "eng_rate": 0.031496062992125984
-     },
-     {
-      "date": "2026-08-03",
-      "type": "imagen",
-      "caption": "¿Ya probaste nuestro polen de flores Guatebee? Es el superalimento perfecto para darle un toque crujiente y…",
-      "permalink": "https://www.instagram.com/p/DblOLOCjyyq/",
-      "image": "https://scontent-fra3-2.cdninstagram.com/v/t39.30808-6/762715386_1050716114315791_3391259429387509953_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V4RrN61nqWEQ7kNvwF1oOGO&_nc_oc=Adrqf7lgOi0Ue-A52N1ZES8YEY9q0sN3HhaG8SXn_MbnYrOOIrsLJO3CWAONehIBtB0&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kovc49mhfAJB7JNtcMD2uw&oh=00_AQQncc-QXkZr1MSmJlaemfarn_4_lSP2hzaCuZDwpm-YXQ&oe=6AE904C2",
-      "reach": 441,
-      "views": 774,
-      "engagement": 14,
-      "likes": 9,
-      "comments": 0,
-      "saves": 2,
-      "shares": 2,
-      "eng_rate": 0.031746031746031744
-     },
-     {
-      "date": "2026-08-13",
-      "type": "imagen",
-      "caption": "¡El toque dulce y natural que tus mañanas necesitan! ✨🥞",
-      "permalink": "https://www.instagram.com/p/Db_Pt7mHxeK/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/773592656_1061680999885969_4130294050266767181_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=veOTifZeAAcQ7kNvwEtleF9&_nc_oc=AdqIIl_Dd113PE-9CdWAemFiAqHw6rOI_zD2js1dnW8BuAbK5093_je_9Ze0h316_ek&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kovc49mhfAJB7JNtcMD2uw&oh=00_AQSRBZvWrvUiLv-JVBbkAUPofv6AgpLKzEvZ4so3od1s9w&oe=6AE93821",
-      "reach": 407,
-      "views": 691,
-      "engagement": 6,
-      "likes": 11,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "eng_rate": 0.014742014742014743
-     },
-     {
-      "date": "2026-08-05",
-      "type": "imagen",
-      "caption": "Protege tu sistema inmunológico con el poder de la naturaleza. 🛡️🐝",
-      "permalink": "https://www.instagram.com/p/DbqzzViD9NE/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/760242022_1050719967648739_2458881370141826127_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=c37EYGEsB5IQ7kNvwHkYbE-&_nc_oc=AdricNoB0iLivHrpm4ocnqwBi00MDl4Lzh8mgd7phxoCWAgFZZtRQJOVWfOOvZNVI40&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kovc49mhfAJB7JNtcMD2uw&oh=00_AQTfMUkgNz_g4eues6H9UYiOU246qeqR4EWCfYNe3wOW2g&oe=6AE91AD3",
-      "reach": 406,
-      "views": 673,
-      "engagement": 7,
-      "likes": 4,
-      "comments": 2,
-      "saves": 1,
-      "shares": 0,
-      "eng_rate": 0.017241379310344827
-     }
-    ],
-    "insights": {
-     "summary": "Agosto 2026: 6 publicaciones, alcance promedio de 319 cuentas al día y 115 interacciones.",
-     "wins": [
-      "La publicación con más interacción: “Sorprende a tus invitados con nuestros encantadores…” (40 interacciones, 721 de alcance)."
-     ],
-     "watch": [],
-     "next": [
-      "Hacer más contenido como “Sorprende a tus invitados con nuestros…”: fue la más guardada y compartida (15 guardados, 9 compartidos).",
-      "Subir la frecuencia de publicación: van 6 publicaciones en 31 días.",
-      "Probar reels: este mes todas las publicaciones fueron imágenes, y los reels suelen alcanzar a más gente nueva."
-     ]
-    }
-   },
-   "2026-09": {
-    "label": "Septiembre 2026",
-    "partial": false,
-    "through": null,
-    "days": 30,
-    "totals": {
-     "reach_avg": 634,
-     "reach_peak": 2328,
-     "views": 32728,
-     "interactions": 263,
-     "likes": 155,
-     "comments": 3,
-     "saves": 47,
-     "shares": 27,
-     "profile_taps": 10,
-     "new_followers": 112,
-     "new_followers_days": 30,
-     "posts": 7,
-     "post_eng_rate": 0.02159200773445053
-    },
-    "daily": [
-     {
-      "date": "2026-09-01",
-      "reach": 295,
-      "views": 522,
-      "interactions": 3,
-      "new_followers": 6
-     },
-     {
-      "date": "2026-09-02",
-      "reach": 564,
-      "views": 1143,
-      "interactions": 16,
-      "new_followers": 6
-     },
-     {
-      "date": "2026-09-03",
-      "reach": 468,
-      "views": 789,
-      "interactions": 8,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-09-04",
-      "reach": 478,
-      "views": 1016,
-      "interactions": 14,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-09-05",
-      "reach": 488,
-      "views": 883,
-      "interactions": 6,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-09-06",
-      "reach": 650,
-      "views": 1268,
-      "interactions": 7,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-09-07",
-      "reach": 485,
-      "views": 937,
-      "interactions": 4,
-      "new_followers": 0
-     },
-     {
-      "date": "2026-09-08",
-      "reach": 539,
-      "views": 904,
-      "interactions": 5,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-09-09",
-      "reach": 495,
-      "views": 792,
-      "interactions": 3,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-09-10",
-      "reach": 1141,
-      "views": 2115,
-      "interactions": 11,
-      "new_followers": 6
-     },
-     {
-      "date": "2026-09-11",
-      "reach": 2328,
-      "views": 4095,
-      "interactions": 28,
-      "new_followers": 8
-     },
-     {
-      "date": "2026-09-12",
-      "reach": 486,
-      "views": 786,
-      "interactions": 8,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-09-13",
-      "reach": 1088,
-      "views": 1767,
-      "interactions": 6,
-      "new_followers": 5
-     },
-     {
-      "date": "2026-09-14",
-      "reach": 1182,
-      "views": 1862,
-      "interactions": 8,
-      "new_followers": 7
-     },
-     {
-      "date": "2026-09-15",
-      "reach": 854,
-      "views": 1165,
-      "interactions": 9,
-      "new_followers": 0
-     },
-     {
-      "date": "2026-09-16",
-      "reach": 498,
-      "views": 756,
-      "interactions": 12,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-09-17",
-      "reach": 471,
-      "views": 725,
-      "interactions": 8,
-      "new_followers": 5
-     },
-     {
-      "date": "2026-09-18",
-      "reach": 403,
-      "views": 835,
-      "interactions": 6,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-09-19",
-      "reach": 466,
-      "views": 773,
-      "interactions": 3,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-09-20",
-      "reach": 481,
-      "views": 712,
-      "interactions": 4,
-      "new_followers": 1
-     },
-     {
-      "date": "2026-09-21",
-      "reach": 446,
-      "views": 690,
-      "interactions": 3,
-      "new_followers": 5
-     },
-     {
-      "date": "2026-09-22",
-      "reach": 516,
-      "views": 743,
-      "interactions": 2,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-09-23",
-      "reach": 465,
-      "views": 862,
-      "interactions": 0,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-09-24",
-      "reach": 367,
-      "views": 651,
-      "interactions": 1,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-09-25",
-      "reach": 372,
-      "views": 599,
-      "interactions": 4,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-09-26",
-      "reach": 463,
-      "views": 705,
-      "interactions": 9,
-      "new_followers": 5
-     },
-     {
-      "date": "2026-09-27",
-      "reach": 550,
-      "views": 915,
-      "interactions": 6,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-09-28",
-      "reach": 465,
-      "views": 961,
-      "interactions": 5,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-09-29",
-      "reach": 605,
-      "views": 1117,
-      "interactions": 23,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-09-30",
-      "reach": 901,
-      "views": 1640,
-      "interactions": 41,
-      "new_followers": 7
-     }
-    ],
-    "posts": [
-     {
-      "date": "2026-09-02",
-      "type": "imagen",
-      "caption": "Nuestra miel con chile cobanero le da el toque picante y dulce perfecto a tus pizzas, sliders y bocadillos…",
-      "permalink": "https://www.instagram.com/p/Dcy20mECYVq/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/786888780_1078955838158485_2508094019555199249_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PaG0LqaSuvUQ7kNvwGFpFEk&_nc_oc=Adp13WgEX72IFOOzhdDHCSfNaeokFqai_mflkO3r11m918bJk67eEbV2mlGRNn_Fv8s&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQQOy-7b93v8LTzNtqc1Lo4DKXrGLgRsEdkW3W29rvHSZA&oe=6AE90BC7",
-      "reach": 619,
-      "views": 1194,
-      "engagement": 18,
-      "likes": 16,
-      "comments": 0,
-      "saves": 3,
-      "shares": 2,
-      "eng_rate": 0.029079159935379646
-     },
-     {
-      "date": "2026-09-06",
-      "type": "imagen",
-      "caption": "Fin de semana con un toque cítrico y vibrante en tus limonadas, tés y bebidas favoritas con nuestra miel…",
-      "permalink": "https://www.instagram.com/p/Dc9K1d7nfgX/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/785146679_1078961074824628_8452126456513022848_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZG9ylwZ3lMAQ7kNvwFfFL01&_nc_oc=AdrHFSEDVyLo_EpVBb0jiaB3K7Z8gYc2j6Kb8ba3KMNIVMBvUuZAaxcP0H30P3Bj6nI&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQRbImBUqRRrWZmzpFJBZijyF3GlyisC9RaBAg7UM1TTIA&oe=6AE91F82",
-      "reach": 485,
-      "views": 812,
-      "engagement": 6,
-      "likes": 5,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "eng_rate": 0.012371134020618556
-     },
-     {
-      "date": "2026-09-13",
-      "type": "imagen",
-      "caption": "¡Un superalimento natural para recargar tus días! Agrega una lluvia de vitalidad, proteína y sabor a tus…",
-      "permalink": "https://www.instagram.com/p/DdPJxAWlYr2/",
-      "image": "https://scontent-fra3-2.cdninstagram.com/v/t39.30808-6/783898813_1078983074822428_4726377518582425340_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=81VSyuK4gfgQ7kNvwHAdoms&_nc_oc=AdqAgb7pK4UaOMYMhWjFBauHASfX-6C5xNw9y-RyKvnvoFBhmc9VF0ReKoplMpJXSOQ&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQRBhf4EMZzQ8vARZqn7cOGlKiIGzSL8OAW_-zeNqI9uRQ&oe=6AE909C0",
-      "reach": 463,
-      "views": 756,
-      "engagement": 7,
-      "likes": 4,
-      "comments": 0,
-      "saves": 3,
-      "shares": 0,
-      "eng_rate": 0.01511879049676026
-     },
-     {
-      "date": "2026-09-04",
-      "type": "imagen",
-      "caption": "Tres floraciones únicas en un solo empaque para endulzar tus mañanas y desayunos. Descubre los matices de la…",
-      "permalink": "https://www.instagram.com/p/Dc3lGFXDuQa/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/790392287_1078957758158293_2663078331872255708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vjSrwsdN4b4Q7kNvwFBSQJ4&_nc_oc=AdpBWut_VhVNp6yrMaD2yL0CmXO6B8N64dVfrpHsgCU5uPrmq5Y9iz6u4HbnD6XHMfQ&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQS0Y0VlzdBgPvlmoADDGR19H16L4CGECT-lvRCe2BSsfQ&oe=6AE9128D",
-      "reach": 453,
-      "views": 803,
-      "engagement": 5,
-      "likes": 2,
-      "comments": 0,
-      "saves": 2,
-      "shares": 1,
-      "eng_rate": 0.011037527593818985
-     },
-     {
-      "date": "2026-09-10",
-      "type": "imagen",
-      "caption": "¡Poder natural en cada cucharada! La combinación perfecta de miel pura con trozos de jengibre te ayuda a…",
-      "permalink": "https://www.instagram.com/p/DdHuYZvDRs4/",
-      "image": "https://scontent-fra3-2.cdninstagram.com/v/t39.30808-6/790457657_1078975211489881_8922372241039887866_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6Dj_gF3GCEEQ7kNvwHWl_c_&_nc_oc=Adr35HtZlmgGLoG8YybJP-HvWFC5N9AvOJ3Jz0wxVnPUYZ-Jp8O-8w83_RdelLvPDgM&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQR7q4FfqXUuKFK3SNC7jID8EvnhBH8oaOF2KkkTjfuJgw&oe=6AE9124E",
-      "reach": 373,
-      "views": 614,
-      "engagement": 12,
-      "likes": 10,
-      "comments": 0,
-      "saves": 1,
-      "shares": 1,
-      "eng_rate": 0.032171581769437
-     },
-     {
-      "date": "2026-09-08",
-      "type": "imagen",
-      "caption": "Rendimiento, pureza y el mejor sabor para consentir a tus clientes. Nuestro formato de medio galón de miel…",
-      "permalink": "https://www.instagram.com/p/DdCj_zGiG5d/",
-      "image": "https://scontent-fra3-1.cdninstagram.com/v/t39.30808-6/786853771_1078971131490289_3924564406171242043_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qzMHmFT7HOIQ7kNvwEeM6-Z&_nc_oc=AdozZe0-Zo6NL4A2IbVERLf_chxTltcC6sp1gfhUZD1V3hTjx2VdRKsZTWO8fSQQCUo&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQRX1fwVx1Rwdmz8VR7gQisYBBupm2sC-w9xu11vI0c2Cg&oe=6AE91F55",
-      "reach": 368,
-      "views": 615,
-      "engagement": 6,
-      "likes": 6,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "eng_rate": 0.016304347826086956
-     },
-     {
-      "date": "2026-09-15",
-      "type": "imagen",
-      "caption": "¡Feliz Día de la Independencia, Guatemala! Hoy celebramos la riqueza de nuestra tierra, la pasión de nuestra…",
-      "permalink": "https://www.instagram.com/p/DdUMJ0uggXz/",
-      "image": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/791197145_1078981388155930_6169829310799410619_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=25Xe71wT4jwQ7kNvwHeuLPE&_nc_oc=AdrxjMOaSMG1zBEaljNV46MILzOaAXxiHOTYDgzva9-WUDHU8RqHAn544Dmrybw5I4E&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=zads0aSZdDiS-S7_0TFONg&oh=00_AQQXUREuys3N-BD8OQg_oLbWx3S2IgIEQFzttiXJH3jvvg&oe=6AE9347D",
-      "reach": 342,
-      "views": 614,
-      "engagement": 13,
-      "likes": 11,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "eng_rate": 0.038011695906432746
-     }
-    ],
-    "insights": {
-     "summary": "Septiembre 2026: 7 publicaciones, alcance promedio de 634 cuentas al día y 263 interacciones; 112 seguidores nuevos.",
-     "wins": [
-      "El alcance promedio diario subió 99% (de 319 a 634 cuentas).",
-      "Las interacciones por día subieron de 3.7 a 8.8.",
-      "La publicación con más interacción: “Nuestra miel con chile cobanero le da el toque picante y…” (18 interacciones, 619 de alcance)."
-     ],
-     "watch": [
-      "El pico de alcance fue el 11 (2,328 cuentas). Si coincide con más pauta, parte de ese alcance viene de los anuncios."
-     ],
-     "next": [
-      "Hacer más contenido como “Nuestra miel con chile cobanero le da el toque…”: fue la más guardada y compartida (3 guardados, 2 compartidos).",
-      "Subir la frecuencia de publicación: van 7 publicaciones en 30 días.",
-      "Probar reels: este mes todas las publicaciones fueron imágenes, y los reels suelen alcanzar a más gente nueva."
-     ]
-    }
-   },
-   "2026-10": {
-    "label": "Octubre 2026",
-    "partial": true,
-    "through": "2026-10-29",
-    "days": 29,
-    "totals": {
-     "reach_avg": 1512,
-     "reach_peak": 2863,
-     "views": 69432,
-     "interactions": 625,
-     "likes": 400,
-     "comments": 13,
-     "saves": 76,
-     "shares": 61,
-     "profile_taps": 15,
-     "new_followers": 199,
-     "new_followers_days": 28,
-     "posts": 1,
-     "post_eng_rate": 0.0585480093676815
-    },
-    "daily": [
-     {
-      "date": "2026-10-01",
-      "reach": 1330,
-      "views": 2086,
-      "interactions": 48,
-      "new_followers": 10
-     },
-     {
-      "date": "2026-10-02",
-      "reach": 959,
-      "views": 1528,
-      "interactions": 26,
-      "new_followers": 11
-     },
-     {
-      "date": "2026-10-03",
-      "reach": 702,
-      "views": 1005,
-      "interactions": 38,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-10-04",
-      "reach": 776,
-      "views": 1364,
-      "interactions": 22,
-      "new_followers": 9
-     },
-     {
-      "date": "2026-10-05",
-      "reach": 1505,
-      "views": 2395,
-      "interactions": 29,
-      "new_followers": 6
-     },
-     {
-      "date": "2026-10-06",
-      "reach": 1714,
-      "views": 2965,
-      "interactions": 28,
-      "new_followers": 15
-     },
-     {
-      "date": "2026-10-07",
-      "reach": 1556,
-      "views": 2613,
-      "interactions": 31,
-      "new_followers": 16
-     },
-     {
-      "date": "2026-10-08",
-      "reach": 1632,
-      "views": 2409,
-      "interactions": 16,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-10-09",
-      "reach": 1763,
-      "views": 2716,
-      "interactions": 29,
-      "new_followers": 8
-     },
-     {
-      "date": "2026-10-10",
-      "reach": 1337,
-      "views": 1930,
-      "interactions": 13,
-      "new_followers": 7
-     },
-     {
-      "date": "2026-10-11",
-      "reach": 2113,
-      "views": 2988,
-      "interactions": 22,
-      "new_followers": 6
-     },
-     {
-      "date": "2026-10-12",
-      "reach": 1584,
-      "views": 2547,
-      "interactions": 14,
-      "new_followers": 10
-     },
-     {
-      "date": "2026-10-13",
-      "reach": 1148,
-      "views": 1683,
-      "interactions": 16,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-10-14",
-      "reach": 1279,
-      "views": 2230,
-      "interactions": 17,
-      "new_followers": 7
-     },
-     {
-      "date": "2026-10-15",
-      "reach": 1180,
-      "views": 2102,
-      "interactions": 14,
-      "new_followers": 5
-     },
-     {
-      "date": "2026-10-16",
-      "reach": 1374,
-      "views": 2360,
-      "interactions": 18,
-      "new_followers": 8
-     },
-     {
-      "date": "2026-10-17",
-      "reach": 1262,
-      "views": 1907,
-      "interactions": 18,
-      "new_followers": 2
-     },
-     {
-      "date": "2026-10-18",
-      "reach": 1840,
-      "views": 3005,
-      "interactions": 25,
-      "new_followers": 7
-     },
-     {
-      "date": "2026-10-19",
-      "reach": 1779,
-      "views": 3111,
-      "interactions": 18,
-      "new_followers": 12
-     },
-     {
-      "date": "2026-10-20",
-      "reach": 1905,
-      "views": 2980,
-      "interactions": 27,
-      "new_followers": 9
-     },
-     {
-      "date": "2026-10-21",
-      "reach": 1974,
-      "views": 3049,
-      "interactions": 24,
-      "new_followers": 4
-     },
-     {
-      "date": "2026-10-22",
-      "reach": 2158,
-      "views": 3197,
-      "interactions": 35,
-      "new_followers": 6
-     },
-     {
-      "date": "2026-10-23",
-      "reach": 1466,
-      "views": 2276,
-      "interactions": 12,
-      "new_followers": 3
-     },
-     {
-      "date": "2026-10-24",
-      "reach": 1746,
-      "views": 2913,
-      "interactions": 18,
-      "new_followers": 8
-     },
-     {
-      "date": "2026-10-25",
-      "reach": 2210,
-      "views": 2991,
-      "interactions": 24,
-      "new_followers": 7
-     },
-     {
-      "date": "2026-10-26",
-      "reach": 2863,
-      "views": 4389,
-      "interactions": 21,
-      "new_followers": 5
-     },
-     {
-      "date": "2026-10-27",
-      "reach": 1378,
-      "views": 2435,
-      "interactions": 11,
-      "new_followers": 7
-     },
-     {
-      "date": "2026-10-28",
-      "reach": 1214,
-      "views": 2124,
-      "interactions": 11,
-      "new_followers": 0
-     },
-     {
-      "date": "2026-10-29",
-      "reach": 115,
-      "views": 134,
-      "interactions": 0,
-      "new_followers": null
-     }
-    ],
-    "posts": [
-     {
-      "date": "2026-10-01",
-      "type": "imagen",
-      "caption": "Por tan solo Q185 te llega uno de mis combos favoritos a la puerta de tu casa.",
-      "permalink": "https://www.instagram.com/reel/Dd9IvlRAeS4/",
-      "image": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/830612415_18465097984191118_1219986762770750074_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hFPm6oCYe18Q7kNvwGVvt_J&_nc_oc=AdpcqWhsfPoO2hbiSceAf3V1Uo1y2MUh2JlEFdxh0xT1UNhDYtENNQOKj2j0R9vh7ro&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Uy7f1UEwBEwMNiWjjtSp3g&_nc_tpa=Q5bMBQKfIR5NsQAvLpRhO7Azcb2ia9UGWpkF38FVbSWWKOXNwzFgG54p-rELPVY6bMl2jJ229JUXc7q1og&oh=00_AQSZY0QM8Z09UkMhgoAc6M1X_W12wpY9FVPENo9wLXzZ3A&oe=6AE91601",
-      "reach": 854,
-      "views": 1222,
-      "engagement": 50,
-      "likes": 40,
-      "comments": 2,
-      "saves": 4,
-      "shares": 2,
-      "eng_rate": 0.0585480093676815
-     }
-    ],
-    "insights": {
-     "summary": "Octubre 2026 (en curso, datos al 29): 1 publicaciones, alcance promedio de 1,512 cuentas al día y 625 interacciones; 199 seguidores nuevos.",
-     "wins": [
-      "El alcance promedio diario subió 138% (de 634 a 1,512 cuentas).",
-      "Las interacciones por día subieron de 8.8 a 21.6.",
-      "La publicación con más interacción: “Por tan solo Q185 te llega uno de mis combos favoritos a la…” (50 interacciones, 854 de alcance)."
-     ],
-     "watch": [],
-     "next": [
-      "Hacer más contenido como “Por tan solo Q185 te llega uno de mis combos…”: fue la más guardada y compartida (4 guardados, 2 compartidos).",
-      "Subir la frecuencia de publicación: van 1 publicaciones en 29 días.",
-      "Probar reels: este mes todas las publicaciones fueron imágenes, y los reels suelen alcanzar a más gente nueva."
-     ]
-    }
-   }
-  },
-  "facebook": {
-   "followers": 7670,
-   "as_of": "2026-10-29"
-  },
-  "fb_months": {
-   "2026-08": {
-    "label": "Agosto 2026",
-    "partial": false,
-    "through": null,
-    "days": 31,
-    "totals": {
-     "followers": 7467,
-     "followers_start": 7426,
-     "new_followers": 51,
-     "unfollows": 8,
-     "reach_avg": 2372,
-     "reach_peak": 3988,
-     "engagements": 4349,
-     "page_views": 2055,
-     "posts": 6,
-     "post_clicks": 70,
-     "post_reach_avg": 557,
-     "post_eng_rate": 0.008375710439724798
-    },
-    "daily": [
-     {
-      "date": "2026-08-01",
-      "followers": 7426,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 2327,
-      "engagements": 165,
-      "page_views": 66
-     },
-     {
-      "date": "2026-08-02",
-      "followers": 7426,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 2058,
-      "engagements": 117,
-      "page_views": 43
-     },
-     {
-      "date": "2026-08-03",
-      "followers": 7426,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 2162,
-      "engagements": 137,
-      "page_views": 86
-     },
-     {
-      "date": "2026-08-04",
-      "followers": 7429,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 2083,
-      "engagements": 130,
-      "page_views": 106
-     },
-     {
-      "date": "2026-08-05",
-      "followers": 7430,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 2009,
-      "engagements": 84,
-      "page_views": 22
-     },
-     {
-      "date": "2026-08-06",
-      "followers": 7431,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 2125,
-      "engagements": 129,
-      "page_views": 76
-     },
-     {
-      "date": "2026-08-07",
-      "followers": 7435,
-      "new_followers": 4,
-      "unfollows": 0,
-      "reach": 1732,
-      "engagements": 113,
-      "page_views": 77
-     },
-     {
-      "date": "2026-08-08",
-      "followers": 7435,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 1253,
-      "engagements": 70,
-      "page_views": 28
-     },
-     {
-      "date": "2026-08-09",
-      "followers": 7435,
-      "new_followers": 1,
-      "unfollows": 1,
-      "reach": 892,
-      "engagements": 86,
-      "page_views": 43
-     },
-     {
-      "date": "2026-08-10",
-      "followers": 7434,
-      "new_followers": 0,
-      "unfollows": 1,
-      "reach": 1136,
-      "engagements": 59,
-      "page_views": 23
-     },
-     {
-      "date": "2026-08-11",
-      "followers": 7433,
-      "new_followers": 0,
-      "unfollows": 1,
-      "reach": 1368,
-      "engagements": 70,
-      "page_views": 68
-     },
-     {
-      "date": "2026-08-12",
-      "followers": 7433,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 1639,
-      "engagements": 85,
-      "page_views": 61
-     },
-     {
-      "date": "2026-08-13",
-      "followers": 7436,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 2598,
-      "engagements": 203,
-      "page_views": 103
-     },
-     {
-      "date": "2026-08-14",
-      "followers": 7437,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 2328,
-      "engagements": 167,
-      "page_views": 84
-     },
-     {
-      "date": "2026-08-15",
-      "followers": 7438,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 2745,
-      "engagements": 151,
-      "page_views": 39
-     },
-     {
-      "date": "2026-08-16",
-      "followers": 7442,
-      "new_followers": 5,
-      "unfollows": 1,
-      "reach": 3150,
-      "engagements": 141,
-      "page_views": 57
-     },
-     {
-      "date": "2026-08-17",
-      "followers": 7444,
-      "new_followers": 3,
-      "unfollows": 1,
-      "reach": 3864,
-      "engagements": 224,
-      "page_views": 73
-     },
-     {
-      "date": "2026-08-18",
-      "followers": 7447,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 3250,
-      "engagements": 170,
-      "page_views": 109
-     },
-     {
-      "date": "2026-08-19",
-      "followers": 7450,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 3988,
-      "engagements": 209,
-      "page_views": 96
-     },
-     {
-      "date": "2026-08-20",
-      "followers": 7451,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 3292,
-      "engagements": 192,
-      "page_views": 61
-     },
-     {
-      "date": "2026-08-21",
-      "followers": 7454,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 2885,
-      "engagements": 166,
-      "page_views": 68
-     },
-     {
-      "date": "2026-08-22",
-      "followers": 7455,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 3330,
-      "engagements": 179,
-      "page_views": 42
-     },
-     {
-      "date": "2026-08-23",
-      "followers": 7457,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 3687,
-      "engagements": 220,
-      "page_views": 50
-     },
-     {
-      "date": "2026-08-24",
-      "followers": 7457,
-      "new_followers": 2,
-      "unfollows": 2,
-      "reach": 2942,
-      "engagements": 224,
-      "page_views": 115
-     },
-     {
-      "date": "2026-08-25",
-      "followers": 7460,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 1939,
-      "engagements": 121,
-      "page_views": 78
-     },
-     {
-      "date": "2026-08-26",
-      "followers": 7460,
-      "new_followers": 1,
-      "unfollows": 1,
-      "reach": 1499,
-      "engagements": 81,
-      "page_views": 43
-     },
-     {
-      "date": "2026-08-27",
-      "followers": 7462,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1501,
-      "engagements": 91,
-      "page_views": 34
-     },
-     {
-      "date": "2026-08-28",
-      "followers": 7464,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 2354,
-      "engagements": 136,
-      "page_views": 90
-     },
-     {
-      "date": "2026-08-29",
-      "followers": 7464,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 2868,
-      "engagements": 177,
-      "page_views": 58
-     },
-     {
-      "date": "2026-08-30",
-      "followers": 7466,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 2717,
-      "engagements": 146,
-      "page_views": 64
-     },
-     {
-      "date": "2026-08-31",
-      "followers": 7467,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1815,
-      "engagements": 106,
-      "page_views": 92
-     }
-    ],
-    "posts": [
-     {
-      "date": "2026-08-27",
-      "type": "post",
-      "caption": "Sorprende a tus invitados con nuestros encantadores frasquitos de miel pura Guatebee, el recuerdo ideal para…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1073808092006593",
-      "image": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.30808-6/787406128_1073807915339944_3567141795467232461_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ruixCcwna0kQ7kNvwEwawBa&_nc_oc=Adrp-vpsO_zfa1pGxcRoIaAqJMTpECjcx0v4U24Y7IJPdwYrGTiLUvhGcPPG9CSs9Ng&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AJfPMC4EAAAA&_nc_gid=_xiEc5493zO0cM-aS5qz8w&_nc_tpa=Q5bMBQLPtjvWK2s4eOE91q0fISICJ-TfxvDX6HvmRprkahagNKZjq-1Loyb2spMC1nQlMgt_KqrXzQ60sA&oh=00_AQOMZ3tVW9vdkuz8Sjha3JYhDL5NqWi_9NZ48wdhaLBgSg&oe=6AC24679",
-      "reach": 690,
-      "engagement": 6,
-      "reactions": 5,
-      "comments": 1,
-      "clicks": 32,
-      "eng_rate": 0.008695652173913044
-     },
-     {
-      "date": "2026-08-01",
-      "type": "post",
-      "caption": "¡Regala dulzura y naturaleza en cada detalle! 🍯💐 Sorprende a tus invitados con nuestros encantadores…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1051192860934783",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/763193358_1050710937649642_3023657168027947888_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OTMLXmRN7GYQ7kNvwHy72SC&_nc_oc=AdrkdSy_iXkr0LxNk-nCriZ-qZZIbrwp_t7-XVK2Lh46iz-vjt7401RzvXZHBmLASKo&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=F332lJ2hrByaYHYcx4e96g&_nc_tpa=Q5bMBQIRouURLIcm6w2gD1t4ufxvH47MhzV2VyVqDGwqgl-CDiQnwu_iCd0WkPLl9YEKQrWMAQMC1_vZgg&oh=00_AQPqMCGp_zw68S3MVGFU4KxLmWeSjAodg23NeK93ZNRqAw&oe=6AC2346D",
-      "reach": 625,
-      "engagement": 7,
-      "reactions": 4,
-      "comments": 3,
-      "clicks": 27,
-      "eng_rate": 0.0112
-     },
-     {
-      "date": "2026-08-03",
-      "type": "post",
-      "caption": "¿Ya probaste nuestro polen de flores Guatebee? Es el superalimento perfecto para darle un toque crujiente y…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1052892860764783",
-      "image": "https://scontent-fra3-2.xx.fbcdn.net/v/t39.30808-6/762715386_1050716114315791_3391259429387509953_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WVIpjX8Xu60Q7kNvwElXyxF&_nc_oc=Adp_kZS2MuElP6xY8rkCW7Q3NyZtzDqqgCOe3PTgh86sfIAj9I47l7Djka2B87jXu0c&_nc_zt=23&_nc_ht=scontent-fra3-2.xx&edm=AJfPMC4EAAAA&_nc_gid=UQd21uRrUPpsOqQ_TOhvKw&_nc_tpa=Q5bMBQKh6ojPrpY2KHZYlOJlJLP7HDT2kT3lixol3we_OXLxuN0JBnpCilz1OMXWl3-72O33Iz6Hedhx1Q&oh=00_AQPRX4V2SDAXv_eTjs9OmrZczYukbgZJfysjN0eP23j-Dw&oe=6AC22082",
-      "reach": 569,
-      "engagement": 2,
-      "reactions": 2,
-      "comments": 0,
-      "clicks": 3,
-      "eng_rate": 0.0035149384885764497
-     },
-     {
-      "date": "2026-08-15",
-      "type": "post",
-      "caption": "¡De la colmena directo a tu mesa! 🌾🧀🥖  Siente la textura única y el sabor inigualable de la miel en su estado…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1063522166368519",
-      "image": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.30808-6/774468982_1061682903219112_6882373904947293354_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FJxY5PWdj-8Q7kNvwHAC7uX&_nc_oc=AdoSeaUmkGuFEuTK9KL299AlAOLLxo6zvDW7aJJoy1HxmgrwULLNjYSu0PKY4DEcu98&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AJfPMC4EAAAA&_nc_gid=KNP1zTU6hgibAHdhrEPEbw&_nc_tpa=Q5bMBQJMupRReUov0Em_qfxN6_aJe-rFMk0Y0nO2_ZBi2ELLlF8g5dVuCxMC0LLtzx7HCMR4BPNRJDOz8w&oh=00_AQMIDL4eylVmSHHKsS5VVKrnwB-VRlbyeyrFu_x9ORPNKA&oe=6AC23AD3",
-      "reach": 513,
-      "engagement": 4,
-      "reactions": 4,
-      "comments": 0,
-      "clicks": 6,
-      "eng_rate": 0.007797270955165692
-     },
-     {
-      "date": "2026-08-05",
-      "type": "post",
-      "caption": "Protege tu sistema inmunológico con el poder de la naturaleza. 🛡️🐝  Con los cambios de clima, tu cuerpo…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1054848197235916",
-      "image": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.30808-6/760242022_1050719967648739_2458881370141826127_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XGuPg7rot9QQ7kNvwFRN0LE&_nc_oc=AdqDHAO_BghUQmM1MNAvCtzX1WpEL5NvIJg0bmeF-mH2-Rep2ahZ7Mi-PvNlaT6hqVA&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AJfPMC4EAAAA&_nc_gid=IZHCWJ6na4ToMvwlGoYGZQ&_nc_tpa=Q5bMBQLtagBeyP-kHtMRXEtEWricwWXBbiC-y-cgvSoWeyJg429cwMhv18MaZhTunlx-3uF4vuJjPlR1pw&oh=00_AQNVmN1qygUSZXeud0LtMIWvwnmEnH0-_kM8eCLUA5p1lw&oe=6AC23693",
-      "reach": 475,
-      "engagement": 3,
-      "reactions": 3,
-      "comments": 0,
-      "clicks": 1,
-      "eng_rate": 0.00631578947368421
-     },
-     {
-      "date": "2026-08-13",
-      "type": "post",
-      "caption": "¡El toque dulce y natural que tus mañanas necesitan! ✨🥞  Transforma tus desayunos diarios en una experiencia…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1061681406552595",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/773592656_1061680999885969_4130294050266767181_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Tl0sFbypIvAQ7kNvwGnCQvW&_nc_oc=Adq7v9PDOF9K3rerYoEVSJ1dTL7MbR8hwsioYVhJxkfmF43lgqDFk1CDxxjtGuLF2gs&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=ke9OAWCX4ujZ6E6v3H6Umw&_nc_tpa=Q5bMBQIuhT31hHmWqmBNa_u6urGptpVKG2pTmLG07h9zNFuOFS6OQi2VDL2JsPmR0nsKTf-81Jz1dTXDuQ&oh=00_AQPXCxWt9FVGXR3nxk2BTUiLvnYUpClr5Lb0Ue3V72oZ_w&oe=6AC253E1",
-      "reach": 471,
-      "engagement": 6,
-      "reactions": 6,
-      "comments": 0,
-      "clicks": 1,
-      "eng_rate": 0.012738853503184714
-     }
-    ],
-    "insights": {
-     "summary": "Agosto 2026: la página ganó +43 seguidores netos (51 nuevos, 8 dejaron de seguir), con 6 publicaciones y un alcance promedio de 2,372 personas al día.",
-     "wins": [
-      "La publicación que más movió: “Sorprende a tus invitados con nuestros encantadores…” (690 de alcance, 32 clics)."
-     ],
-     "watch": [
-      "Las publicaciones tienen poca interacción (0.8% del alcance). La interacción de la página viene sobre todo de los anuncios."
-     ],
-     "next": [
-      "Probar publicaciones con pregunta directa, encuestas o videos cortos para generar comentarios.",
-      "Repetir contenido de recuerdos para eventos: “Sorprende a tus invitados con nuestros…” generó 32 clics.",
-      "Publicar más seguido: van 6 publicaciones en 31 días."
-     ]
-    }
-   },
-   "2026-09": {
-    "label": "Septiembre 2026",
-    "partial": false,
-    "through": null,
-    "days": 30,
-    "totals": {
-     "followers": 7527,
-     "followers_start": 7468,
-     "new_followers": 65,
-     "unfollows": 3,
-     "reach_avg": 1997,
-     "reach_peak": 5192,
-     "engagements": 3994,
-     "page_views": 2198,
-     "posts": 7,
-     "post_clicks": 16,
-     "post_reach_avg": 315,
-     "post_eng_rate": 0.008605072463768116
-    },
-    "daily": [
-     {
-      "date": "2026-09-01",
-      "followers": 7468,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1789,
-      "engagements": 185,
-      "page_views": 112
-     },
-     {
-      "date": "2026-09-02",
-      "followers": 7470,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 2479,
-      "engagements": 212,
-      "page_views": 97
-     },
-     {
-      "date": "2026-09-03",
-      "followers": 7471,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 2158,
-      "engagements": 154,
-      "page_views": 90
-     },
-     {
-      "date": "2026-09-04",
-      "followers": 7470,
-      "new_followers": 0,
-      "unfollows": 1,
-      "reach": 1621,
-      "engagements": 124,
-      "page_views": 80
-     },
-     {
-      "date": "2026-09-05",
-      "followers": 7472,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1737,
-      "engagements": 142,
-      "page_views": 105
-     },
-     {
-      "date": "2026-09-06",
-      "followers": 7475,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 2081,
-      "engagements": 137,
-      "page_views": 86
-     },
-     {
-      "date": "2026-09-07",
-      "followers": 7477,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 2082,
-      "engagements": 124,
-      "page_views": 56
-     },
-     {
-      "date": "2026-09-08",
-      "followers": 7481,
-      "new_followers": 4,
-      "unfollows": 0,
-      "reach": 2167,
-      "engagements": 144,
-      "page_views": 90
-     },
-     {
-      "date": "2026-09-09",
-      "followers": 7482,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 2034,
-      "engagements": 102,
-      "page_views": 85
-     },
-     {
-      "date": "2026-09-10",
-      "followers": 7486,
-      "new_followers": 4,
-      "unfollows": 0,
-      "reach": 4217,
-      "engagements": 223,
-      "page_views": 96
-     },
-     {
-      "date": "2026-09-11",
-      "followers": 7488,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 5192,
-      "engagements": 209,
-      "page_views": 80
-     },
-     {
-      "date": "2026-09-12",
-      "followers": 7491,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 1990,
-      "engagements": 117,
-      "page_views": 64
-     },
-     {
-      "date": "2026-09-13",
-      "followers": 7493,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1483,
-      "engagements": 98,
-      "page_views": 39
-     },
-     {
-      "date": "2026-09-14",
-      "followers": 7493,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 969,
-      "engagements": 51,
-      "page_views": 16
-     },
-     {
-      "date": "2026-09-15",
-      "followers": 7494,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1948,
-      "engagements": 139,
-      "page_views": 76
-     },
-     {
-      "date": "2026-09-16",
-      "followers": 7495,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1842,
-      "engagements": 93,
-      "page_views": 43
-     },
-     {
-      "date": "2026-09-17",
-      "followers": 7496,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1787,
-      "engagements": 140,
-      "page_views": 53
-     },
-     {
-      "date": "2026-09-18",
-      "followers": 7496,
-      "new_followers": 1,
-      "unfollows": 1,
-      "reach": 1700,
-      "engagements": 126,
-      "page_views": 62
-     },
-     {
-      "date": "2026-09-19",
-      "followers": 7499,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 2182,
-      "engagements": 126,
-      "page_views": 52
-     },
-     {
-      "date": "2026-09-20",
-      "followers": 7499,
-      "new_followers": 0,
-      "unfollows": 0,
-      "reach": 1974,
-      "engagements": 111,
-      "page_views": 60
-     },
-     {
-      "date": "2026-09-21",
-      "followers": 7501,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1610,
-      "engagements": 95,
-      "page_views": 46
-     },
-     {
-      "date": "2026-09-22",
-      "followers": 7502,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1499,
-      "engagements": 128,
-      "page_views": 80
-     },
-     {
-      "date": "2026-09-23",
-      "followers": 7506,
-      "new_followers": 4,
-      "unfollows": 0,
-      "reach": 1516,
-      "engagements": 93,
-      "page_views": 76
-     },
-     {
-      "date": "2026-09-24",
-      "followers": 7508,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1562,
-      "engagements": 125,
-      "page_views": 82
-     },
-     {
-      "date": "2026-09-25",
-      "followers": 7510,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1264,
-      "engagements": 97,
-      "page_views": 43
-     },
-     {
-      "date": "2026-09-26",
-      "followers": 7511,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 1337,
-      "engagements": 95,
-      "page_views": 42
-     },
-     {
-      "date": "2026-09-27",
-      "followers": 7515,
-      "new_followers": 5,
-      "unfollows": 0,
-      "reach": 1178,
-      "engagements": 99,
-      "page_views": 97
-     },
-     {
-      "date": "2026-09-28",
-      "followers": 7516,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 1253,
-      "engagements": 81,
-      "page_views": 54
-     },
-     {
-      "date": "2026-09-29",
-      "followers": 7521,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 2797,
-      "engagements": 216,
-      "page_views": 118
-     },
-     {
-      "date": "2026-09-30",
-      "followers": 7527,
-      "new_followers": 6,
-      "unfollows": 1,
-      "reach": 2466,
-      "engagements": 208,
-      "page_views": 118
-     }
-    ],
-    "posts": [
-     {
-      "date": "2026-09-04",
-      "type": "post",
-      "caption": "Tres floraciones únicas en un solo empaque para endulzar tus mañanas y desayunos. Descubre los matices de la…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1080516068002462",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/790392287_1078957758158293_2663078331872255708_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=35YxA7OlwKkQ7kNvwHiY1gv&_nc_oc=AdrXMEcRRW5eBGC-OO9g6gQYy5aztzBzQqFZQ4x5nRjkcWb44lEcQe3h73mhYg40wGU&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=MdNjeAD0_akDOEUbFtVWEA&_nc_tpa=Q5bMBQIqbDhEFtUv1yXc-UZKow5sB3gTfy2kO25zmy0nc3QQWyRFAN59elfaofvkKZ_SMQHAIDXAQt2ZdQ&oh=00_AQMAs4kxd7_1CaU2aGY1eqD6KG1xqcr3dgFhAl4WcRLQFA&oe=6AC22E4D",
-      "reach": 419,
-      "engagement": 1,
-      "reactions": 1,
-      "comments": 0,
-      "clicks": 2,
-      "eng_rate": 0.002386634844868735
-     },
-     {
-      "date": "2026-09-06",
-      "type": "post",
-      "caption": "Fin de semana con un toque cítrico y vibrante en tus limonadas, tés y bebidas favoritas con nuestra miel…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1082427994477936",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/785146679_1078961074824628_8452126456513022848_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vftHVSLfSiQQ7kNvwE9e8wg&_nc_oc=AdoI5PsTNNqfc7b3xBU-0NdSzSxKtUomS6NqI67_f65dI-bCq4soGaWYnldf_uwoEZ0&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=GApzbrMxlnj5AWL-Y8AgIQ&_nc_tpa=Q5bMBQK_AdUq0qZQPboUtN9ajeEcjQjTeurZXKVdG9zfXlrx7bfMVy3WE7u2qbIKGva67DRjRzMDe3sqfQ&oh=00_AQM3VKF8PoumJ8C3XDLwwKeFpL1Tz15Dql1RKq-wG0JYMA&oe=6AC23B42",
-      "reach": 409,
-      "engagement": 2,
-      "reactions": 2,
-      "comments": 0,
-      "clicks": 3,
-      "eng_rate": 0.004889975550122249
-     },
-     {
-      "date": "2026-09-02",
-      "type": "post",
-      "caption": "Nuestra miel con chile cobanero le da el toque picante y dulce perfecto a tus pizzas, sliders y bocadillos…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1078956814825054",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/786888780_1078955838158485_2508094019555199249_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_ohc=i7XRbtkxQdwQ7kNvwGoc7_O&_nc_oc=AdqKpH7qO1u9Xw2sOEIB5Aiz0RcQ-18WVD2D47tjoHb5ATVPfPJLvyRzedazqJqciQU&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=6YZuD7QSKPdyS9eZEElXeg&_nc_tpa=Q5bMBQKC6VAoNdIyaGCzi2OQ5YAtWWCYUF4vJ2SIoDrXZYxSvUOiFm9Bbjm4wk73DMWylA_BUSRw8wNppQ&oh=00_AQNqhEoA9rkd3-i1oeAJg_mRsrT9UlVoUXOpmOevcPaRtA&oe=6AC22787",
-      "reach": 403,
-      "engagement": 3,
-      "reactions": 2,
-      "comments": 0,
-      "clicks": 2,
-      "eng_rate": 0.007444168734491315
-     },
-     {
-      "date": "2026-09-08",
-      "type": "post",
-      "caption": "Rendimiento, pureza y el mejor sabor para consentir a tus clientes. Nuestro formato de medio galón de miel…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1084386614282074",
-      "image": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.30808-6/786853771_1078971131490289_3924564406171242043_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6kwc0aZMEVwQ7kNvwH5F487&_nc_oc=AdpcfiDq6eGWMMG46PtmRY6zdOymz_KqPTJg7T2kp2jvzE1Hl8eeorqUnW-HiF-3WyE&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AJfPMC4EAAAA&_nc_gid=gPx2PQ8Kv67DGqPJwTbIaw&_nc_tpa=Q5bMBQId726PzVrNxkFq8pwUmbnJN3GEb-H7r49GUCT8j14aSLuTKMyOipCpLmAmWhIzK6EThtOP3XlrRA&oh=00_AQM17uQtvyWyKOVPbNXUKyNWxZ9YBpxdzZl9Sq_RRABAqA&oe=6AC23B15",
-      "reach": 343,
-      "engagement": 4,
-      "reactions": 3,
-      "comments": 1,
-      "clicks": 4,
-      "eng_rate": 0.011661807580174927
-     },
-     {
-      "date": "2026-09-13",
-      "type": "post",
-      "caption": "¡Un superalimento natural para recargar tus días! Agrega una lluvia de vitalidad, proteína y sabor a tus…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1088760547178014",
-      "image": "https://scontent-fra3-2.xx.fbcdn.net/v/t39.30808-6/783898813_1078983074822428_4726377518582425340_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vsdqLuvusioQ7kNvwHfpS4a&_nc_oc=AdqYTgUdyW5uDTFL9YbMan6TyuBQpuVOo_0HTO9wIEx7YTmnvb_rmre0pqeBfmWSadA&_nc_zt=23&_nc_ht=scontent-fra3-2.xx&edm=AJfPMC4EAAAA&_nc_gid=OrsORdnSKMUxsQCyQH2GwA&_nc_tpa=Q5bMBQK0yiQBcBE0Dp73WcJcNMolmC7S8z5BHhh1qN4Bnm8MwzHB8Q3OkMgdVbyO--kt3puxKOe9ZJjf4Q&oh=00_AQP4EPcn3vsMAIi5soYvGi_g3fYYhT2HcaL2SRmBFfHzTw&oe=6AC22580",
-      "reach": 278,
-      "engagement": 3,
-      "reactions": 3,
-      "comments": 0,
-      "clicks": 4,
-      "eng_rate": 0.01079136690647482
-     },
-     {
-      "date": "2026-09-10",
-      "type": "post",
-      "caption": "¡Poder natural en cada cucharada! La combinación perfecta de miel pura con trozos de jengibre te ayuda a…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1086231670764235",
-      "image": "https://scontent-fra3-2.xx.fbcdn.net/v/t39.30808-6/790457657_1078975211489881_8922372241039887866_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AyhqDMTHqZsQ7kNvwFOqSXC&_nc_oc=AdoI8rGoGFD1SD_CEr-Lx2F4pLs64tqMFylwffqimYSZCL3cyDkIbjNgpUL7YXUqqjo&_nc_zt=23&_nc_ht=scontent-fra3-2.xx&edm=AJfPMC4EAAAA&_nc_gid=BIb6YTh_Re7JFX6kIPrbdA&_nc_tpa=Q5bMBQLe55UWOY47zlivhFB7pgqGNiv10onjRD24ePNq5lXKWB5ZZcc6XLYKx3uYHmhbuxIImw2kNhO1Gg&oh=00_AQNb9qGnj8soXezHFIvlhrkyhQTfLRHf-TRBIKzTx0gsPA&oe=6AC22E0E",
-      "reach": 188,
-      "engagement": 3,
-      "reactions": 3,
-      "comments": 0,
-      "clicks": 0,
-      "eng_rate": 0.015957446808510637
-     },
-     {
-      "date": "2026-09-15",
-      "type": "post",
-      "caption": "¡Feliz Día de la Independencia, Guatemala! Hoy celebramos la riqueza de nuestra tierra, la pasión de nuestra…",
-      "permalink": "https://www.facebook.com/1103591035694965/posts/1090498267004242",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/791197145_1078981388155930_6169829310799410619_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9bJTd-CPksgQ7kNvwGb0UFo&_nc_oc=Adq3-43ptSGnl-LLZ_5eFcgdYUosfO-6a8NzQuG5_-xIdeKounuXHEwa96JbPUISIVw&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=QQUCdSoonGWNoZ_-CwVNSw&_nc_tpa=Q5bMBQJy9eeRaY7Jf8zYkzowZk1lhgmyTW5mfBtx4RpH5WpjqPlr50OjSKy2NaW8TealyuUkrTEamD2BFw&oh=00_AQPoLsaux_ro22816x8CkaJbJHEL5MZX_vf6XoiUm3EjFg&oe=6AC2503D",
-      "reach": 168,
-      "engagement": 3,
-      "reactions": 3,
-      "comments": 0,
-      "clicks": 1,
-      "eng_rate": 0.017857142857142856
-     }
-    ],
-    "insights": {
-     "summary": "Septiembre 2026: la página ganó +62 seguidores netos (65 nuevos, 3 dejaron de seguir), con 7 publicaciones y un alcance promedio de 1,997 personas al día.",
-     "wins": [
-      "Los seguidores nuevos por día subieron de 1.6 a 2.2.",
-      "La publicación que más movió: “Rendimiento, pureza y el mejor sabor para consentir a tus…” (343 de alcance, 4 clics)."
-     ],
-     "watch": [
-      "El alcance promedio por publicación bajó 43%: de 557 a 315 personas.",
-      "Las publicaciones tienen poca interacción (0.9% del alcance). La interacción de la página viene sobre todo de los anuncios.",
-      "El pico de alcance fue el 11 (5,192 personas); el alcance de la página incluye lo que traen los anuncios."
-     ],
-     "next": [
-      "Probar publicaciones con pregunta directa, encuestas o videos cortos para generar comentarios.",
-      "Publicar más seguido: van 7 publicaciones en 30 días."
-     ]
-    }
-   },
-   "2026-10": {
-    "label": "Octubre 2026",
-    "partial": true,
-    "through": "2026-10-29",
-    "days": 29,
-    "totals": {
-     "followers": 7670,
-     "followers_start": 7533,
-     "new_followers": 162,
-     "unfollows": 9,
-     "reach_avg": 4394,
-     "reach_peak": 8254,
-     "engagements": 7116,
-     "page_views": 3404,
-     "posts": 1,
-     "post_clicks": 0,
-     "post_reach_avg": 6,
-     "post_eng_rate": 0.0
-    },
-    "daily": [
-     {
-      "date": "2026-10-01",
-      "followers": 7533,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 2266,
-      "engagements": 142,
-      "page_views": 83
-     },
-     {
-      "date": "2026-10-02",
-      "followers": 7540,
-      "new_followers": 8,
-      "unfollows": 0,
-      "reach": 3977,
-      "engagements": 266,
-      "page_views": 92
-     },
-     {
-      "date": "2026-10-03",
-      "followers": 7544,
-      "new_followers": 5,
-      "unfollows": 0,
-      "reach": 1879,
-      "engagements": 136,
-      "page_views": 90
-     },
-     {
-      "date": "2026-10-04",
-      "followers": 7550,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 2222,
-      "engagements": 150,
-      "page_views": 88
-     },
-     {
-      "date": "2026-10-05",
-      "followers": 7555,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 4252,
-      "engagements": 276,
-      "page_views": 141
-     },
-     {
-      "date": "2026-10-06",
-      "followers": 7560,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 5191,
-      "engagements": 280,
-      "page_views": 176
-     },
-     {
-      "date": "2026-10-07",
-      "followers": 7571,
-      "new_followers": 11,
-      "unfollows": 1,
-      "reach": 6334,
-      "engagements": 378,
-      "page_views": 137
-     },
-     {
-      "date": "2026-10-08",
-      "followers": 7574,
-      "new_followers": 6,
-      "unfollows": 2,
-      "reach": 7958,
-      "engagements": 354,
-      "page_views": 129
-     },
-     {
-      "date": "2026-10-09",
-      "followers": 7577,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 6388,
-      "engagements": 329,
-      "page_views": 187
-     },
-     {
-      "date": "2026-10-10",
-      "followers": 7586,
-      "new_followers": 9,
-      "unfollows": 0,
-      "reach": 7205,
-      "engagements": 340,
-      "page_views": 197
-     },
-     {
-      "date": "2026-10-11",
-      "followers": 7596,
-      "new_followers": 9,
-      "unfollows": 0,
-      "reach": 8254,
-      "engagements": 418,
-      "page_views": 182
-     },
-     {
-      "date": "2026-10-12",
-      "followers": 7603,
-      "new_followers": 8,
-      "unfollows": 0,
-      "reach": 6379,
-      "engagements": 359,
-      "page_views": 212
-     },
-     {
-      "date": "2026-10-13",
-      "followers": 7608,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 3984,
-      "engagements": 209,
-      "page_views": 100
-     },
-     {
-      "date": "2026-10-14",
-      "followers": 7616,
-      "new_followers": 9,
-      "unfollows": 1,
-      "reach": 4895,
-      "engagements": 276,
-      "page_views": 148
-     },
-     {
-      "date": "2026-10-15",
-      "followers": 7630,
-      "new_followers": 12,
-      "unfollows": 0,
-      "reach": 5039,
-      "engagements": 280,
-      "page_views": 166
-     },
-     {
-      "date": "2026-10-16",
-      "followers": 7635,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 4298,
-      "engagements": 251,
-      "page_views": 109
-     },
-     {
-      "date": "2026-10-17",
-      "followers": 7636,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 4386,
-      "engagements": 202,
-      "page_views": 93
-     },
-     {
-      "date": "2026-10-18",
-      "followers": 7639,
-      "new_followers": 6,
-      "unfollows": 2,
-      "reach": 4632,
-      "engagements": 257,
-      "page_views": 142
-     },
-     {
-      "date": "2026-10-19",
-      "followers": 7644,
-      "new_followers": 6,
-      "unfollows": 2,
-      "reach": 3687,
-      "engagements": 240,
-      "page_views": 138
-     },
-     {
-      "date": "2026-10-20",
-      "followers": 7644,
-      "new_followers": 2,
-      "unfollows": 1,
-      "reach": 4414,
-      "engagements": 228,
-      "page_views": 85
-     },
-     {
-      "date": "2026-10-21",
-      "followers": 7644,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 3097,
-      "engagements": 167,
-      "page_views": 63
-     },
-     {
-      "date": "2026-10-22",
-      "followers": 7650,
-      "new_followers": 6,
-      "unfollows": 0,
-      "reach": 3787,
-      "engagements": 210,
-      "page_views": 75
-     },
-     {
-      "date": "2026-10-23",
-      "followers": 7652,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 3332,
-      "engagements": 226,
-      "page_views": 103
-     },
-     {
-      "date": "2026-10-24",
-      "followers": 7655,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 3923,
-      "engagements": 213,
-      "page_views": 91
-     },
-     {
-      "date": "2026-10-25",
-      "followers": 7659,
-      "new_followers": 4,
-      "unfollows": 0,
-      "reach": 4816,
-      "engagements": 261,
-      "page_views": 103
-     },
-     {
-      "date": "2026-10-26",
-      "followers": 7664,
-      "new_followers": 5,
-      "unfollows": 0,
-      "reach": 3821,
-      "engagements": 254,
-      "page_views": 116
-     },
-     {
-      "date": "2026-10-27",
-      "followers": 7667,
-      "new_followers": 3,
-      "unfollows": 0,
-      "reach": 3184,
-      "engagements": 193,
-      "page_views": 105
-     },
-     {
-      "date": "2026-10-28",
-      "followers": 7669,
-      "new_followers": 2,
-      "unfollows": 0,
-      "reach": 3559,
-      "engagements": 201,
-      "page_views": 47
-     },
-     {
-      "date": "2026-10-29",
-      "followers": 7670,
-      "new_followers": 1,
-      "unfollows": 0,
-      "reach": 273,
-      "engagements": 20,
-      "page_views": 6
-     }
-    ],
-    "posts": [
-     {
-      "date": "2026-10-01",
-      "type": "post",
-      "caption": "Por tan solo Q185 te llega uno de mis combos favoritos a la puerta de tu casa. Escríbenos por DM o WhatsApp y…",
-      "permalink": "https://www.facebook.com/reel/1855260089260706/",
-      "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t15.5256-10/833907557_1753297349292594_257207525977344194_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=fJ9fgMx3IgEQ7kNvwFwNpqp&_nc_oc=AdqSRJu3LwFnpnGp7cxIbP-ATJGVPjQSE1ntb_JEDdM2OTA1CY6HGOup-5ie3I33dDw&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&edm=AJfPMC4EAAAA&_nc_gid=doO3xfuF7hxHK4QnDwm3yg&_nc_tpa=Q5bMBQKPLa6zlkrms7dLOBYyDqxfWBoWWuF8ZCsjQj-CYK_YrQu9zfxhIdS5F2PEraWCmfsJLDa5alZdSA&oh=00_AQNeSLnjgfxLn5H9wvm6to66urTV2PMY4dFEjzcjkDvhFA&oe=6AC98336",
-      "reach": 6,
-      "engagement": 0,
-      "reactions": 0,
-      "comments": 0,
-      "clicks": 0,
-      "eng_rate": 0.0
-     }
-    ],
-    "insights": {
-     "summary": "Octubre 2026 (en curso, datos al 29): la página ganó +153 seguidores netos (162 nuevos, 9 dejaron de seguir), con 1 publicaciones y un alcance promedio de 4,394 personas al día.",
-     "wins": [
-      "Los seguidores nuevos por día subieron de 2.2 a 5.6.",
-      "La publicación que más movió: “Por tan solo Q185 te llega uno de mis combos favoritos a la…” (6 de alcance, 0 clics)."
-     ],
-     "watch": [
-      "El alcance promedio por publicación bajó 98%: de 315 a 6 personas.",
-      "Las publicaciones tienen poca interacción (0.0% del alcance). La interacción de la página viene sobre todo de los anuncios."
-     ],
-     "next": [
-      "Probar publicaciones con pregunta directa, encuestas o videos cortos para generar comentarios.",
-      "Publicar más seguido: van 1 publicaciones en 29 días."
-     ]
-    }
-   }
-  }
- },
- "updated_time": "22:50"
+ "updated_time": "22:55"
 }
