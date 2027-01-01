@@ -4,7 +4,7 @@
   "currency": "USD",
   "platform": "Meta Ads"
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "la API de Meta",
  "months": {
   "2026-01": {
@@ -3407,106 +3407,106 @@
   },
   "2026-12": {
    "label": "Diciembre 2026",
-   "partial": true,
-   "through": "2026-12-31",
+   "partial": false,
+   "through": null,
    "totals": {
-    "spend": 693.71,
-    "impressions": 351529,
-    "reach": 137971,
-    "clicks": 13086,
-    "link_clicks": 4278,
-    "ctr": 0.0372,
+    "spend": 699.33,
+    "impressions": 355132,
+    "reach": 138899,
+    "clicks": 13189,
+    "link_clicks": 4315,
+    "ctr": 0.0371,
     "cpc": 0.053,
-    "cpm": 1.9734,
-    "frequency": 2.5478,
+    "cpm": 1.9692,
+    "frequency": 2.5568,
     "leads": 9,
-    "conversations": 1769,
-    "engagement": 71203
+    "conversations": 1787,
+    "engagement": 71877
    },
    "campaigns": [
     {
      "name": "Para El Consumidor",
      "objective": "OUTCOME_SALES",
-     "spend": 230.25,
-     "impressions": 98779,
-     "reach": 59797,
-     "clicks": 7042,
-     "ctr": 0.0713,
-     "conversations": 1209,
-     "engagement": 44617
+     "spend": 232.23,
+     "impressions": 99796,
+     "reach": 60168,
+     "clicks": 7099,
+     "ctr": 0.0711,
+     "conversations": 1222,
+     "engagement": 45058
     },
     {
      "name": "Campaña Recuerditos Nueva",
      "objective": "OUTCOME_ENGAGEMENT",
-     "spend": 463.46,
-     "impressions": 252750,
-     "reach": 85174,
-     "clicks": 6044,
+     "spend": 467.1,
+     "impressions": 255336,
+     "reach": 85726,
+     "clicks": 6090,
      "ctr": 0.0239,
-     "conversations": 560,
-     "engagement": 26586
+     "conversations": 565,
+     "engagement": 26819
     }
    ],
    "ads": [
     {
      "name": "Combo Opa",
      "campaign": "Para El Consumidor",
-     "spend": 230.25,
-     "impressions": 98779,
-     "clicks": 7042,
-     "ctr": 0.0713,
-     "conversations": 1209,
+     "spend": 232.23,
+     "impressions": 99796,
+     "clicks": 7099,
+     "ctr": 0.0711,
+     "conversations": 1222,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdZuCCAdK7/",
-     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/939949668_1247756164568388_160005261820655914_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=HyZaYIKBok4Q7kNvwGW6toh&_nc_oc=AdqV_VGD-SSgzXeIvjoZ5CRWJDwGIIWFagWXe6l8j2hLAoIME73oqGL36vvjDZkv9m4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=AgeL6QY-BfCEPr8akGLTng&_nc_tpa=Q5bMBQJWvEW_7Pd6wllqAyNYDs5bvDeE7cL8EFGlNGCaGcgLzX6-FQBeYsRiXyKUjpsChOQIoTiSaTDqEg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQaE65HS6J5Q_-RpoPqTrnCIwFUU0H9TN2_F3kfs92sYFA&oe=6B3C8EE5"
+     "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/939949668_1247756164568388_160005261820655914_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=HyZaYIKBok4Q7kNvwFmTV9o&_nc_oc=Adrr2T6u1nG4cUDaHrfQSS7WtvP6yIJUcpiA-q4JTOHJzmobHyUxUYSDPPZVQ8O5IJ0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=-aZsdVBSK044nh8zf0ozAA&_nc_tpa=Q5bMBQKEJcqJunvoqD-8suSxCn0ULhDAVPhfKLHlGySkMOVG8kDDMLBIT45vUdSKlzI-XHKgG3o_w6ZzDQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQYkqLOh-kmBfYf1kSZj9qUtViLc_TQuyUmt7HFjbYcPLw&oe=6B3DE065"
     },
     {
      "name": "Septiembre 2026 2",
      "campaign": "Campaña Recuerditos Nueva",
-     "spend": 229.56,
-     "impressions": 123227,
-     "clicks": 2672,
-     "ctr": 0.0217,
-     "conversations": 258,
+     "spend": 231.44,
+     "impressions": 124730,
+     "clicks": 2691,
+     "ctr": 0.0216,
+     "conversations": 260,
      "format": "imagen",
      "permalink": "https://www.instagram.com/p/DeH6z8jgfOg/",
-     "thumbnail": "https://external-iad3-1.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-iad3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=AgeL6QY-BfCEPr8akGLTng&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIde5KljUuY1JDP8cYGrL8_zrs25QcSH9pyC17GggD-OU14-yxJc1NyS-tG1JHojTiRgRqogiJ7Qg&_nc_enc=VD7a71JyTs6QATURxRI2_ruGvu2bZBJSkKiKvpetm9H7Xee2dUJmV1ZFtdFTp8HpVHzSQe3sXMBh8GfA24tVQUdnWpZZqF1HcNvv89aEfZG_Bjw&oh=06_Q3_GAT9ATwr-LGzRwCu479wHC7JHHp6JLkinMNk2vV7qu4AU&oe=6B38AC70"
+     "thumbnail": "https://external-ord5-2.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-ord5-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=-aZsdVBSK044nh8zf0ozAA&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLIu8aJgvXcxUkovztrLmcqHwMfdSKl5r7CN5lFbB0JMIcaiFZoKSP4MptZOyOdwEk2jyekByHP1Q&_nc_enc=VC8GLzsIc35DD5FbFURnYaV6LMXJTLJ8wOaw7kwrgCSsNT-Ssi-yfELZ2c3PQBP1z9J8WQC3Aah3Wg21JEuNXciB1B4On7-aBVajPZuZOZ8IURU&oh=06_Q3_GAYP2KjMkFyCNYVJ_1wCfFO7yKa-noBwH18A6rcb_lDHu&oe=6B39FDF0"
     },
     {
      "name": "Boda | Recuerditos dic 2026",
      "campaign": "Campaña Recuerditos Nueva",
-     "spend": 118.63,
-     "impressions": 59607,
-     "clicks": 1508,
-     "ctr": 0.0253,
-     "conversations": 126,
+     "spend": 119.68,
+     "impressions": 60127,
+     "clicks": 1517,
+     "ctr": 0.0252,
+     "conversations": 127,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdPg46AILe/",
-     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/790879890_2077122333167746_6859682140345575250_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=I7MMucDMLeYQ7kNvwGbD_GZ&_nc_oc=AdrJUgmw9p6asaOtUTty-V97riHlE7sKklKQST5q8gojV1IViv1iiQSd84w8VWkv1F8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=AgeL6QY-BfCEPr8akGLTng&_nc_tpa=Q5bMBQJ8D6kqV0ev0_DPHAT9LO9M_hhxhNWGsUb69d0IMELZrUr8WbDjD3fzwbT6rUoEAavChGFkMvBkEA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQbwA3QD_H0yKHGgP6RZj2Mwmd2RFPwtAQIGaSZQWc1hKg&oe=6B3C75EB"
+     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/790879890_2077122333167746_6859682140345575250_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=UKf7SbYWSG4Q7kNvwE9SlRD&_nc_oc=Adpn3TZDmnStRHeGBVyJGgs5mqmmBmtp5qAOFuD9chyLffp3Tne1r6gLMho8ycusXuU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=-aZsdVBSK044nh8zf0ozAA&_nc_tpa=Q5bMBQL6jP1tXcYaKy9j-mPgCRSvjuzqg6ua2dN-SR9_eBY2wLDgwArUzmNgVv39hIn_ZdopTGUqryjqjA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQbKjiLerdyQ-IpPp28f-dHNZ0HzpdYAGukJwd3cUm5mrg&oe=6B3DC76B"
     },
     {
      "name": "Baby shower | Recuerditos dic 2026",
      "campaign": "Campaña Recuerditos Nueva",
-     "spend": 79.77,
-     "impressions": 48483,
-     "clicks": 1282,
-     "ctr": 0.0264,
-     "conversations": 127,
+     "spend": 80.31,
+     "impressions": 48960,
+     "clicks": 1296,
+     "ctr": 0.0265,
+     "conversations": 129,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdPgkeAYkd/",
-     "thumbnail": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/904421279_981578078054779_5002865654470832285_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=HYVNnYUM19sQ7kNvwFKSg8j&_nc_oc=Adp-zV8y4vQqn_os1JI3LTAxKytaAuuAJUIS-5CfXgPS5D3wrCplzqDZ4LmELxV-wPc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=AgeL6QY-BfCEPr8akGLTng&_nc_tpa=Q5bMBQKpXEdhQJythcr_hgzbLUNEEREoJO9TKxNFNsiebkX-XI_3G3hYV6j0OAm9UotOfBi0LBxqo5YOKQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQYfsZ67zgq4V1Dg58t2zeODfU3_ulZT4RGH3vhDioNYsw&oe=6B3CA196"
+     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/904421279_981578078054779_5002865654470832285_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=HYVNnYUM19sQ7kNvwHU8evh&_nc_oc=AdqBeQEWe2G2Vbmqiv9stMpxw9aJWTjkphEn6OZGxhBqXfkpOxZVQ1I5az5G2NX5BTY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=-aZsdVBSK044nh8zf0ozAA&_nc_tpa=Q5bMBQKwPtb1ckoOMF-PGd0zsf1DPoNKxgmcCrN5n5_vIsa7S00EOmGLMosc07H2fl_QT7CfHQ0GnURrsQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQaoraftWdkXLckPiR8IPLvKsEuBA27sp-eeGHvgn5Solw&oe=6B3DF316"
     },
     {
      "name": "Bautizo | Recuerditos dic 2026",
      "campaign": "Campaña Recuerditos Nueva",
-     "spend": 35.5,
-     "impressions": 21433,
-     "clicks": 582,
+     "spend": 35.67,
+     "impressions": 21519,
+     "clicks": 586,
      "ctr": 0.0272,
      "conversations": 49,
      "format": "video",
      "permalink": "https://www.instagram.com/p/DgdPhNiAbHN/",
-     "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/895148118_1159345110161410_5917386821460044550_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=YLXnPvz6rFcQ7kNvwF2VLZl&_nc_oc=AdogEGctBBxTp6OoOvN0iOsaX5sNcLZhKSsxlCNZEkpPJRpR1Htv4WgzAU8Omdtws8s&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=AgeL6QY-BfCEPr8akGLTng&_nc_tpa=Q5bMBQLLEozDFXzspCR_AjoXngJ2pwbh1obZp1m8qyKLbGNvT0ErDMdv1sszw1k3liBX_4Jcn5xbec8Obw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQbzOiHsVOKE8gTKGj7gWGt40wEAOIqOKDjuhMWOO6AqbA&oe=6B3C89E7"
+     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/895148118_1159345110161410_5917386821460044550_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=YLXnPvz6rFcQ7kNvwH0qBvZ&_nc_oc=AdpyflWdB_LaeR-plGkvp5-VJGVRUgWpiZpMJ2WoUbmixCgTG6Q82dK5pDJrQ8nrJug&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=-aZsdVBSK044nh8zf0ozAA&_nc_tpa=Q5bMBQJcFKLzlkAkTHUzC0nO8AW8dnVYVzONM2zpCKEuPvpQpm2saytFoAneWm0jl64USggAimSuEU1hDw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQb95_i4V49XoUkzbpbsp7KcctMirrqVGOkdQ1o8JN90og&oe=6B3DDB67"
     }
    ],
    "daily": [
@@ -3715,29 +3715,29 @@
     },
     {
      "date": "2026-12-30",
-     "spend": 16.73,
-     "impressions": 10617,
-     "clicks": 367,
+     "spend": 16.79,
+     "impressions": 10627,
+     "clicks": 368,
      "conversations": 56
     },
     {
      "date": "2026-12-31",
-     "spend": 5.49,
-     "impressions": 2888,
-     "clicks": 110,
-     "conversations": 24
+     "spend": 11.05,
+     "impressions": 6481,
+     "clicks": 212,
+     "conversations": 42
     }
    ],
    "insights": {
-    "summary": "Diciembre 2026 (en curso, datos al 31): 1,769 conversaciones iniciadas con $693.71 de inversión, a $0.39 por conversación (mejor que noviembre: $0.85).",
+    "summary": "Diciembre 2026: 1,787 conversaciones iniciadas con $699.33 de inversión, a $0.39 por conversación (mejor que noviembre: $0.85).",
     "wins": [
      "El costo por conversación bajó 54%: de $0.85 a $0.39.",
-     "“Para El Consumidor” es la campaña más eficiente: $0.19 por conversación (1209 conversaciones).",
-     "El mejor anuncio es “Combo Opa”: 1209 conversaciones a $0.19 cada una."
+     "“Para El Consumidor” es la campaña más eficiente: $0.19 por conversación (1222 conversaciones).",
+     "El mejor anuncio es “Combo Opa”: 1222 conversaciones a $0.19 cada una."
     ],
     "watch": [
-     "“Campaña Recuerditos Nueva” gastó $463.46 y generó 560 conversaciones ($0.83 cada una, 2.1 veces el promedio).",
-     "La frecuencia está en 2.5: la audiencia ve los mismos anuncios varias veces."
+     "“Campaña Recuerditos Nueva” gastó $467.10 y generó 565 conversaciones ($0.83 cada una, 2.1 veces el promedio).",
+     "La frecuencia está en 2.6: la audiencia ve los mismos anuncios varias veces."
     ],
     "next": [
      "Mover presupuesto de “Campaña Recuerditos Nueva” a “Para El Consumidor”, o pausar sus anuncios de bajo rendimiento.",
@@ -3745,7 +3745,134 @@
      "Hacer nuevas piezas con el estilo de “Combo Opa”."
     ]
    }
+  },
+  "2027-01": {
+   "label": "Enero 2027",
+   "partial": true,
+   "through": "2027-01-01",
+   "totals": {
+    "spend": 3.56,
+    "impressions": 3450,
+    "reach": 3037,
+    "clicks": 116,
+    "link_clicks": 42,
+    "ctr": 0.0336,
+    "cpc": 0.0307,
+    "cpm": 1.0319,
+    "frequency": 1.136,
+    "leads": 0,
+    "conversations": 23,
+    "engagement": 615
+   },
+   "campaigns": [
+    {
+     "name": "Para El Consumidor",
+     "objective": "OUTCOME_SALES",
+     "spend": 1.54,
+     "impressions": 934,
+     "reach": 878,
+     "clicks": 67,
+     "ctr": 0.0717,
+     "conversations": 19,
+     "engagement": 407
+    },
+    {
+     "name": "Campaña Recuerditos Nueva",
+     "objective": "OUTCOME_ENGAGEMENT",
+     "spend": 2.02,
+     "impressions": 2516,
+     "reach": 2199,
+     "clicks": 49,
+     "ctr": 0.0195,
+     "conversations": 4,
+     "engagement": 208
+    }
+   ],
+   "ads": [
+    {
+     "name": "Combo Opa",
+     "campaign": "Para El Consumidor",
+     "spend": 1.54,
+     "impressions": 934,
+     "clicks": 67,
+     "ctr": 0.0717,
+     "conversations": 19,
+     "format": "video",
+     "permalink": "https://www.instagram.com/p/DgdZuCCAdK7/",
+     "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/939949668_1247756164568388_160005261820655914_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=HyZaYIKBok4Q7kNvwFmTV9o&_nc_oc=Adrr2T6u1nG4cUDaHrfQSS7WtvP6yIJUcpiA-q4JTOHJzmobHyUxUYSDPPZVQ8O5IJ0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=tBQ_edmzXbXd1bCCw1SUzQ&_nc_tpa=Q5bMBQINl3qHhGF1a_IpGfc3JmH7ly0O6QPqG8PPQzdxx-vz0PhEEYXTPND0gvPFPRKKDx3J5I5q_rcxMw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQaOfYqVwvkIwPJFEiUebf5llGboqdYnaVfDp10RLIWWMA&oe=6B3DE065"
+    },
+    {
+     "name": "Septiembre 2026 2",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 0.95,
+     "impressions": 1747,
+     "clicks": 21,
+     "ctr": 0.012,
+     "conversations": 2,
+     "format": "imagen",
+     "permalink": "https://www.instagram.com/p/DeH6z8jgfOg/",
+     "thumbnail": "https://external-ord5-2.xx.fbcdn.net/emg1/v/t13/17278806252682273359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKcUyH2F0-NQMIGfS2xryfvky7m340mdYFhTgI80U6Ypm9vrxU01o5xYy9ocBMKeMlY82vHiYAY94fH2rl8DNzBd1guog6EgyVm9Ipt2ZtR2HcYw1ek8yxvd9JxTjkRblQKFgeWUl_hhBCVHagaI0Eo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-ord5-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=tBQ_edmzXbXd1bCCw1SUzQ&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKlXAKSNMpmToChv8OcEZ47rE-139xe2wprG9Plkd3Wb0307bDFX9WwI6fpI55p77KGkZk87dGqKQ&_nc_enc=VPHzOKkCJ07Q83q1Or-mtnG_3Cc6E77PuLOueA8JCiuG0oeDowpG_JMXotfvDMJ4RZzj47UPA50KCBf8qllBaQzgSB3YJyLcwa-aDNxXREdz2sI&oh=06_Q3_GAXmmn6z-4mhJ1MwXPNdedQ9Q_BMhqmv3E6h32FXctLvW&oe=6B39FDF0"
+    },
+    {
+     "name": "Baby shower | Recuerditos dic 2026",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 0.48,
+     "impressions": 389,
+     "clicks": 9,
+     "ctr": 0.0231,
+     "conversations": 1,
+     "format": "video",
+     "permalink": "https://www.instagram.com/p/DgdPgkeAYkd/",
+     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/904421279_981578078054779_5002865654470832285_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=HYVNnYUM19sQ7kNvwHU8evh&_nc_oc=AdqBeQEWe2G2Vbmqiv9stMpxw9aJWTjkphEn6OZGxhBqXfkpOxZVQ1I5az5G2NX5BTY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=tBQ_edmzXbXd1bCCw1SUzQ&_nc_tpa=Q5bMBQKrFwRYsEA9fM3SBDOWBpDGKzefEcHokPhZwGc7fC7BNBAHsDPOYtJGjiYPCeqySQHmnImrechhVA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQaraWZDE1SCcHs-J9zSlZZGEVH3XTyWZ3oxM5Vu1VS3pQ&oe=6B3DF316"
+    },
+    {
+     "name": "Boda | Recuerditos dic 2026",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 0.43,
+     "impressions": 260,
+     "clicks": 13,
+     "ctr": 0.05,
+     "conversations": null,
+     "format": "video",
+     "permalink": "https://www.instagram.com/p/DgdPg46AILe/",
+     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/790879890_2077122333167746_6859682140345575250_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=UKf7SbYWSG4Q7kNvwE9SlRD&_nc_oc=Adpn3TZDmnStRHeGBVyJGgs5mqmmBmtp5qAOFuD9chyLffp3Tne1r6gLMho8ycusXuU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=tBQ_edmzXbXd1bCCw1SUzQ&_nc_tpa=Q5bMBQJfbgQzImiybbR-NUOjCG0RyFtuPVK7tbzZDYtxTsuyDgTvcrvjLFSBxJRToabzvM6PfiX4EOqx4Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQYXT-ju4Do47trzNmrZyCXUlMYA87MQhZIWv5PH1Ncx1g&oe=6B3DC76B"
+    },
+    {
+     "name": "Bautizo | Recuerditos dic 2026",
+     "campaign": "Campaña Recuerditos Nueva",
+     "spend": 0.16,
+     "impressions": 120,
+     "clicks": 6,
+     "ctr": 0.05,
+     "conversations": 1,
+     "format": "video",
+     "permalink": "https://www.instagram.com/p/DgdPhNiAbHN/",
+     "thumbnail": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/895148118_1159345110161410_5917386821460044550_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=YLXnPvz6rFcQ7kNvwH0qBvZ&_nc_oc=AdpyflWdB_LaeR-plGkvp5-VJGVRUgWpiZpMJ2WoUbmixCgTG6Q82dK5pDJrQ8nrJug&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=tBQ_edmzXbXd1bCCw1SUzQ&_nc_tpa=Q5bMBQJKinWRF8DLzC9kKLsoeIocxLbCCvoZwIee2PsYp7DYXlQS97YXZi1Sy1Jn7_dUgZ9DVzSu0V_KVw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a86139&_nc_sid=58080a&oh=00_AQauFeh0iOiACkWlwBrRHqBRnl4EAR4fS-f-oQX-5GLcnA&oe=6B3DDB67"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "spend": 3.56,
+     "impressions": 3450,
+     "clicks": 116,
+     "conversations": 23
+    }
+   ],
+   "insights": {
+    "summary": "Enero 2027 (en curso, datos al 1): 23 conversaciones iniciadas con $3.56 de inversión, a $0.15 por conversación (mejor que diciembre: $0.39).",
+    "wins": [
+     "El costo por conversación bajó 60%: de $0.39 a $0.15.",
+     "“Para El Consumidor” es la campaña más eficiente: $0.08 por conversación (19 conversaciones).",
+     "El mejor anuncio es “Combo Opa”: 19 conversaciones a $0.08 cada una."
+    ],
+    "watch": [],
+    "next": [
+     "Escalar el presupuesto de “Para El Consumidor” mientras mantenga el costo por conversación.",
+     "Hacer nuevas piezas con el estilo de “Combo Opa”."
+    ]
+   }
   }
  },
- "updated_time": "14:16"
+ "updated_time": "14:33"
 }
